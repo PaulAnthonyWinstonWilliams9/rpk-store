@@ -1,7 +1,7 @@
 {
  "name": "Mega Store",
  "format": 2,
- "generated": 1796570893,
+ "generated": 1796571101,
  "apps": [
   {
    "id": "clean-links@rpk",
@@ -134,6 +134,29 @@
    "iconSha256": "6bdd2e34ed8dcb02c9287f919bad00b6262fd6e2f542104b10c622f0d112f315",
    "added": "2026-11-29",
    "updated": "2026-11-29"
+  },
+  {
+   "id": "com.rpk.deskmate",
+   "name": "DeskMate",
+   "version": "1.0.3",
+   "description": "Mira, a 3D anime desk mate who walks your desktop, sits on windows, climbs the screen edges, follows your pointer, talks and wants head pats.",
+   "categories": [
+    "Utility"
+   ],
+   "permissions": [
+    "storage",
+    "desktop",
+    "speech",
+    "gpu",
+    "background"
+   ],
+   "size": 7810693,
+   "sha256": "c4c9b5076ce01b698d52601d3ec03cb5ae5af2613223e908f3e307a743c554d7",
+   "file": "packages/com.rpk.deskmate-1.0.3.rpk",
+   "icon": "icons/com.rpk.deskmate-f718bbb57a7c.png",
+   "iconSha256": "f718bbb57a7c5d24afaaf5058c910cb48ecb71e9a0e7bcd805356255bd63f3a1",
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
   },
   {
    "id": "com.rpk.gridburst",
@@ -292,6 +315,51 @@
    "icon": "icons/com.rpk.snake-f15535eb1b93.png",
    "iconSha256": "f15535eb1b9335599e53350ce135de7ae3b6924ced99bf26150af7b91def457b",
    "added": "2026-11-22",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "com.rpk.solitaire",
+   "name": "Solitaire",
+   "version": "2.0.0",
+   "description": "Klondike patience: build the four foundations from Ace to King. Draw 1 or Draw 3, drag or click, unlimited undo",
+   "categories": [
+    "Game",
+    "CardGame"
+   ],
+   "permissions": [
+    "storage",
+    "gpu"
+   ],
+   "size": 30218,
+   "sha256": "2233a2bc6f0b8358e951f76a6ba021f543971bfa079dbbd148b4ea988eab254b",
+   "file": "packages/com.rpk.solitaire-2.0.0.rpk",
+   "icon": "icons/com.rpk.solitaire-10ca6a3d0acd.png",
+   "iconSha256": "10ca6a3d0acde227820327bd4d810200d19c2a3436c12d0f7b54ca01d4c8de42",
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "com.rpk.tsuzuki",
+   "name": "Tsuzuki",
+   "version": "1.2.1",
+   "description": "Anime streaming app: browse and search the catalog, see what airs when, pick a show and play its episodes in the built-in player from the video links and files you add. Remembers what you watched. Catalog data from AniList.",
+   "categories": [
+    "Video",
+    "AudioVideo",
+    "Entertainment"
+   ],
+   "permissions": [
+    "storage",
+    "network",
+    "files",
+    "gpu"
+   ],
+   "size": 177104,
+   "sha256": "b06b682679a122629d418d3566f2aa60a8700a99772a68bcd378001c273aeb7c",
+   "file": "packages/com.rpk.tsuzuki-1.2.1.rpk",
+   "icon": "icons/com.rpk.tsuzuki-336c5f708c7f.png",
+   "iconSha256": "336c5f708c7fd7d6682b5ae748c98d7c1e563458d8331b78cc8a678383b81611",
+   "added": "2026-12-06",
    "updated": "2026-12-06"
   },
   {
