@@ -1,7 +1,7 @@
 {
  "name": "Mega Store",
  "format": 2,
- "generated": 1796591308,
+ "generated": 1796591968,
  "apps": [
   {
    "id": "clean-links@rpk",
@@ -973,67 +973,6 @@
     }
    ],
    "added": "2026-12-06",
-   "updated": "2026-12-06"
-  },
-  {
-   "id": "org.rpk.megastore",
-   "name": "Mega Store",
-   "version": "1.0.8",
-   "description": "Find, install and update apps",
-   "categories": [
-    "System",
-    "Utility"
-   ],
-   "permissions": [
-    "storage",
-    "packages"
-   ],
-   "size": 40108,
-   "sha256": "cf88c5a629a605c44c5d150f8443b24f96d69ba2fe5239cb0a865d4a2e0b000b",
-   "file": "packages/org.rpk.megastore-1.0.8.rpk",
-   "system": true,
-   "icon": "icons/org.rpk.megastore-0af3c85b65f4.png",
-   "iconSha256": "0af3c85b65f435ebc21649e915307753dc14b23b87443a5e7918a5d5042b0fd7",
-   "banner": {
-    "colors": [
-     "#5b6ae0",
-     "#2a3596"
-    ],
-    "angle": 135
-   },
-   "screenshots": [
-    {
-     "file": "screens/org.rpk.megastore-s01-1a9e27ba021f.png",
-     "sha256": "1a9e27ba021fddab9e8873fb39a43745ac29029e6aed3a9cbe4254d02b12afea",
-     "width": 1280,
-     "height": 800
-    },
-    {
-     "file": "screens/org.rpk.megastore-s02-2a37e1c82c8b.png",
-     "sha256": "2a37e1c82c8b9f3d7545a3b9e8e60210f4407564e7f4068cd798b231f49b284e",
-     "width": 1280,
-     "height": 800
-    },
-    {
-     "file": "screens/org.rpk.megastore-s03-7a0c112242a6.png",
-     "sha256": "7a0c112242a6ec2dc7775665d143837712cc03bc6d751235ab32da665396baeb",
-     "width": 1280,
-     "height": 800
-    },
-    {
-     "file": "screens/org.rpk.megastore-s04-3d1eec4ae054.png",
-     "sha256": "3d1eec4ae05481b43044b95a97b6a3744d519e109f4a82f0648d25e9e358113a",
-     "width": 1280,
-     "height": 800
-    },
-    {
-     "file": "screens/org.rpk.megastore-s05-8fa9af620f0b.png",
-     "sha256": "8fa9af620f0bcbccd843734c916cae4d7c97a07df945926424b6d4458a110449",
-     "width": 1280,
-     "height": 800
-    }
-   ],
-   "added": "2026-11-29",
    "updated": "2026-12-06"
   },
   {
