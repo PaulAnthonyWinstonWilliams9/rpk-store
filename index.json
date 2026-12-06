@@ -1,7 +1,7 @@
 {
  "name": "Mega Store",
  "format": 2,
- "generated": 1796591136,
+ "generated": 1796591308,
  "apps": [
   {
    "id": "clean-links@rpk",
@@ -978,7 +978,7 @@
   {
    "id": "org.rpk.megastore",
    "name": "Mega Store",
-   "version": "1.0.7",
+   "version": "1.0.8",
    "description": "Find, install and update apps",
    "categories": [
     "System",
@@ -988,9 +988,9 @@
     "storage",
     "packages"
    ],
-   "size": 40223,
-   "sha256": "39884cf03829fd0ebf2c710dee35cc49dd888bedaccbb12a3b4c800a6c30cee9",
-   "file": "packages/org.rpk.megastore-1.0.7.rpk",
+   "size": 40108,
+   "sha256": "cf88c5a629a605c44c5d150f8443b24f96d69ba2fe5239cb0a865d4a2e0b000b",
+   "file": "packages/org.rpk.megastore-1.0.8.rpk",
    "system": true,
    "icon": "icons/org.rpk.megastore-0af3c85b65f4.png",
    "iconSha256": "0af3c85b65f435ebc21649e915307753dc14b23b87443a5e7918a5d5042b0fd7",
