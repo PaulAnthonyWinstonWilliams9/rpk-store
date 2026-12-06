@@ -1,0 +1,437 @@
+{
+ "name": "Mega Store",
+ "format": 2,
+ "generated": 1795986915,
+ "apps": [
+  {
+   "id": "clean-links@rpk",
+   "name": "Clean Links",
+   "version": "1.0.0",
+   "description": "Removes tracking tags (utm_source, fbclid, gclid and more) from links before you open or copy them, and from the address of the page you are on.",
+   "categories": [
+    "Browser Extension"
+   ],
+   "permissions": [],
+   "size": 6973,
+   "sha256": "2d66bb1bccc14598c81e810903be41f3338b78a0828dc1a13c7babb8b2daf622",
+   "file": "packages/clean-links_rpk-1.0.0.xpi",
+   "developer": "RPK",
+   "kind": "extension",
+   "extPermissions": [
+    "Read and change pages on all websites",
+    "Store its own settings",
+    "See your open tabs"
+   ],
+   "icon": "icons/clean-links_rpk-2976b96b839d.png",
+   "iconSha256": "2976b96b839dbb96f48ead6d07832c4050b96ed7bb1ffb476f163f498bfa832c",
+   "added": "2026-11-25",
+   "updated": "2026-11-25"
+  },
+  {
+   "id": "com.rpk.calculator",
+   "name": "Calculator",
+   "version": "1.0.0",
+   "description": "A clean calculator with keyboard support",
+   "categories": [
+    "Utility",
+    "Office"
+   ],
+   "permissions": [],
+   "size": 4114,
+   "sha256": "600124cdca53eca9738298928196191d6b92b53134afb238e6cbc895020d6430",
+   "file": "packages/com.rpk.calculator-1.0.0.rpk",
+   "icon": "icons/com.rpk.calculator-4af4beb2f239.png",
+   "iconSha256": "4af4beb2f239da69ed31efdaf625ed75a34f3d56140ed7b7427f0502d8165253",
+   "added": "2026-11-20",
+   "updated": "2026-11-20"
+  },
+  {
+   "id": "com.rpk.clock",
+   "name": "Clock",
+   "version": "1.0.0",
+   "description": "World time, stopwatch and countdown timer",
+   "categories": [
+    "Utility"
+   ],
+   "permissions": [
+    "notifications"
+   ],
+   "size": 6153,
+   "sha256": "8929ce81f655bb9fb2bdf45b3cfdc045c37f74ad8aa33691c20a08bdb5ddb737",
+   "file": "packages/com.rpk.clock-1.0.0.rpk",
+   "icon": "icons/com.rpk.clock-38c00e182d55.png",
+   "iconSha256": "38c00e182d55a6c3a3cdd290a4ee5db40277b6f6378340bf721cfefd3026c113",
+   "added": "2026-11-20",
+   "updated": "2026-11-20"
+  },
+  {
+   "id": "com.rpk.clockwidget",
+   "name": "Clock",
+   "version": "1.0.1",
+   "description": "A small resizable desktop clock widget.",
+   "categories": [
+    "Utility"
+   ],
+   "permissions": [
+    "storage"
+   ],
+   "size": 19262,
+   "sha256": "885902d3955bb982a98e0d6355cef6263a68fddce25408456ddf99e334bd597a",
+   "file": "packages/com.rpk.clockwidget-1.0.1.rpk",
+   "widget": {
+    "width": 240,
+    "height": 96
+   },
+   "icon": "icons/com.rpk.clockwidget-33303800736f.png",
+   "iconSha256": "33303800736f8f2ee097903b259a4fb9ef447caf00b84c0929b0ea2948e6a8fc",
+   "added": "2026-11-28",
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "com.rpk.communicate",
+   "name": "Communicate",
+   "version": "0.2.0",
+   "description": "Messages and voice calls with other Communicate users, and texting real phones with a digital number or SIM",
+   "categories": [
+    "Network",
+    "Chat",
+    "InstantMessaging"
+   ],
+   "permissions": [
+    "storage",
+    "network",
+    "microphone",
+    "notifications",
+    "clipboard"
+   ],
+   "size": 33889,
+   "sha256": "2fdcf76ff6418df3ac81d7c62ebccbc297876238aabfa46967fe49213e04920b",
+   "file": "packages/com.rpk.communicate-0.2.0.rpk",
+   "icon": "icons/com.rpk.communicate-33b290549e5b.png",
+   "iconSha256": "33b290549e5b9fd44954be5a02fb9fcee32f9569ad7cac4f33fc424b169a0ba2",
+   "added": "2026-11-22",
+   "updated": "2026-11-22"
+  },
+  {
+   "id": "com.rpk.companion",
+   "name": "Desktop Buddy",
+   "version": "1.1.0",
+   "description": "An anime desktop companion who follows your pointer, reacts to Files and the apps you use, naps when you are away, and loves head pats. Choose from 6 girls, 6 grown-up women and 6 animals.",
+   "categories": [
+    "Entertainment"
+   ],
+   "permissions": [
+    "storage"
+   ],
+   "size": 46792,
+   "sha256": "2b6e3d40ae46c08a0d9db762b5414bf25e2d93232df6c63221e90bb69e4bac68",
+   "file": "packages/com.rpk.companion-1.1.0.rpk",
+   "widget": {
+    "width": 240,
+    "height": 300
+   },
+   "icon": "icons/com.rpk.companion-6bdd2e34ed8d.png",
+   "iconSha256": "6bdd2e34ed8dcb02c9287f919bad00b6262fd6e2f542104b10c622f0d112f315",
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "com.rpk.gridburst",
+   "name": "Gridburst",
+   "version": "1.0.0",
+   "description": "Drop block shapes on an 8×8 grid, clear rows and columns, chain combos and chase your best score",
+   "categories": [
+    "Game",
+    "LogicGame"
+   ],
+   "permissions": [
+    "storage"
+   ],
+   "size": 25904,
+   "sha256": "f9731a6273e491b1a8bf852a70b3b7cca7b778fb7432594c982ff5d9add20f98",
+   "file": "packages/com.rpk.gridburst-1.0.0.rpk",
+   "icon": "icons/com.rpk.gridburst-151abbfbf699.png",
+   "iconSha256": "151abbfbf69920dd064bc429aa52e996688a5cb54ddc838724a52e80c6c461d5",
+   "added": "2026-11-22",
+   "updated": "2026-11-22"
+  },
+  {
+   "id": "com.rpk.kizuna",
+   "name": "Kizuna Plaza",
+   "version": "1.0.0",
+   "description": "Walk around an anime plaza with your VRM avatar, talk by voice to people nearby and make friends",
+   "categories": [
+    "Game",
+    "Network",
+    "Chat"
+   ],
+   "permissions": [
+    "storage",
+    "network",
+    "microphone"
+   ],
+   "size": 527079,
+   "sha256": "7e58ad7e38fe34bb2619f2cc318d6f07bddb6790dab2661bd2cc213f53c25a68",
+   "file": "packages/com.rpk.kizuna-1.0.0.rpk",
+   "icon": "icons/com.rpk.kizuna-c4e404bfc7a4.png",
+   "iconSha256": "c4e404bfc7a487c6ac28704a60be0adbf9f4ccda0ecc497c62fcc82a5076dcd0",
+   "added": "2026-11-22",
+   "updated": "2026-11-22"
+  },
+  {
+   "id": "com.rpk.launchwidget",
+   "name": "Launcher",
+   "version": "1.0.0",
+   "description": "A resizable desktop widget with one-click shortcuts to RPK apps.",
+   "categories": [
+    "Utility"
+   ],
+   "permissions": [
+    "storage"
+   ],
+   "size": 19676,
+   "sha256": "75c610ece67a59c07a0dcaf2236d94701115603c22ac873e13ad5d6dcd37d603",
+   "file": "packages/com.rpk.launchwidget-1.0.0.rpk",
+   "widget": {
+    "width": 360,
+    "height": 200
+   },
+   "icon": "icons/com.rpk.launchwidget-5f59d8c1291e.png",
+   "iconSha256": "5f59d8c1291e26fdc0a4b5bb554a59db0b52eb3d20851158019a7fa9e075491c",
+   "added": "2026-11-28",
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "com.rpk.notes",
+   "name": "Notes",
+   "version": "1.0.0",
+   "description": "A mobile-style notes app running on the rpk web runtime",
+   "categories": [
+    "Utility",
+    "Office"
+   ],
+   "permissions": [
+    "storage",
+    "notifications",
+    "clipboard"
+   ],
+   "size": 4961,
+   "sha256": "301279c7d0faad005b81710fe013388193e889f4068fde3a8e38261467ada2a8",
+   "file": "packages/com.rpk.notes-1.0.0.rpk",
+   "icon": "icons/com.rpk.notes-6ec3058e6c46.png",
+   "iconSha256": "6ec3058e6c461bee56f0d650830596065c443984ef4f78152a628dd4573472cf",
+   "added": "2026-11-20",
+   "updated": "2026-11-20"
+  },
+  {
+   "id": "com.rpk.noteswidget",
+   "name": "Quick Note",
+   "version": "1.0.0",
+   "description": "A resizable sticky-note widget that saves as you type.",
+   "categories": [
+    "Utility"
+   ],
+   "permissions": [
+    "storage"
+   ],
+   "size": 16326,
+   "sha256": "3d9ec311e515c7c09abe3cd34aeeab2dc3ed3dfc6be205e0f1e51fd869616fc6",
+   "file": "packages/com.rpk.noteswidget-1.0.0.rpk",
+   "widget": {
+    "width": 340,
+    "height": 188
+   },
+   "icon": "icons/com.rpk.noteswidget-dea22c3c24af.png",
+   "iconSha256": "dea22c3c24af512f383b658c4b97c88e75c62ce4f7e96d0f148d6972cc43005d",
+   "added": "2026-11-28",
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "com.rpk.searchwidget",
+   "name": "Web Search",
+   "version": "1.2.3",
+   "description": "A small desktop search bar widget, opened in the RPK browser.",
+   "categories": [
+    "Utility"
+   ],
+   "permissions": [
+    "network",
+    "storage"
+   ],
+   "size": 22320,
+   "sha256": "eeca85757badecf5effce97a9245fdd0b2540205ec5cacae4ad0a87ca45eb373",
+   "file": "packages/com.rpk.searchwidget-1.2.3.rpk",
+   "widget": {
+    "width": 420,
+    "height": 64
+   },
+   "icon": "icons/com.rpk.searchwidget-d29a8f7cc47a.png",
+   "iconSha256": "d29a8f7cc47a643c571554c94dfd4a73ffc86fefc4b99616e88885e97f42d490",
+   "added": "2026-11-28",
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "com.rpk.snake",
+   "name": "Snake",
+   "version": "1.0.0",
+   "description": "Guide the snake, eat the fruit, don't bite your tail",
+   "categories": [
+    "Game",
+    "ArcadeGame"
+   ],
+   "permissions": [
+    "storage"
+   ],
+   "size": 10445,
+   "sha256": "89a4b70e14c8f78b31c25a51719ce5de115d190e2db25426d9ee1f8e0a16f5d3",
+   "file": "packages/com.rpk.snake-1.0.0.rpk",
+   "icon": "icons/com.rpk.snake-fb0641cce7c6.png",
+   "iconSha256": "fb0641cce7c614a4980a4151d3b945befa0017e8c9a059a9a87fc8e93d3d1ba4",
+   "added": "2026-11-22",
+   "updated": "2026-11-22"
+  },
+  {
+   "id": "com.rpk.tunetube",
+   "name": "TuneTube",
+   "version": "1.0.0",
+   "description": "Search YouTube, listen to audio only, and save tracks with their cover art to your Music folder.",
+   "categories": [
+    "Music",
+    "Internet"
+   ],
+   "permissions": [
+    "storage",
+    "notifications",
+    "clipboard",
+    "network",
+    "net.listen:8766",
+    "fs.write:~/Music"
+   ],
+   "size": 32474517,
+   "sha256": "9d0aff86ee020413c57e495c530c7a3a89b655ac62b9fc84cfb7b67c9af34c4e",
+   "file": "packages/com.rpk.tunetube-1.0.0.rpk",
+   "kind": "web+backend",
+   "icon": "icons/com.rpk.tunetube-589efc8d1c79.png",
+   "iconSha256": "589efc8d1c79aa33da3f73646328a4fd1b5845912dcd71503d5200a6285023ed",
+   "added": "2026-11-22",
+   "updated": "2026-11-22"
+  },
+  {
+   "id": "night-pages@rpk",
+   "name": "Night Pages",
+   "version": "1.0.0",
+   "description": "Dark mode for every website: dims bright pages, keeps photos and videos true, skips sites that are already dark.",
+   "categories": [
+    "Browser Extension"
+   ],
+   "permissions": [],
+   "size": 6107,
+   "sha256": "78a745e355bd54229ed259f9041c921c3c0e9799d589398d22b7a3d7b5dd623d",
+   "file": "packages/night-pages_rpk-1.0.0.xpi",
+   "developer": "RPK",
+   "kind": "extension",
+   "extPermissions": [
+    "Read and change pages on all websites",
+    "Store its own settings",
+    "See your open tabs"
+   ],
+   "icon": "icons/night-pages_rpk-495c319e6d42.png",
+   "iconSha256": "495c319e6d421d27feb019cd6ccb4c749dd18494e1fec47b3b28b868950875b2",
+   "added": "2026-11-25",
+   "updated": "2026-11-25"
+  },
+  {
+   "id": "org.rpk.megastore",
+   "name": "Mega Store",
+   "version": "1.0.1",
+   "description": "Find, install and update apps",
+   "categories": [
+    "System",
+    "Utility"
+   ],
+   "permissions": [
+    "storage",
+    "packages"
+   ],
+   "size": 35626,
+   "sha256": "16b132c3aac60d1979048e3f7c7d575b298e58016bfe513491e5b319ff5f5017",
+   "file": "packages/org.rpk.megastore-1.0.1.rpk",
+   "system": true,
+   "icon": "icons/org.rpk.megastore-0af3c85b65f4.png",
+   "iconSha256": "0af3c85b65f435ebc21649e915307753dc14b23b87443a5e7918a5d5042b0fd7",
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "reader@megastore.local",
+   "name": "Reader Mode",
+   "version": "1.0.1",
+   "description": "Turns any article into a clean, distraction-free reading view.",
+   "categories": [
+    "Browser Extension"
+   ],
+   "permissions": [],
+   "size": 6181,
+   "sha256": "6285bb94ca03188a5e2d8a6949d97a3f05f6dcd606894dd3f5eb024bc2517a2a",
+   "file": "packages/reader_megastore.local-1.0.1.xpi",
+   "developer": "RPK",
+   "kind": "extension",
+   "extPermissions": [
+    "Read and change pages on all websites",
+    "Store its own settings"
+   ],
+   "icon": "icons/reader_megastore.local-2175610afffa.png",
+   "iconSha256": "2175610afffa9bc4245a09cb43968b9b3d04b1983180a09ef790e184febc3045",
+   "added": "2026-11-25",
+   "updated": "2026-11-25"
+  },
+  {
+   "id": "shield@megastore.local",
+   "name": "Mega Shield",
+   "version": "1.1.1",
+   "description": "Blocks ads, trackers and sneaky redirects: EasyList + EasyPrivacy lists, hidden ad boxes, and no more pop-unders, hijacked clicks or pages that jump to ad sites.",
+   "categories": [
+    "Browser Extension"
+   ],
+   "permissions": [],
+   "size": 843613,
+   "sha256": "d641a368857972e25977be25f40692924f79c97a8ecc43ef6ca0d186d7dad77b",
+   "file": "packages/shield_megastore.local-1.1.1.xpi",
+   "developer": "RPK",
+   "kind": "extension",
+   "extPermissions": [
+    "Read and change pages on all websites",
+    "Store its own settings",
+    "Block requests to listed sites"
+   ],
+   "icon": "icons/shield_megastore.local-52602553be88.png",
+   "iconSha256": "52602553be88cbd5718c243f4cf60bc11c1ae297fbbae0dbe9dded5fd0c9c721",
+   "added": "2026-11-25",
+   "updated": "2026-11-25"
+  },
+  {
+   "id": "video-speed@rpk",
+   "name": "Video Speed",
+   "version": "1.0.0",
+   "description": "Play any web video faster or slower: a small speed badge on every video, keyboard keys (S slower, D faster, R reset, Z back 10 s, X forward 10 s) and a remembered speed for each site.",
+   "categories": [
+    "Browser Extension"
+   ],
+   "permissions": [],
+   "size": 6481,
+   "sha256": "23b7e840f362181d3d3dd9f24bfd36e30a09872ca616818c23bf24a1b1974170",
+   "file": "packages/video-speed_rpk-1.0.0.xpi",
+   "developer": "RPK",
+   "kind": "extension",
+   "extPermissions": [
+    "Read and change pages on all websites",
+    "Store its own settings",
+    "See your open tabs"
+   ],
+   "icon": "icons/video-speed_rpk-a61c836b60fe.png",
+   "iconSha256": "a61c836b60febac08f74c3089de6709ee7ef3702f17782ddac2615c90ba93e5a",
+   "added": "2026-11-25",
+   "updated": "2026-11-25"
+  }
+ ]
+}
