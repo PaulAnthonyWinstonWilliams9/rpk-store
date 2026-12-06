@@ -1,7 +1,7 @@
 {
  "name": "Mega Store",
  "format": 2,
- "generated": 1796571101,
+ "generated": 1796574932,
  "apps": [
   {
    "id": "clean-links@rpk",
@@ -42,6 +42,14 @@
    "file": "packages/com.rpk.calculator-1.0.0.rpk",
    "icon": "icons/com.rpk.calculator-4af4beb2f239.png",
    "iconSha256": "4af4beb2f239da69ed31efdaf625ed75a34f3d56140ed7b7427f0502d8165253",
+   "screenshots": [
+    {
+     "file": "screens/com.rpk.calculator-s01-7a9d103f14df.png",
+     "sha256": "7a9d103f14df960759aef5a9533ed43cf5e743336bb415bfe31dd5fa12f3a835",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-11-20",
    "updated": "2026-11-20"
   },
@@ -61,6 +69,14 @@
    "file": "packages/com.rpk.clock-1.0.0.rpk",
    "icon": "icons/com.rpk.clock-38c00e182d55.png",
    "iconSha256": "38c00e182d55a6c3a3cdd290a4ee5db40277b6f6378340bf721cfefd3026c113",
+   "screenshots": [
+    {
+     "file": "screens/com.rpk.clock-s01-531aa62e84c5.png",
+     "sha256": "531aa62e84c5cb2b8c021a6866321c5d0cc61799899af74438525d059ebf8483",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-11-20",
    "updated": "2026-11-20"
   },
@@ -109,6 +125,14 @@
    "file": "packages/com.rpk.communicate-0.2.0.rpk",
    "icon": "icons/com.rpk.communicate-33b290549e5b.png",
    "iconSha256": "33b290549e5b9fd44954be5a02fb9fcee32f9569ad7cac4f33fc424b169a0ba2",
+   "screenshots": [
+    {
+     "file": "screens/com.rpk.communicate-s01-cddc0d02e249.png",
+     "sha256": "cddc0d02e24978a166f387f0859231e0f49bf10207774a48b9eb176ba413915f",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-11-22",
    "updated": "2026-11-22"
   },
@@ -176,6 +200,14 @@
    "file": "packages/com.rpk.gridburst-1.0.1.rpk",
    "icon": "icons/com.rpk.gridburst-a34eb800d51d.png",
    "iconSha256": "a34eb800d51da35ee142170c34291f34a8785415d597fae2c413e37c2f3bb948",
+   "screenshots": [
+    {
+     "file": "screens/com.rpk.gridburst-s01-0ad77148c281.png",
+     "sha256": "0ad77148c281508fa76491d3dcdebe69ce377e606cce12d0e51a05aa9260a398",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-11-22",
    "updated": "2026-12-06"
   },
@@ -200,6 +232,14 @@
    "file": "packages/com.rpk.kizuna-1.0.2.rpk",
    "icon": "icons/com.rpk.kizuna-df3227786d99.png",
    "iconSha256": "df3227786d996d871c54e5445f2cbaeecc00b773bb6e8ddc0cbc0e53426742e7",
+   "screenshots": [
+    {
+     "file": "screens/com.rpk.kizuna-s01-e6ae43cba996.png",
+     "sha256": "e6ae43cba996b4ec3db1582cc9c51acf4da585be8917ab5f94b036d3f558ae93",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-11-22",
    "updated": "2026-12-06"
   },
@@ -245,6 +285,14 @@
    "file": "packages/com.rpk.notes-1.0.0.rpk",
    "icon": "icons/com.rpk.notes-6ec3058e6c46.png",
    "iconSha256": "6ec3058e6c461bee56f0d650830596065c443984ef4f78152a628dd4573472cf",
+   "screenshots": [
+    {
+     "file": "screens/com.rpk.notes-s01-977927a7809a.png",
+     "sha256": "977927a7809abacfde3f2546f620190f5b4c8910c74c2a156ef8326074060ba5",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-11-20",
    "updated": "2026-11-20"
   },
@@ -314,6 +362,14 @@
    "file": "packages/com.rpk.snake-1.0.2.rpk",
    "icon": "icons/com.rpk.snake-f15535eb1b93.png",
    "iconSha256": "f15535eb1b9335599e53350ce135de7ae3b6924ced99bf26150af7b91def457b",
+   "screenshots": [
+    {
+     "file": "screens/com.rpk.snake-s01-54234c34ace4.png",
+     "sha256": "54234c34ace4da2b2482dba96582b0c4179588315a604a4b5bff6f35454ef63b",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-11-22",
    "updated": "2026-12-06"
   },
@@ -335,6 +391,20 @@
    "file": "packages/com.rpk.solitaire-2.0.0.rpk",
    "icon": "icons/com.rpk.solitaire-10ca6a3d0acd.png",
    "iconSha256": "10ca6a3d0acde227820327bd4d810200d19c2a3436c12d0f7b54ca01d4c8de42",
+   "screenshots": [
+    {
+     "file": "screens/com.rpk.solitaire-s01-cc9f6ef486ac.png",
+     "sha256": "cc9f6ef486acd2404108389424e3594807169b6a7dafdf2de02dcd56c381c2e0",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/com.rpk.solitaire-s02-1303e47ac9c2.png",
+     "sha256": "1303e47ac9c2a84f9c7bf3f9bcb36184d7d44a33f32bab86b5b05cf4af3e41bc",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-12-06",
    "updated": "2026-12-06"
   },
@@ -535,7 +605,7 @@
   {
    "id": "org.rpk.megastore",
    "name": "Mega Store",
-   "version": "1.0.4",
+   "version": "1.0.5",
    "description": "Find, install and update apps",
    "categories": [
     "System",
@@ -545,9 +615,9 @@
     "storage",
     "packages"
    ],
-   "size": 38109,
-   "sha256": "e6945a178799e61139fc46d142cb807c9f3439d95058219cd94cbd8533630271",
-   "file": "packages/org.rpk.megastore-1.0.4.rpk",
+   "size": 39342,
+   "sha256": "1ba16a5b344b44fef0dd188fba44169440f19ac7605819646aea52a65ab086bb",
+   "file": "packages/org.rpk.megastore-1.0.5.rpk",
    "system": true,
    "icon": "icons/org.rpk.megastore-0af3c85b65f4.png",
    "iconSha256": "0af3c85b65f435ebc21649e915307753dc14b23b87443a5e7918a5d5042b0fd7",
