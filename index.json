@@ -1,7 +1,7 @@
 {
  "name": "Mega Store",
  "format": 2,
- "generated": 1796570223,
+ "generated": 1796570893,
  "apps": [
   {
    "id": "clean-links@rpk",
@@ -138,27 +138,28 @@
   {
    "id": "com.rpk.gridburst",
    "name": "Gridburst",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "description": "Drop block shapes on an 8×8 grid, clear rows and columns, chain combos and chase your best score",
    "categories": [
     "Game",
     "LogicGame"
    ],
    "permissions": [
-    "storage"
+    "storage",
+    "gpu"
    ],
-   "size": 25904,
-   "sha256": "f9731a6273e491b1a8bf852a70b3b7cca7b778fb7432594c982ff5d9add20f98",
-   "file": "packages/com.rpk.gridburst-1.0.0.rpk",
-   "icon": "icons/com.rpk.gridburst-151abbfbf699.png",
-   "iconSha256": "151abbfbf69920dd064bc429aa52e996688a5cb54ddc838724a52e80c6c461d5",
+   "size": 27658,
+   "sha256": "58af416f0c8964774d108f3782816e17fa1337b9143258277a9d60ab2bce0a5f",
+   "file": "packages/com.rpk.gridburst-1.0.1.rpk",
+   "icon": "icons/com.rpk.gridburst-a34eb800d51d.png",
+   "iconSha256": "a34eb800d51da35ee142170c34291f34a8785415d597fae2c413e37c2f3bb948",
    "added": "2026-11-22",
-   "updated": "2026-11-22"
+   "updated": "2026-12-06"
   },
   {
    "id": "com.rpk.kizuna",
    "name": "Kizuna Plaza",
-   "version": "1.0.0",
+   "version": "1.0.2",
    "description": "Walk around an anime plaza with your VRM avatar, talk by voice to people nearby and make friends",
    "categories": [
     "Game",
@@ -168,15 +169,16 @@
    "permissions": [
     "storage",
     "network",
-    "microphone"
+    "microphone",
+    "gpu"
    ],
-   "size": 527079,
-   "sha256": "7e58ad7e38fe34bb2619f2cc318d6f07bddb6790dab2661bd2cc213f53c25a68",
-   "file": "packages/com.rpk.kizuna-1.0.0.rpk",
-   "icon": "icons/com.rpk.kizuna-c4e404bfc7a4.png",
-   "iconSha256": "c4e404bfc7a487c6ac28704a60be0adbf9f4ccda0ecc497c62fcc82a5076dcd0",
+   "size": 541890,
+   "sha256": "deceffa7302d56677318230c96b5007892b4dc6fc7d7f536ab4e64a2551d8c4f",
+   "file": "packages/com.rpk.kizuna-1.0.2.rpk",
+   "icon": "icons/com.rpk.kizuna-df3227786d99.png",
+   "iconSha256": "df3227786d996d871c54e5445f2cbaeecc00b773bb6e8ddc0cbc0e53426742e7",
    "added": "2026-11-22",
-   "updated": "2026-11-22"
+   "updated": "2026-12-06"
   },
   {
    "id": "com.rpk.launchwidget",
@@ -274,27 +276,28 @@
   {
    "id": "com.rpk.snake",
    "name": "Snake",
-   "version": "1.0.0",
+   "version": "1.0.2",
    "description": "Guide the snake, eat the fruit, don't bite your tail",
    "categories": [
     "Game",
     "ArcadeGame"
    ],
    "permissions": [
-    "storage"
+    "storage",
+    "gpu"
    ],
-   "size": 10445,
-   "sha256": "89a4b70e14c8f78b31c25a51719ce5de115d190e2db25426d9ee1f8e0a16f5d3",
-   "file": "packages/com.rpk.snake-1.0.0.rpk",
-   "icon": "icons/com.rpk.snake-fb0641cce7c6.png",
-   "iconSha256": "fb0641cce7c614a4980a4151d3b945befa0017e8c9a059a9a87fc8e93d3d1ba4",
+   "size": 22426,
+   "sha256": "d7d4e2d43b422bc9ea85bb247d51ce766902c4ee5f5b54f9bab53eefc426a8c6",
+   "file": "packages/com.rpk.snake-1.0.2.rpk",
+   "icon": "icons/com.rpk.snake-f15535eb1b93.png",
+   "iconSha256": "f15535eb1b9335599e53350ce135de7ae3b6924ced99bf26150af7b91def457b",
    "added": "2026-11-22",
-   "updated": "2026-11-22"
+   "updated": "2026-12-06"
   },
   {
    "id": "com.rpk.tunetube",
    "name": "TuneTube",
-   "version": "1.0.0",
+   "version": "1.2.1",
    "description": "Search YouTube, listen to audio only, and save tracks with their cover art to your Music folder.",
    "categories": [
     "Music",
@@ -308,14 +311,14 @@
     "net.listen:8766",
     "fs.write:~/Music"
    ],
-   "size": 32474517,
-   "sha256": "9d0aff86ee020413c57e495c530c7a3a89b655ac62b9fc84cfb7b67c9af34c4e",
-   "file": "packages/com.rpk.tunetube-1.0.0.rpk",
+   "size": 33908069,
+   "sha256": "a0afd91bfc56141a45bb6637d6652f4699b000c721d064219be8b935bcc2ac7b",
+   "file": "packages/com.rpk.tunetube-1.2.1.rpk",
    "kind": "web+backend",
-   "icon": "icons/com.rpk.tunetube-589efc8d1c79.png",
-   "iconSha256": "589efc8d1c79aa33da3f73646328a4fd1b5845912dcd71503d5200a6285023ed",
+   "icon": "icons/com.rpk.tunetube-487994e6adf8.png",
+   "iconSha256": "487994e6adf866fad44e1f28b3cdf143ca78719eaf798328bb33c8dc5f47d1f3",
    "added": "2026-11-22",
-   "updated": "2026-11-22"
+   "updated": "2026-12-06"
   },
   {
    "id": "night-pages@rpk",
