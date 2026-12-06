@@ -1,7 +1,7 @@
 {
  "name": "Mega Store",
  "format": 2,
- "generated": 1795986915,
+ "generated": 1796565085,
  "apps": [
   {
    "id": "clean-links@rpk",
@@ -341,6 +341,126 @@
    "updated": "2026-11-25"
   },
   {
+   "id": "org.rpk.cursor.pebble-dark",
+   "name": "Pebble Dark pointers",
+   "version": "1.0.0",
+   "description": "Graphite pointers with a white outline, easy to see on bright pages. Includes every pointer shape, sizes 24 to 96, and an animated busy spinner.",
+   "categories": [
+    "Customization"
+   ],
+   "permissions": [],
+   "size": 1109744,
+   "sha256": "646dc692430d4e06233073b1a9faaf424b9b3ecb3164c4c4f6543a1b40c77200",
+   "file": "packages/org.rpk.cursor.pebble-dark-1.0.0.rpk",
+   "developer": "RPK",
+   "license": "CC0-1.0",
+   "cursor": {
+    "theme": "app",
+    "name": "Pebble Dark",
+    "sizes": [
+     24,
+     32,
+     48,
+     64,
+     96
+    ]
+   },
+   "icon": "icons/org.rpk.cursor.pebble-dark-15df502349ab.png",
+   "iconSha256": "15df502349ab0866b8a99f7f71025ad7af41429c5fb19f1e38d3a5ff93e501c1",
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "org.rpk.cursor.pebble-light",
+   "name": "Pebble Light pointers",
+   "version": "1.0.0",
+   "description": "Soft white pointers with a dark outline and a blue accent. Includes every pointer shape, sizes 24 to 96, and an animated busy spinner.",
+   "categories": [
+    "Customization"
+   ],
+   "permissions": [],
+   "size": 1079015,
+   "sha256": "62f8ccbb3e0bb12c77adf0a3568797983b90a16e9c0a22a77b547f510c45288e",
+   "file": "packages/org.rpk.cursor.pebble-light-1.0.0.rpk",
+   "developer": "RPK",
+   "license": "CC0-1.0",
+   "cursor": {
+    "theme": "app",
+    "name": "Pebble Light",
+    "sizes": [
+     24,
+     32,
+     48,
+     64,
+     96
+    ]
+   },
+   "icon": "icons/org.rpk.cursor.pebble-light-a8b20ec892b8.png",
+   "iconSha256": "a8b20ec892b840e06a9100baada891b6c2771c085c2f31b5320edd2e869a005e",
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "org.rpk.cursor.pebble-ocean",
+   "name": "Pebble Ocean pointers",
+   "version": "1.0.0",
+   "description": "Blue pointers with a white outline that stand out on any background. Includes every pointer shape, sizes 24 to 96, and an animated busy spinner.",
+   "categories": [
+    "Customization"
+   ],
+   "permissions": [],
+   "size": 1076969,
+   "sha256": "0476c02b2a0c80db472b16dc2dc23b83651aa4b510b3ca37ee44e2b125a0b335",
+   "file": "packages/org.rpk.cursor.pebble-ocean-1.0.0.rpk",
+   "developer": "RPK",
+   "license": "CC0-1.0",
+   "cursor": {
+    "theme": "app",
+    "name": "Pebble Ocean",
+    "sizes": [
+     24,
+     32,
+     48,
+     64,
+     96
+    ]
+   },
+   "icon": "icons/org.rpk.cursor.pebble-ocean-731a0e7641a7.png",
+   "iconSha256": "731a0e7641a7cc9438c37a7338e0123e614ca382e3ea5f27d053965caa02ab6d",
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "org.rpk.cursor.pebble-sakura",
+   "name": "Pebble Sakura pointers",
+   "version": "1.0.0",
+   "description": "Cherry-blossom pink pointers with a deep plum outline. Includes every pointer shape, sizes 24 to 96, and an animated busy spinner.",
+   "categories": [
+    "Customization"
+   ],
+   "permissions": [],
+   "size": 1115356,
+   "sha256": "766b223dc33adea391d732387143b00a39e620ac55ac37c155f359dde40780c4",
+   "file": "packages/org.rpk.cursor.pebble-sakura-1.0.0.rpk",
+   "developer": "RPK",
+   "license": "CC0-1.0",
+   "cursor": {
+    "theme": "app",
+    "name": "Pebble Sakura",
+    "sizes": [
+     24,
+     32,
+     48,
+     64,
+     96
+    ]
+   },
+   "icon": "icons/org.rpk.cursor.pebble-sakura-2e909aaf61d7.png",
+   "iconSha256": "2e909aaf61d7988f831bcd7a1a43070b9500c56a50851506b6217684ba019b37",
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
    "id": "org.rpk.megastore",
    "name": "Mega Store",
    "version": "1.0.1",
@@ -361,6 +481,568 @@
    "iconSha256": "0af3c85b65f435ebc21649e915307753dc14b23b87443a5e7918a5d5042b0fd7",
    "added": "2026-11-29",
    "updated": "2026-11-29"
+  },
+  {
+   "id": "org.rpk.wall.store.contour",
+   "name": "Contour",
+   "version": "1.0.0",
+   "description": "A calm topographic map whose lines slowly shift like a living landscape.",
+   "categories": [
+    "Customization"
+   ],
+   "permissions": [],
+   "size": 554196,
+   "sha256": "be2ec2a96d607085b8faab50f80d93fcd9dfef0550273966d4570350d0a73591",
+   "file": "packages/org.rpk.wall.store.contour-1.0.0.rpk",
+   "developer": "RPK",
+   "license": "CC0-1.0",
+   "wallpaper": {
+    "type": "web",
+    "entry": "app/index.html",
+    "poster": "app/poster.png",
+    "options": [
+     {
+      "id": "palette",
+      "name": "Colours",
+      "type": "choice",
+      "default": "paper",
+      "choices": [
+       {
+        "value": "paper",
+        "label": "Paper"
+       },
+       {
+        "value": "ink",
+        "label": "Ink"
+       },
+       {
+        "value": "ocean",
+        "label": "Ocean"
+       },
+       {
+        "value": "forest",
+        "label": "Forest"
+       }
+      ]
+     },
+     {
+      "id": "speed",
+      "name": "Speed",
+      "type": "choice",
+      "default": "1",
+      "choices": [
+       {
+        "value": "0.5",
+        "label": "Slow"
+       },
+       {
+        "value": "1",
+        "label": "Normal"
+       },
+       {
+        "value": "1.8",
+        "label": "Fast"
+       },
+       {
+        "value": "0",
+        "label": "Still (no animation)"
+       }
+      ]
+     }
+    ]
+   },
+   "category": "Abstract",
+   "icon": "icons/org.rpk.wall.store.contour-2d09b45cb0e2.png",
+   "iconSha256": "2d09b45cb0e2c56c02e9c8e7ec024aac9b56343fdd92b5dd582fb094c1dbba0d",
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "org.rpk.wall.store.ember",
+   "name": "Ember",
+   "version": "1.0.0",
+   "description": "Warm glowing sparks drifting slowly upward through soft dark haze.",
+   "categories": [
+    "Customization"
+   ],
+   "permissions": [],
+   "size": 441965,
+   "sha256": "44baec99dbeed15b9d2915dab76f349d900177ccea88693b3d75d0e3cb92c85e",
+   "file": "packages/org.rpk.wall.store.ember-1.0.0.rpk",
+   "developer": "RPK",
+   "license": "CC0-1.0",
+   "wallpaper": {
+    "type": "web",
+    "entry": "app/index.html",
+    "poster": "app/poster.png",
+    "options": [
+     {
+      "id": "palette",
+      "name": "Colours",
+      "type": "choice",
+      "default": "fire",
+      "choices": [
+       {
+        "value": "fire",
+        "label": "Fire"
+       },
+       {
+        "value": "gold",
+        "label": "Gold"
+       },
+       {
+        "value": "violet",
+        "label": "Violet"
+       },
+       {
+        "value": "teal",
+        "label": "Teal"
+       }
+      ]
+     },
+     {
+      "id": "haze",
+      "name": "Haze",
+      "type": "toggle",
+      "default": true
+     },
+     {
+      "id": "speed",
+      "name": "Speed",
+      "type": "choice",
+      "default": "1",
+      "choices": [
+       {
+        "value": "0.5",
+        "label": "Slow"
+       },
+       {
+        "value": "1",
+        "label": "Normal"
+       },
+       {
+        "value": "1.8",
+        "label": "Fast"
+       },
+       {
+        "value": "0",
+        "label": "Still (no animation)"
+       }
+      ]
+     }
+    ]
+   },
+   "category": "Abstract",
+   "icon": "icons/org.rpk.wall.store.ember-1b65f5b1d797.png",
+   "iconSha256": "1b65f5b1d797c67366816be9d7b3fc3290f12cc246e76485e8ea499df7353f11",
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "org.rpk.wall.store.lagoon",
+   "name": "Lagoon",
+   "version": "1.0.0",
+   "description": "Sunlight dancing through clear shallow water over a sandy floor.",
+   "categories": [
+    "Customization"
+   ],
+   "permissions": [],
+   "size": 643234,
+   "sha256": "2ea345e892abfbeea67719eec1acdd261df18eaeb64e68528dfc62f28cb120dd",
+   "file": "packages/org.rpk.wall.store.lagoon-1.0.0.rpk",
+   "developer": "RPK",
+   "license": "CC0-1.0",
+   "wallpaper": {
+    "type": "web",
+    "entry": "app/index.html",
+    "poster": "app/poster.png",
+    "options": [
+     {
+      "id": "palette",
+      "name": "Colours",
+      "type": "choice",
+      "default": "tropical",
+      "choices": [
+       {
+        "value": "tropical",
+        "label": "Tropical"
+       },
+       {
+        "value": "deep",
+        "label": "Deep"
+       },
+       {
+        "value": "glacier",
+        "label": "Glacier"
+       },
+       {
+        "value": "sunset",
+        "label": "Sunset"
+       }
+      ]
+     },
+     {
+      "id": "speed",
+      "name": "Speed",
+      "type": "choice",
+      "default": "1",
+      "choices": [
+       {
+        "value": "0.5",
+        "label": "Slow"
+       },
+       {
+        "value": "1",
+        "label": "Normal"
+       },
+       {
+        "value": "1.8",
+        "label": "Fast"
+       },
+       {
+        "value": "0",
+        "label": "Still (no animation)"
+       }
+      ]
+     }
+    ]
+   },
+   "category": "Nature",
+   "icon": "icons/org.rpk.wall.store.lagoon-3c9c4284566c.png",
+   "iconSha256": "3c9c4284566c5726714e86de7c00a1df8690ff955433800eca749b0346a28fec",
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "org.rpk.wall.store.meadow",
+   "name": "Meadow Hills",
+   "version": "1.0.0",
+   "description": "Rolling green hills under a slow-moving sky that follows the time of day.",
+   "categories": [
+    "Customization"
+   ],
+   "permissions": [],
+   "size": 69467,
+   "sha256": "d8561d3fb5a4f2aa7884b24ddec86f4ddab4dcf139a1820cc8fc3b39b647ddca",
+   "file": "packages/org.rpk.wall.store.meadow-1.0.0.rpk",
+   "developer": "RPK",
+   "license": "CC0-1.0",
+   "wallpaper": {
+    "type": "web",
+    "entry": "app/index.html",
+    "poster": "app/poster.png",
+    "options": [
+     {
+      "id": "sky",
+      "name": "Sky",
+      "type": "choice",
+      "default": "day",
+      "choices": [
+       {
+        "value": "day",
+        "label": "Day"
+       },
+       {
+        "value": "golden",
+        "label": "Golden hour"
+       },
+       {
+        "value": "dusk",
+        "label": "Dusk"
+       },
+       {
+        "value": "night",
+        "label": "Night"
+       }
+      ]
+     },
+     {
+      "id": "speed",
+      "name": "Speed",
+      "type": "choice",
+      "default": "1",
+      "choices": [
+       {
+        "value": "0.5",
+        "label": "Slow"
+       },
+       {
+        "value": "1",
+        "label": "Normal"
+       },
+       {
+        "value": "1.8",
+        "label": "Fast"
+       },
+       {
+        "value": "0",
+        "label": "Still (no animation)"
+       }
+      ]
+     }
+    ]
+   },
+   "category": "Nature",
+   "icon": "icons/org.rpk.wall.store.meadow-c69e59aa4d2a.png",
+   "iconSha256": "c69e59aa4d2a7f3a8f9abbf79a2e4b69008f4246e18d4c2c6ec45823806bccc9",
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "org.rpk.wall.store.pic-dawn",
+   "name": "Dawn Hills",
+   "version": "1.0.0",
+   "description": "Rolling hills glowing in the golden hour.",
+   "categories": [
+    "Customization"
+   ],
+   "permissions": [],
+   "size": 118090,
+   "sha256": "c7f8a0ae2e545e548410d9e5de97b6bf3c2b62a05527a3d13deff59a7d57e3bb",
+   "file": "packages/org.rpk.wall.store.pic-dawn-1.0.0.rpk",
+   "developer": "RPK",
+   "license": "CC0-1.0",
+   "wallpaper": {
+    "type": "image",
+    "image": "app/wallpaper.png",
+    "thumbnail": "app/thumb.png"
+   },
+   "category": "Nature",
+   "icon": "icons/org.rpk.wall.store.pic-dawn-47eb7485dadd.png",
+   "iconSha256": "47eb7485daddff94ba562f782a6ee1eca5f3fe2b7fa8a673909bb7ea166bd5fe",
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "org.rpk.wall.store.pic-glass",
+   "name": "Glass Garden",
+   "version": "1.0.0",
+   "description": "Overlapping panes of pastel glass.",
+   "categories": [
+    "Customization"
+   ],
+   "permissions": [],
+   "size": 234824,
+   "sha256": "f0f3d5f049dabf0aeac0a187fdde0d7f866e5dfaf5156d83f81cf35f50030e00",
+   "file": "packages/org.rpk.wall.store.pic-glass-1.0.0.rpk",
+   "developer": "RPK",
+   "license": "CC0-1.0",
+   "wallpaper": {
+    "type": "image",
+    "image": "app/wallpaper.png",
+    "thumbnail": "app/thumb.png"
+   },
+   "category": "Abstract",
+   "icon": "icons/org.rpk.wall.store.pic-glass-4a501299833b.png",
+   "iconSha256": "4a501299833b9e5262901b463348c2e22f49d3774380335d9cd80007924798a7",
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "org.rpk.wall.store.pic-lagoon",
+   "name": "Lagoon Still",
+   "version": "1.0.0",
+   "description": "A clear tropical lagoon caught in a single sunny moment.",
+   "categories": [
+    "Customization"
+   ],
+   "permissions": [],
+   "size": 943397,
+   "sha256": "7783972a2d399762a93b761cb1882c3519016ae1caf5910fb573d28dd3adec6b",
+   "file": "packages/org.rpk.wall.store.pic-lagoon-1.0.0.rpk",
+   "developer": "RPK",
+   "license": "CC0-1.0",
+   "wallpaper": {
+    "type": "image",
+    "image": "app/wallpaper.png",
+    "thumbnail": "app/thumb.png"
+   },
+   "category": "Nature",
+   "icon": "icons/org.rpk.wall.store.pic-lagoon-ac1ae0faf81b.png",
+   "iconSha256": "ac1ae0faf81b41c456f5f5e624989c6ef41e35d0fc11588f75f7ec415f8b1761",
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "org.rpk.wall.store.pic-nebula",
+   "name": "Violet Deep",
+   "version": "1.0.0",
+   "description": "A quiet field of stars wrapped in violet dust.",
+   "categories": [
+    "Customization"
+   ],
+   "permissions": [],
+   "size": 896738,
+   "sha256": "5aa29d3f2eb971fc0cc16824d4c7ce7377295b917c0a01a6e920db9badb30106",
+   "file": "packages/org.rpk.wall.store.pic-nebula-1.0.0.rpk",
+   "developer": "RPK",
+   "license": "CC0-1.0",
+   "wallpaper": {
+    "type": "image",
+    "image": "app/wallpaper.png",
+    "thumbnail": "app/thumb.png"
+   },
+   "category": "Space & Sky",
+   "icon": "icons/org.rpk.wall.store.pic-nebula-c0d8ad3193c9.png",
+   "iconSha256": "c0d8ad3193c93947c126a8bb056be95f595376393a0b7034ef21f01ef25d2c1e",
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "org.rpk.wall.store.prism",
+   "name": "Prism",
+   "version": "1.0.0",
+   "description": "Soft panes of coloured glass slowly turning and overlapping.",
+   "categories": [
+    "Customization"
+   ],
+   "permissions": [],
+   "size": 186718,
+   "sha256": "bcbdb90f046c3080a4f47149101b18b6538ef0c49443e6e6a8d186e86a1d06de",
+   "file": "packages/org.rpk.wall.store.prism-1.0.0.rpk",
+   "developer": "RPK",
+   "license": "CC0-1.0",
+   "wallpaper": {
+    "type": "web",
+    "entry": "app/index.html",
+    "poster": "app/poster.png",
+    "options": [
+     {
+      "id": "palette",
+      "name": "Colours",
+      "type": "choice",
+      "default": "pastel",
+      "choices": [
+       {
+        "value": "pastel",
+        "label": "Pastel"
+       },
+       {
+        "value": "vivid",
+        "label": "Vivid"
+       },
+       {
+        "value": "mono",
+        "label": "Mono"
+       },
+       {
+        "value": "mint",
+        "label": "Mint"
+       }
+      ]
+     },
+     {
+      "id": "speed",
+      "name": "Speed",
+      "type": "choice",
+      "default": "1",
+      "choices": [
+       {
+        "value": "0.5",
+        "label": "Slow"
+       },
+       {
+        "value": "1",
+        "label": "Normal"
+       },
+       {
+        "value": "1.8",
+        "label": "Fast"
+       },
+       {
+        "value": "0",
+        "label": "Still (no animation)"
+       }
+      ]
+     }
+    ]
+   },
+   "category": "Abstract",
+   "icon": "icons/org.rpk.wall.store.prism-eed9ca5d8029.png",
+   "iconSha256": "eed9ca5d8029b363fe15cd87150c113e4f2c074264557694aa57f5efe0c42620",
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "org.rpk.wall.store.starfield",
+   "name": "Starfield",
+   "version": "1.0.0",
+   "description": "Gliding gently through deep space past layers of stars and faint dust.",
+   "categories": [
+    "Customization"
+   ],
+   "permissions": [],
+   "size": 528578,
+   "sha256": "9590935fbd1358db6d6dc9b65615b06e0f1f4b9dcf3ffbe7d6152b98a9723c86",
+   "file": "packages/org.rpk.wall.store.starfield-1.0.0.rpk",
+   "developer": "RPK",
+   "license": "CC0-1.0",
+   "wallpaper": {
+    "type": "web",
+    "entry": "app/index.html",
+    "poster": "app/poster.png",
+    "options": [
+     {
+      "id": "palette",
+      "name": "Colours",
+      "type": "choice",
+      "default": "night",
+      "choices": [
+       {
+        "value": "night",
+        "label": "Night"
+       },
+       {
+        "value": "nebula",
+        "label": "Nebula"
+       },
+       {
+        "value": "ice",
+        "label": "Ice"
+       },
+       {
+        "value": "gold",
+        "label": "Gold"
+       }
+      ]
+     },
+     {
+      "id": "dust",
+      "name": "Dust clouds",
+      "type": "toggle",
+      "default": true
+     },
+     {
+      "id": "speed",
+      "name": "Speed",
+      "type": "choice",
+      "default": "1",
+      "choices": [
+       {
+        "value": "0.5",
+        "label": "Slow"
+       },
+       {
+        "value": "1",
+        "label": "Normal"
+       },
+       {
+        "value": "1.8",
+        "label": "Fast"
+       },
+       {
+        "value": "0",
+        "label": "Still (no animation)"
+       }
+      ]
+     }
+    ]
+   },
+   "category": "Space & Sky",
+   "icon": "icons/org.rpk.wall.store.starfield-c696b620b7f4.png",
+   "iconSha256": "c696b620b7f4931c2e1798cacbb90984bdcbad00714d537e517f98db4ed51993",
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
   },
   {
    "id": "reader@megastore.local",
