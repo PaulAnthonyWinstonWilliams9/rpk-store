@@ -1,7 +1,7 @@
 {
  "name": "Mega Store",
  "format": 2,
- "generated": 1796574932,
+ "generated": 1796590294,
  "apps": [
   {
    "id": "clean-links@rpk",
@@ -24,6 +24,21 @@
    ],
    "icon": "icons/clean-links_rpk-2976b96b839d.png",
    "iconSha256": "2976b96b839dbb96f48ead6d07832c4050b96ed7bb1ffb476f163f498bfa832c",
+   "banner": {
+    "colors": [
+     "#16a37f",
+     "#43d17a"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/clean-links_rpk-s01-e0c1aa93a115.png",
+     "sha256": "e0c1aa93a1157ba8c42b285a020812562944e8be773fcdb8ac4603ccac23cc39",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-11-25",
    "updated": "2026-11-25"
   },
@@ -42,10 +57,24 @@
    "file": "packages/com.rpk.calculator-1.0.0.rpk",
    "icon": "icons/com.rpk.calculator-4af4beb2f239.png",
    "iconSha256": "4af4beb2f239da69ed31efdaf625ed75a34f3d56140ed7b7427f0502d8165253",
+   "banner": {
+    "colors": [
+     "#2b3445",
+     "#4a5568",
+     "#f59e0b"
+    ],
+    "angle": 120
+   },
    "screenshots": [
     {
-     "file": "screens/com.rpk.calculator-s01-7a9d103f14df.png",
-     "sha256": "7a9d103f14df960759aef5a9533ed43cf5e743336bb415bfe31dd5fa12f3a835",
+     "file": "screens/com.rpk.calculator-s01-f8c92682477f.png",
+     "sha256": "f8c92682477ff41bd2ccd914ac77c9b439690539991a149e0bcd3dc827535fa2",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/com.rpk.calculator-s02-c561e8740ecc.png",
+     "sha256": "c561e8740eccfe7d7504d3334d2b7c7aba3b3a0f18d5e07b212fd9b2cf44e35d",
      "width": 1280,
      "height": 800
     }
@@ -69,10 +98,29 @@
    "file": "packages/com.rpk.clock-1.0.0.rpk",
    "icon": "icons/com.rpk.clock-38c00e182d55.png",
    "iconSha256": "38c00e182d55a6c3a3cdd290a4ee5db40277b6f6378340bf721cfefd3026c113",
+   "banner": {
+    "colors": [
+     "#e8616a",
+     "#a3313c"
+    ],
+    "angle": 135
+   },
    "screenshots": [
     {
-     "file": "screens/com.rpk.clock-s01-531aa62e84c5.png",
-     "sha256": "531aa62e84c5cb2b8c021a6866321c5d0cc61799899af74438525d059ebf8483",
+     "file": "screens/com.rpk.clock-s01-fdcf3b133235.png",
+     "sha256": "fdcf3b133235808d276b743c60e2b0deb7265a03af498caa908a1dc4b68b1445",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/com.rpk.clock-s02-18a82c8f3a80.png",
+     "sha256": "18a82c8f3a806a73b32b2a7b4ab7839b19721b06466b7ad9a2f6a37a1736cb6d",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/com.rpk.clock-s03-40344c797a49.png",
+     "sha256": "40344c797a494672f67130c5e44967f9b46742fc543595d1e0114ab1e08b79cf",
      "width": 1280,
      "height": 800
     }
@@ -100,6 +148,21 @@
    },
    "icon": "icons/com.rpk.clockwidget-33303800736f.png",
    "iconSha256": "33303800736f8f2ee097903b259a4fb9ef447caf00b84c0929b0ea2948e6a8fc",
+   "banner": {
+    "colors": [
+     "#22a6ec",
+     "#0a5fa8"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/com.rpk.clockwidget-s01-8fb3cb9d21c4.png",
+     "sha256": "8fb3cb9d21c46776f9c92ae07932e40f0b0e8ca2ac9c7daa604c2d9cf5dd9569",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-11-28",
    "updated": "2026-11-28"
   },
@@ -125,10 +188,23 @@
    "file": "packages/com.rpk.communicate-0.2.0.rpk",
    "icon": "icons/com.rpk.communicate-33b290549e5b.png",
    "iconSha256": "33b290549e5b9fd44954be5a02fb9fcee32f9569ad7cac4f33fc424b169a0ba2",
+   "banner": {
+    "colors": [
+     "#3fb0ff",
+     "#0a66e0"
+    ],
+    "angle": 135
+   },
    "screenshots": [
     {
-     "file": "screens/com.rpk.communicate-s01-cddc0d02e249.png",
-     "sha256": "cddc0d02e24978a166f387f0859231e0f49bf10207774a48b9eb176ba413915f",
+     "file": "screens/com.rpk.communicate-s01-d56018d554ca.png",
+     "sha256": "d56018d554ca00cf70d7e3cafed0d9a81bbaccc1603fbcdf3596ee05c527f743",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/com.rpk.communicate-s02-be41178a567e.png",
+     "sha256": "be41178a567ef0a8deebc928577dfa36ff54d85d02f7423b56bb5ca2ae893478",
      "width": 1280,
      "height": 800
     }
@@ -156,6 +232,21 @@
    },
    "icon": "icons/com.rpk.companion-6bdd2e34ed8d.png",
    "iconSha256": "6bdd2e34ed8dcb02c9287f919bad00b6262fd6e2f542104b10c622f0d112f315",
+   "banner": {
+    "colors": [
+     "#ff7ab3",
+     "#e23d7e"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/com.rpk.companion-s01-582a81175241.png",
+     "sha256": "582a81175241fffa3048dd4f2011257a4cee62749157a472a88b1a9e07ac722a",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-11-29",
    "updated": "2026-11-29"
   },
@@ -179,6 +270,27 @@
    "file": "packages/com.rpk.deskmate-1.0.3.rpk",
    "icon": "icons/com.rpk.deskmate-f718bbb57a7c.png",
    "iconSha256": "f718bbb57a7c5d24afaaf5058c910cb48ecb71e9a0e7bcd805356255bd63f3a1",
+   "banner": {
+    "colors": [
+     "#a77ce8",
+     "#5b3cc4"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/com.rpk.deskmate-s01-b2934754e9e1.png",
+     "sha256": "b2934754e9e15a70ecfcb0199cc7a858ed6e3ddc29c91224d1069a05867d4bf8",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/com.rpk.deskmate-s02-bbfbec4830a8.png",
+     "sha256": "bbfbec4830a864233d7823946977b992d47e2a09d2cd5423032cefbe7c85aa96",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-12-06",
    "updated": "2026-12-06"
   },
@@ -200,10 +312,23 @@
    "file": "packages/com.rpk.gridburst-1.0.1.rpk",
    "icon": "icons/com.rpk.gridburst-a34eb800d51d.png",
    "iconSha256": "a34eb800d51da35ee142170c34291f34a8785415d597fae2c413e37c2f3bb948",
+   "banner": {
+    "colors": [
+     "#8a6cf5",
+     "#4a2bb8"
+    ],
+    "angle": 135
+   },
    "screenshots": [
     {
-     "file": "screens/com.rpk.gridburst-s01-0ad77148c281.png",
-     "sha256": "0ad77148c281508fa76491d3dcdebe69ce377e606cce12d0e51a05aa9260a398",
+     "file": "screens/com.rpk.gridburst-s01-492e2b2ab4c9.png",
+     "sha256": "492e2b2ab4c98b0822c84096680c829b0d340b321b505aa5b8df40a0a7fa4b81",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/com.rpk.gridburst-s02-10da9227e1d8.png",
+     "sha256": "10da9227e1d86103d2848c6630ffa7107e04ef345dbeafb3d28096b2fb4d72c2",
      "width": 1280,
      "height": 800
     }
@@ -232,10 +357,24 @@
    "file": "packages/com.rpk.kizuna-1.0.2.rpk",
    "icon": "icons/com.rpk.kizuna-df3227786d99.png",
    "iconSha256": "df3227786d996d871c54e5445f2cbaeecc00b773bb6e8ddc0cbc0e53426742e7",
+   "banner": {
+    "colors": [
+     "#ffb38a",
+     "#f0447f",
+     "#c42f6e"
+    ],
+    "angle": 120
+   },
    "screenshots": [
     {
-     "file": "screens/com.rpk.kizuna-s01-e6ae43cba996.png",
-     "sha256": "e6ae43cba996b4ec3db1582cc9c51acf4da585be8917ab5f94b036d3f558ae93",
+     "file": "screens/com.rpk.kizuna-s01-17dbed5a4d87.png",
+     "sha256": "17dbed5a4d8743dfd8bf5888a581643b4522f185d0e3e689f8aa64a31429e9fe",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/com.rpk.kizuna-s02-a3c8f36979e0.png",
+     "sha256": "a3c8f36979e061197457e080e49613f61105d63683cd5955721af79e1f368ebe",
      "width": 1280,
      "height": 800
     }
@@ -263,6 +402,21 @@
    },
    "icon": "icons/com.rpk.launchwidget-5f59d8c1291e.png",
    "iconSha256": "5f59d8c1291e26fdc0a4b5bb554a59db0b52eb3d20851158019a7fa9e075491c",
+   "banner": {
+    "colors": [
+     "#b552dc",
+     "#6a1fa0"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/com.rpk.launchwidget-s01-7f5fdc1c934b.png",
+     "sha256": "7f5fdc1c934bd92b02f070009c02df45e451f2afbb1797e963f63a3a4291f8b2",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-11-28",
    "updated": "2026-11-28"
   },
@@ -285,10 +439,23 @@
    "file": "packages/com.rpk.notes-1.0.0.rpk",
    "icon": "icons/com.rpk.notes-6ec3058e6c46.png",
    "iconSha256": "6ec3058e6c461bee56f0d650830596065c443984ef4f78152a628dd4573472cf",
+   "banner": {
+    "colors": [
+     "#79b0ff",
+     "#3b6fe0"
+    ],
+    "angle": 135
+   },
    "screenshots": [
     {
-     "file": "screens/com.rpk.notes-s01-977927a7809a.png",
-     "sha256": "977927a7809abacfde3f2546f620190f5b4c8910c74c2a156ef8326074060ba5",
+     "file": "screens/com.rpk.notes-s01-9e47f4aa6638.png",
+     "sha256": "9e47f4aa6638e2480a598697fe95bb7641b046a58e22654a878e2407cccbe68b",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/com.rpk.notes-s02-c819d342c5ff.png",
+     "sha256": "c819d342c5ffe3c0676c66258468c70b7519a0b10f632336419fe02ea5482bb4",
      "width": 1280,
      "height": 800
     }
@@ -317,6 +484,22 @@
    },
    "icon": "icons/com.rpk.noteswidget-dea22c3c24af.png",
    "iconSha256": "dea22c3c24af512f383b658c4b97c88e75c62ce4f7e96d0f148d6972cc43005d",
+   "banner": {
+    "colors": [
+     "#ffd166",
+     "#f59e0b"
+    ],
+    "angle": 135,
+    "text": "dark"
+   },
+   "screenshots": [
+    {
+     "file": "screens/com.rpk.noteswidget-s01-8d3be313a184.png",
+     "sha256": "8d3be313a184fe7c5d8e58386a116f28a773d05c11ca94f3e830976059bcc273",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-11-28",
    "updated": "2026-12-06"
   },
@@ -341,6 +524,21 @@
    },
    "icon": "icons/com.rpk.searchwidget-d29a8f7cc47a.png",
    "iconSha256": "d29a8f7cc47a643c571554c94dfd4a73ffc86fefc4b99616e88885e97f42d490",
+   "banner": {
+    "colors": [
+     "#4ea04e",
+     "#1f5f22"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/com.rpk.searchwidget-s01-a3828dada13a.png",
+     "sha256": "a3828dada13a02815cb9cf07909264ea8f236a92e20c5e521f223f5ccb105cd8",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-11-28",
    "updated": "2026-11-28"
   },
@@ -362,10 +560,23 @@
    "file": "packages/com.rpk.snake-1.0.2.rpk",
    "icon": "icons/com.rpk.snake-f15535eb1b93.png",
    "iconSha256": "f15535eb1b9335599e53350ce135de7ae3b6924ced99bf26150af7b91def457b",
+   "banner": {
+    "colors": [
+     "#a8d65a",
+     "#4e8f1c"
+    ],
+    "angle": 135
+   },
    "screenshots": [
     {
-     "file": "screens/com.rpk.snake-s01-54234c34ace4.png",
-     "sha256": "54234c34ace4da2b2482dba96582b0c4179588315a604a4b5bff6f35454ef63b",
+     "file": "screens/com.rpk.snake-s01-07c9c69c0f74.png",
+     "sha256": "07c9c69c0f741a1c15f8d67a7b8624bd014f786bf90af461c4ec8c6feab65471",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/com.rpk.snake-s02-334a022a1a44.png",
+     "sha256": "334a022a1a4407798de56cbe40cad2ffde24430ba3c927220814fd74a8855976",
      "width": 1280,
      "height": 800
     }
@@ -391,16 +602,23 @@
    "file": "packages/com.rpk.solitaire-2.0.0.rpk",
    "icon": "icons/com.rpk.solitaire-10ca6a3d0acd.png",
    "iconSha256": "10ca6a3d0acde227820327bd4d810200d19c2a3436c12d0f7b54ca01d4c8de42",
+   "banner": {
+    "colors": [
+     "#1f8a5c",
+     "#0f5a3c"
+    ],
+    "angle": 135
+   },
    "screenshots": [
     {
-     "file": "screens/com.rpk.solitaire-s01-cc9f6ef486ac.png",
-     "sha256": "cc9f6ef486acd2404108389424e3594807169b6a7dafdf2de02dcd56c381c2e0",
+     "file": "screens/com.rpk.solitaire-s01-c444b7c57585.png",
+     "sha256": "c444b7c575857bc7a35d5541af2c96fab21e88bf33161428ad908b9d6b46a2e3",
      "width": 1280,
      "height": 800
     },
     {
-     "file": "screens/com.rpk.solitaire-s02-1303e47ac9c2.png",
-     "sha256": "1303e47ac9c2a84f9c7bf3f9bcb36184d7d44a33f32bab86b5b05cf4af3e41bc",
+     "file": "screens/com.rpk.solitaire-s02-3378ec8eb79f.png",
+     "sha256": "3378ec8eb79fae540f95642000f3b5c64361375cc7684621b57009c47b8f5242",
      "width": 1280,
      "height": 800
     }
@@ -429,6 +647,34 @@
    "file": "packages/com.rpk.tsuzuki-1.2.1.rpk",
    "icon": "icons/com.rpk.tsuzuki-336c5f708c7f.png",
    "iconSha256": "336c5f708c7fd7d6682b5ae748c98d7c1e563458d8331b78cc8a678383b81611",
+   "banner": {
+    "colors": [
+     "#e85d9a",
+     "#b54ad6",
+     "#6c22a6"
+    ],
+    "angle": 120
+   },
+   "screenshots": [
+    {
+     "file": "screens/com.rpk.tsuzuki-s01-47eb0a667f9b.png",
+     "sha256": "47eb0a667f9bd506efdb20fe0c3f1567e2c5978b424aadc35443208f71f6134b",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/com.rpk.tsuzuki-s02-bec8bb1d653a.png",
+     "sha256": "bec8bb1d653a8a036b1ce4ac7f07a28cf987b0ad43329cf1d5706c9a0c792de7",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/com.rpk.tsuzuki-s03-85cd991fc00f.png",
+     "sha256": "85cd991fc00f8bd60e38182d5705cc5bc8f8fe66fbe7b77785e33d8ebbf9bc7a",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-12-06",
    "updated": "2026-12-06"
   },
@@ -455,6 +701,27 @@
    "kind": "web+backend",
    "icon": "icons/com.rpk.tunetube-487994e6adf8.png",
    "iconSha256": "487994e6adf866fad44e1f28b3cdf143ca78719eaf798328bb33c8dc5f47d1f3",
+   "banner": {
+    "colors": [
+     "#ffae4a",
+     "#ff5e1a"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/com.rpk.tunetube-s01-f727f33389ce.png",
+     "sha256": "f727f33389ce5574567af06682da2789db22140baf82e84e95218a8df88bd1a0",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/com.rpk.tunetube-s02-e02e34df1def.png",
+     "sha256": "e02e34df1defed566cb8525413763cd14bdfab3cb00ca5b283b3bc4cd8433f8a",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-11-22",
    "updated": "2026-12-06"
   },
@@ -479,6 +746,27 @@
    ],
    "icon": "icons/night-pages_rpk-495c319e6d42.png",
    "iconSha256": "495c319e6d421d27feb019cd6ccb4c749dd18494e1fec47b3b28b868950875b2",
+   "banner": {
+    "colors": [
+     "#4a50b8",
+     "#141a4a"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/night-pages_rpk-s01-49dbf8bfc2c3.png",
+     "sha256": "49dbf8bfc2c3091135d51bca440809cd8d11f92afa0dab64ed808f638d0a907e",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/night-pages_rpk-s02-e8039d6eaa4a.png",
+     "sha256": "e8039d6eaa4a5041777952c345f62d49096f8f3b5f754b36aa52e9827af3a54c",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-11-25",
    "updated": "2026-11-25"
   },
@@ -509,6 +797,27 @@
    },
    "icon": "icons/org.rpk.cursor.pebble-dark-15df502349ab.png",
    "iconSha256": "15df502349ab0866b8a99f7f71025ad7af41429c5fb19f1e38d3a5ff93e501c1",
+   "banner": {
+    "colors": [
+     "#454b59",
+     "#1d2027"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/org.rpk.cursor.pebble-dark-s01-9d3dfee867e3.png",
+     "sha256": "9d3dfee867e3e14c5aeef8986be19d8a3ceaa99691c1758159258bb55645fde5",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.cursor.pebble-dark-s02-5509575f93fe.png",
+     "sha256": "5509575f93feb9ce14a336cfd9b98030ea1f49b2d51436de95279d819dc8d4ed",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-12-06",
    "updated": "2026-12-06"
   },
@@ -539,6 +848,28 @@
    },
    "icon": "icons/org.rpk.cursor.pebble-light-a8b20ec892b8.png",
    "iconSha256": "a8b20ec892b840e06a9100baada891b6c2771c085c2f31b5320edd2e869a005e",
+   "banner": {
+    "colors": [
+     "#f4f7fc",
+     "#cbd8ec"
+    ],
+    "angle": 135,
+    "text": "dark"
+   },
+   "screenshots": [
+    {
+     "file": "screens/org.rpk.cursor.pebble-light-s01-8f2c84781e42.png",
+     "sha256": "8f2c84781e42d8ede445d0fee80e1945a22b6c993b21bbffface4dc556bce6b8",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.cursor.pebble-light-s02-0e646269b633.png",
+     "sha256": "0e646269b63371a9b5a8b60812d35784600186c8717535319397c1f5b50b0bb9",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-12-06",
    "updated": "2026-12-06"
   },
@@ -569,6 +900,27 @@
    },
    "icon": "icons/org.rpk.cursor.pebble-ocean-731a0e7641a7.png",
    "iconSha256": "731a0e7641a7cc9438c37a7338e0123e614ca382e3ea5f27d053965caa02ab6d",
+   "banner": {
+    "colors": [
+     "#5ab0ff",
+     "#0b4f9c"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/org.rpk.cursor.pebble-ocean-s01-424cd3300ae7.png",
+     "sha256": "424cd3300ae71a3d53d09b66aef44d65d2dd0b3f145eb4c5a6f8d96c3b43e2fc",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.cursor.pebble-ocean-s02-cb45c7eccaa8.png",
+     "sha256": "cb45c7eccaa82dad1c372f9b719fddd65a28d34b125cb7cc89fe27a3b27fe6b8",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-12-06",
    "updated": "2026-12-06"
   },
@@ -599,13 +951,34 @@
    },
    "icon": "icons/org.rpk.cursor.pebble-sakura-2e909aaf61d7.png",
    "iconSha256": "2e909aaf61d7988f831bcd7a1a43070b9500c56a50851506b6217684ba019b37",
+   "banner": {
+    "colors": [
+     "#ffb3d3",
+     "#d94f8a"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/org.rpk.cursor.pebble-sakura-s01-61e7d54ab683.png",
+     "sha256": "61e7d54ab683377a08b3c841f5144e1bffc5a3a9c1a17788af3d16d030f248f8",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.cursor.pebble-sakura-s02-cf3fe1bd0f2e.png",
+     "sha256": "cf3fe1bd0f2e3a720f098f56485f11b0b6e19361e8832be2b55f72487d21148f",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-12-06",
    "updated": "2026-12-06"
   },
   {
    "id": "org.rpk.megastore",
    "name": "Mega Store",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "description": "Find, install and update apps",
    "categories": [
     "System",
@@ -615,12 +988,51 @@
     "storage",
     "packages"
    ],
-   "size": 39342,
-   "sha256": "1ba16a5b344b44fef0dd188fba44169440f19ac7605819646aea52a65ab086bb",
-   "file": "packages/org.rpk.megastore-1.0.5.rpk",
+   "size": 39871,
+   "sha256": "5e5149f151a7658a9b943caeb071f924bc94edcd92b602bfa3da47bbf4a349b9",
+   "file": "packages/org.rpk.megastore-1.0.6.rpk",
    "system": true,
    "icon": "icons/org.rpk.megastore-0af3c85b65f4.png",
    "iconSha256": "0af3c85b65f435ebc21649e915307753dc14b23b87443a5e7918a5d5042b0fd7",
+   "banner": {
+    "colors": [
+     "#5b6ae0",
+     "#2a3596"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/org.rpk.megastore-s01-1a9e27ba021f.png",
+     "sha256": "1a9e27ba021fddab9e8873fb39a43745ac29029e6aed3a9cbe4254d02b12afea",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.megastore-s02-2a37e1c82c8b.png",
+     "sha256": "2a37e1c82c8b9f3d7545a3b9e8e60210f4407564e7f4068cd798b231f49b284e",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.megastore-s03-7a0c112242a6.png",
+     "sha256": "7a0c112242a6ec2dc7775665d143837712cc03bc6d751235ab32da665396baeb",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.megastore-s04-3d1eec4ae054.png",
+     "sha256": "3d1eec4ae05481b43044b95a97b6a3744d519e109f4a82f0648d25e9e358113a",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.megastore-s05-8fa9af620f0b.png",
+     "sha256": "8fa9af620f0bcbccd843734c916cae4d7c97a07df945926424b6d4458a110449",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-11-29",
    "updated": "2026-12-06"
   },
@@ -696,6 +1108,41 @@
    "category": "Abstract",
    "icon": "icons/org.rpk.wall.store.contour-2d09b45cb0e2.png",
    "iconSha256": "2d09b45cb0e2c56c02e9c8e7ec024aac9b56343fdd92b5dd582fb094c1dbba0d",
+   "banner": {
+    "text": "dark"
+   },
+   "bannerImage": {
+    "file": "screens/org.rpk.wall.store.contour-banner-a3cfbea9dc4d.png",
+    "sha256": "a3cfbea9dc4d07bae395165f331f3cb9a2077eab4e512f9ff3c7d54bfb9954ae",
+    "width": 1280,
+    "height": 441
+   },
+   "screenshots": [
+    {
+     "file": "screens/org.rpk.wall.store.contour-s01-75c0d23c504d.png",
+     "sha256": "75c0d23c504d62953268ed3ea0d86b8873504fb85c8932728f498b9fece23fdf",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.contour-s02-f61bdcca179d.png",
+     "sha256": "f61bdcca179d362a5cf5d6e93af553907cafbdb0161d2b55d6f02b54e7017b83",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.contour-s03-36d4b8cc1174.png",
+     "sha256": "36d4b8cc1174bf9adc51d4db3ae7a117c019a866879b1c7eccc3c646d4c25ded",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.contour-s04-d5ce2fcf0cd0.png",
+     "sha256": "d5ce2fcf0cd0d7aa70ed874b858546d09135814a1a3ded25ec9b87500407dca1",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-12-06",
    "updated": "2026-12-06"
   },
@@ -777,6 +1224,38 @@
    "category": "Abstract",
    "icon": "icons/org.rpk.wall.store.ember-1b65f5b1d797.png",
    "iconSha256": "1b65f5b1d797c67366816be9d7b3fc3290f12cc246e76485e8ea499df7353f11",
+   "bannerImage": {
+    "file": "screens/org.rpk.wall.store.ember-banner-121c179cc244.png",
+    "sha256": "121c179cc24447dd6f3a220717d35900a1a5e21fd5a66d0b998527002137c2c6",
+    "width": 1280,
+    "height": 441
+   },
+   "screenshots": [
+    {
+     "file": "screens/org.rpk.wall.store.ember-s01-edbf9f733c55.png",
+     "sha256": "edbf9f733c55de824d6fc48519b891dbfedbaf6ace53015f4bc7111cfcd2c55d",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.ember-s02-72cd55fa263e.png",
+     "sha256": "72cd55fa263ec08d72971baae4259eeba8361f9df2d6887328df58ea39d71891",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.ember-s03-dba683cd2d3f.png",
+     "sha256": "dba683cd2d3ffc403d76c8bc947198fbe14682d0402273b863c2243c9dfb6f58",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.ember-s04-04de50a563ad.png",
+     "sha256": "04de50a563ada953e016c518a3800679035038bc0b904c86c2095c563c5aab86",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-12-06",
    "updated": "2026-12-06"
   },
@@ -852,6 +1331,38 @@
    "category": "Nature",
    "icon": "icons/org.rpk.wall.store.lagoon-3c9c4284566c.png",
    "iconSha256": "3c9c4284566c5726714e86de7c00a1df8690ff955433800eca749b0346a28fec",
+   "bannerImage": {
+    "file": "screens/org.rpk.wall.store.lagoon-banner-181819669694.png",
+    "sha256": "181819669694d31fa5e8bd7f0a07c5f410235115ebcdc01ddcb9ba8ce883cddf",
+    "width": 1280,
+    "height": 441
+   },
+   "screenshots": [
+    {
+     "file": "screens/org.rpk.wall.store.lagoon-s01-e82e8d497780.png",
+     "sha256": "e82e8d4977804318bdf82e2225086e5d14075228d892d7923526ac6e6b5c98f5",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.lagoon-s02-0e8b4d4a6b32.png",
+     "sha256": "0e8b4d4a6b326952687465404f8a966179cdc90628c3ea5ff2517cb6de44239f",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.lagoon-s03-03194f5b8198.png",
+     "sha256": "03194f5b8198587bbcc3d17f1c0f0061c248238af999af4d2ea3ed2bac1b0ce9",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.lagoon-s04-ac4ec1559cee.png",
+     "sha256": "ac4ec1559cee549c07ac1cc319f0795233bcf2be81ac6ed455a7ffe1fef03ba4",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-12-06",
    "updated": "2026-12-06"
   },
@@ -927,6 +1438,38 @@
    "category": "Nature",
    "icon": "icons/org.rpk.wall.store.meadow-c69e59aa4d2a.png",
    "iconSha256": "c69e59aa4d2a7f3a8f9abbf79a2e4b69008f4246e18d4c2c6ec45823806bccc9",
+   "bannerImage": {
+    "file": "screens/org.rpk.wall.store.meadow-banner-f202aee22617.png",
+    "sha256": "f202aee226178d76ca26431c09ebd8d0db62ca14d618dfcec90e07757153aa9a",
+    "width": 1280,
+    "height": 441
+   },
+   "screenshots": [
+    {
+     "file": "screens/org.rpk.wall.store.meadow-s01-7ebe432fdc39.png",
+     "sha256": "7ebe432fdc39f61aa9768143f2a09d0408bfb200a809e85c8c845b66b1d8371a",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.meadow-s02-a39876261279.png",
+     "sha256": "a39876261279e203d0e41cef4c3480892a89497b5506a9829c9c26f59bf8dac5",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.meadow-s03-46ec65deff38.png",
+     "sha256": "46ec65deff3850e638c262fd55845f9933764c77a7a5a91d0c2f01b50b37075d",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.meadow-s04-f0941beb22cf.png",
+     "sha256": "f0941beb22cf5fd025a8e1fd985367701cb00cc3b8815fdab0997814119b3588",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-12-06",
    "updated": "2026-12-06"
   },
@@ -1015,6 +1558,44 @@
      "name": "Quiet Depths"
     }
    ],
+   "bannerImage": {
+    "file": "screens/org.rpk.wall.store.pack-calm-waters-banner-3a555584478b.png",
+    "sha256": "3a555584478b2288d09c2d7455c3f484809ef06fca246646894aa233d515826f",
+    "width": 1280,
+    "height": 441
+   },
+   "screenshots": [
+    {
+     "file": "screens/org.rpk.wall.store.pack-calm-waters-s01-f7d07a1de71f.png",
+     "sha256": "f7d07a1de71f4c5f4ebf4fdee02d132b42e068ec943b8ca482026719fce6561b",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.pack-calm-waters-s02-52314a859043.png",
+     "sha256": "52314a85904368e9c72fa8012c0c4c84d3810c54c75760df60e97d6f06831a38",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.pack-calm-waters-s03-5f744097736b.png",
+     "sha256": "5f744097736b1d89b7c98fe917af0f952cfc426a5cb3d1ea26243ca400dcf0c5",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.pack-calm-waters-s04-05538272a7ef.png",
+     "sha256": "05538272a7ef6dfa986766b4785d979f5518ca1685262394f2c4077e55d8780c",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.pack-calm-waters-s05-1b0eb20469e0.png",
+     "sha256": "1b0eb20469e02c42327d9385298b92d999452d20ef4d9cba549c58fba0ff1e63",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-12-06",
    "updated": "2026-12-06"
   },
@@ -1083,6 +1664,38 @@
      "name": "Night"
     }
    ],
+   "bannerImage": {
+    "file": "screens/org.rpk.wall.store.pack-hill-hours-banner-7b29408860f9.png",
+    "sha256": "7b29408860f9007c288f41bd068782257583cf9f3e5561598b951c4163845601",
+    "width": 1280,
+    "height": 441
+   },
+   "screenshots": [
+    {
+     "file": "screens/org.rpk.wall.store.pack-hill-hours-s01-a08e2899e090.png",
+     "sha256": "a08e2899e090f799daa7599d570a5858a584a86dc6727ed47bd4ecefa2b0f8f8",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.pack-hill-hours-s02-5be25bd6636a.png",
+     "sha256": "5be25bd6636a690063d7d025571db27a23afb49e68ef3f4c0b47da3acba01a6d",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.pack-hill-hours-s03-8d1c8eb5f44e.png",
+     "sha256": "8d1c8eb5f44e97b567f8b76b07f95bb840c4c3e145ffc729b3d2f814b72b2042",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.pack-hill-hours-s04-2bcc7aa6f6ad.png",
+     "sha256": "2bcc7aa6f6adf87d3174306d65ce081da7c325af4ab9d835a74018d7cddecd50",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-12-06",
    "updated": "2026-12-06"
   },
@@ -1108,6 +1721,20 @@
    "category": "Nature",
    "icon": "icons/org.rpk.wall.store.pic-dawn-47eb7485dadd.png",
    "iconSha256": "47eb7485daddff94ba562f782a6ee1eca5f3fe2b7fa8a673909bb7ea166bd5fe",
+   "bannerImage": {
+    "file": "screens/org.rpk.wall.store.pic-dawn-banner-9d6a11c14da6.png",
+    "sha256": "9d6a11c14da6636f93a7c660a5885226c9741ba1e29701ad5bc00239e2d14554",
+    "width": 1280,
+    "height": 441
+   },
+   "screenshots": [
+    {
+     "file": "screens/org.rpk.wall.store.pic-dawn-s01-32b1d62b96a1.png",
+     "sha256": "32b1d62b96a1252381d635ed09f96a731fcff943be8f26680b76c5da7b7d2224",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-12-06",
    "updated": "2026-12-06"
   },
@@ -1133,6 +1760,23 @@
    "category": "Abstract",
    "icon": "icons/org.rpk.wall.store.pic-glass-4a501299833b.png",
    "iconSha256": "4a501299833b9e5262901b463348c2e22f49d3774380335d9cd80007924798a7",
+   "banner": {
+    "text": "dark"
+   },
+   "bannerImage": {
+    "file": "screens/org.rpk.wall.store.pic-glass-banner-6453db55d741.png",
+    "sha256": "6453db55d7418031af1dca39f932ec0f0760eee0deb5b9a1f4240a258fb85262",
+    "width": 1280,
+    "height": 441
+   },
+   "screenshots": [
+    {
+     "file": "screens/org.rpk.wall.store.pic-glass-s01-ad4ab96b7aa5.png",
+     "sha256": "ad4ab96b7aa5ebb6cac9679287c4b847687adc243764d8f7b6f7020ebcfdc670",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-12-06",
    "updated": "2026-12-06"
   },
@@ -1158,6 +1802,20 @@
    "category": "Nature",
    "icon": "icons/org.rpk.wall.store.pic-lagoon-ac1ae0faf81b.png",
    "iconSha256": "ac1ae0faf81b41c456f5f5e624989c6ef41e35d0fc11588f75f7ec415f8b1761",
+   "bannerImage": {
+    "file": "screens/org.rpk.wall.store.pic-lagoon-banner-3a555584478b.png",
+    "sha256": "3a555584478b2288d09c2d7455c3f484809ef06fca246646894aa233d515826f",
+    "width": 1280,
+    "height": 441
+   },
+   "screenshots": [
+    {
+     "file": "screens/org.rpk.wall.store.pic-lagoon-s01-f7d07a1de71f.png",
+     "sha256": "f7d07a1de71f4c5f4ebf4fdee02d132b42e068ec943b8ca482026719fce6561b",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-12-06",
    "updated": "2026-12-06"
   },
@@ -1183,6 +1841,20 @@
    "category": "Space & Sky",
    "icon": "icons/org.rpk.wall.store.pic-nebula-c0d8ad3193c9.png",
    "iconSha256": "c0d8ad3193c93947c126a8bb056be95f595376393a0b7034ef21f01ef25d2c1e",
+   "bannerImage": {
+    "file": "screens/org.rpk.wall.store.pic-nebula-banner-c583aa3b84f3.png",
+    "sha256": "c583aa3b84f380c7bcbfdbc70b759bb914af142c18fbc1ed90aaae1df5877d35",
+    "width": 1280,
+    "height": 441
+   },
+   "screenshots": [
+    {
+     "file": "screens/org.rpk.wall.store.pic-nebula-s01-eaac81014689.png",
+     "sha256": "eaac8101468984a618454a6c89a5fe97473e7818f65826d4a1031109a20993d5",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-12-06",
    "updated": "2026-12-06"
   },
@@ -1258,6 +1930,41 @@
    "category": "Abstract",
    "icon": "icons/org.rpk.wall.store.prism-eed9ca5d8029.png",
    "iconSha256": "eed9ca5d8029b363fe15cd87150c113e4f2c074264557694aa57f5efe0c42620",
+   "banner": {
+    "text": "dark"
+   },
+   "bannerImage": {
+    "file": "screens/org.rpk.wall.store.prism-banner-94bcd9b47a9c.png",
+    "sha256": "94bcd9b47a9c610c8a5606f3169ab5bd7e1f446878735e5249df62e65b6e7897",
+    "width": 1280,
+    "height": 441
+   },
+   "screenshots": [
+    {
+     "file": "screens/org.rpk.wall.store.prism-s01-2eb9e39136d8.png",
+     "sha256": "2eb9e39136d890c40d81a3e3dcfdb22042716b0fa216cc7cbdb29ed3df4aea31",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.prism-s02-ef67a6435446.png",
+     "sha256": "ef67a643544661b961a526abd8f3bc1b12de50364e1c0323e3ed58082ed2112a",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.prism-s03-27a345b562b2.png",
+     "sha256": "27a345b562b2c9d890e57d6ec66ee0a733b12a9597d4cce8006877dc76e2801c",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.prism-s04-ca5e704ad3c1.png",
+     "sha256": "ca5e704ad3c16e9451d40fb139a5ee057ae0d02e38f1606b74b8ca82a11b4d8c",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-12-06",
    "updated": "2026-12-06"
   },
@@ -1339,6 +2046,38 @@
    "category": "Space & Sky",
    "icon": "icons/org.rpk.wall.store.starfield-c696b620b7f4.png",
    "iconSha256": "c696b620b7f4931c2e1798cacbb90984bdcbad00714d537e517f98db4ed51993",
+   "bannerImage": {
+    "file": "screens/org.rpk.wall.store.starfield-banner-db8bc60973a2.png",
+    "sha256": "db8bc60973a28177c9667f3b69c7be880ccb3e0952be1ccbb8fd155e541fbe34",
+    "width": 1280,
+    "height": 441
+   },
+   "screenshots": [
+    {
+     "file": "screens/org.rpk.wall.store.starfield-s01-3ae45c509aab.png",
+     "sha256": "3ae45c509aab1c3920359cbdda15b76d6021e6b259260ca8ef30bc414acda884",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.starfield-s02-7aa58c26fa08.png",
+     "sha256": "7aa58c26fa08ac02351b4be7bcfce2096479d7b8e4eb3e9605e8ccbfb3daadd5",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.starfield-s03-c2f9ed2fb38c.png",
+     "sha256": "c2f9ed2fb38cda197df57722b32ee90d41a96818e120f01ff70d1b5e7873dcf4",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.starfield-s04-5a9407db5c2f.png",
+     "sha256": "5a9407db5c2f442d24d93e92416e4cfc27e20a21a17b287a653d4706ec67cb6e",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-12-06",
    "updated": "2026-12-06"
   },
@@ -1362,6 +2101,21 @@
    ],
    "icon": "icons/reader_megastore.local-2175610afffa.png",
    "iconSha256": "2175610afffa9bc4245a09cb43968b9b3d04b1983180a09ef790e184febc3045",
+   "banner": {
+    "colors": [
+     "#4aa8f5",
+     "#1565c0"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/reader_megastore.local-s01-d6165332f20b.png",
+     "sha256": "d6165332f20b74c8acf694afc46f856d43276a1ecd94e1ba7e9c53d0c4b2ce8a",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-11-25",
    "updated": "2026-11-25"
   },
@@ -1386,6 +2140,27 @@
    ],
    "icon": "icons/shield_megastore.local-52602553be88.png",
    "iconSha256": "52602553be88cbd5718c243f4cf60bc11c1ae297fbbae0dbe9dded5fd0c9c721",
+   "banner": {
+    "colors": [
+     "#e2335f",
+     "#7b2fd0"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/shield_megastore.local-s01-16feeba3b843.png",
+     "sha256": "16feeba3b8438305819172be193ec5fa4c88d96de0685eec592e2b1cb861a6bb",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/shield_megastore.local-s02-e24729d5368c.png",
+     "sha256": "e24729d5368cdcd0da8b31f5711e51a513818b5ef5eb64caf65ee4b2c9bcf79e",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-11-25",
    "updated": "2026-11-25"
   },
@@ -1410,6 +2185,27 @@
    ],
    "icon": "icons/video-speed_rpk-a61c836b60fe.png",
    "iconSha256": "a61c836b60febac08f74c3089de6709ee7ef3702f17782ddac2615c90ba93e5a",
+   "banner": {
+    "colors": [
+     "#ff9a4d",
+     "#ee3b2b"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/video-speed_rpk-s01-30ef715e6d6a.png",
+     "sha256": "30ef715e6d6acfd2358e0be5cbc23b298f35784be183897e63aeab8d23ebf913",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/video-speed_rpk-s02-488737c576f7.png",
+     "sha256": "488737c576f78f35b402638004ab4dfd7e6c3635bbd29fc0387bbb2868eceec0",
+     "width": 1280,
+     "height": 800
+    }
+   ],
    "added": "2026-11-25",
    "updated": "2026-11-25"
   }
