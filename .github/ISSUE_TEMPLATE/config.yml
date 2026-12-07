@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: How to make an RPK app
+    url: https://github.com/PaulAnthonyWinstonWilliams9/rpk-store/blob/main/DEVELOPERS.md
+    about: Building, testing and packing an app on your RPK computer.

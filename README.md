@@ -50,6 +50,12 @@ Mouse pointers for the desktop and all apps. Once installed, they show up in **S
 
 ![Pointer themes](docs/screenshots/pointer-themes.png)
 
+## Make an app
+
+Anyone with an RPK computer can make apps for Mega Store. See **[DEVELOPERS.md](DEVELOPERS.md)**, then send your app
+with the **[Submit an app](https://github.com/PaulAnthonyWinstonWilliams9/rpk-store/issues/new?template=submit-app.yml)**
+form. Your developer name is shown on your apps, and people can search for it in the store.
+
 ## How it works
 
 ```
@@ -79,6 +85,10 @@ rpk-publish build      # check, list and sign everything
 rpk-publish verify     # check it the way RPK computers do
 rpk-publish upload     # commit + push; GitHub Pages serves it about a minute later
 ```
+
+A submission from the form is taken with `rpk-publish take <issue number>`. It downloads and checks the package and
+screenshots, and records the developer name. A name and an app id stay with the GitHub account that sent them first.
+Then run build, verify and upload, and close the issue.
 
 Packages over 95 MB can't go in this repository (GitHub's 100 MB file limit). Host them elsewhere with
 `rpk-publish build --packages-url`.

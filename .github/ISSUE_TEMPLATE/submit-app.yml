@@ -1,0 +1,82 @@
+name: Submit an app
+description: Send an app, game or widget you made for RPK to Mega Store (new app or a new version).
+title: "[App] "
+labels: ["app submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for building for RPK! Read [DEVELOPERS.md](https://github.com/PaulAnthonyWinstonWilliams9/rpk-store/blob/main/DEVELOPERS.md) first.
+        Every app is checked and reviewed by hand before it is listed. This issue is public, so don't put passwords or private details in it.
+  - type: input
+    id: developer
+    attributes:
+      label: Developer name
+      description: |
+        Shown on your apps in Mega Store, and people can search for it. 1-40 letters, digits, spaces and . & ' _ -
+        The name stays tied to your GitHub account: use the same name for every app and update you send.
+      placeholder: Alice Games
+    validations:
+      required: true
+  - type: input
+    id: appid
+    attributes:
+      label: App id
+      description: The "id" in your manifest.json, e.g. com.yourname.appname. It can't start with com.rpk or org.rpk.
+      placeholder: com.alicegames.startap
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The "version" in your manifest.json. An update must have a higher version than the one in the store.
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Is this a new app or an update?
+      options:
+        - New app
+        - Update
+    validations:
+      required: true
+  - type: textarea
+    id: package
+    attributes:
+      label: Package
+      description: |
+        Drag your package here. GitHub doesn't accept the .rpk ending, so either zip it (myapp.rpk inside myapp.zip)
+        or rename myapp.rpk to myapp.tgz. Make it with `rpk pack`, and run `rpk check` first. Up to 25 MB.
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Up to 5 PNG pictures of your app, ideally 1280x800. They are shown on your app's store page.
+  - type: textarea
+    id: about
+    attributes:
+      label: What it does
+      description: A few lines about your app, and for an update, what changed.
+    validations:
+      required: true
+  - type: textarea
+    id: permissions
+    attributes:
+      label: Why it needs its permissions
+      description: For each permission in your manifest beyond "storage", say why the app needs it.
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you send
+      options:
+        - label: I made this app myself (or have the right to publish it). It is not a copy of someone else's app, game, name or art.
+          required: true
+        - label: It follows the RPK design rules (single click, no pop-up windows) and passes `rpk check`.
+          required: true
+        - label: It does nothing hidden. It doesn't collect data the user isn't told about, and it has no ads that pretend to be part of the system.
+          required: true
