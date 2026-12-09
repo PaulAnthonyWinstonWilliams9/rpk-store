@@ -1,7 +1,7 @@
 {
  "name": "Mega Store",
  "format": 2,
- "generated": 1796591968,
+ "generated": 1796776208,
  "apps": [
   {
    "id": "clean-links@rpk",
@@ -55,6 +55,7 @@
    "size": 4114,
    "sha256": "600124cdca53eca9738298928196191d6b92b53134afb238e6cbc895020d6430",
    "file": "packages/com.rpk.calculator-1.0.0.rpk",
+   "developer": "RPK",
    "icon": "icons/com.rpk.calculator-4af4beb2f239.png",
    "iconSha256": "4af4beb2f239da69ed31efdaf625ed75a34f3d56140ed7b7427f0502d8165253",
    "banner": {
@@ -96,6 +97,7 @@
    "size": 6153,
    "sha256": "8929ce81f655bb9fb2bdf45b3cfdc045c37f74ad8aa33691c20a08bdb5ddb737",
    "file": "packages/com.rpk.clock-1.0.0.rpk",
+   "developer": "RPK",
    "icon": "icons/com.rpk.clock-38c00e182d55.png",
    "iconSha256": "38c00e182d55a6c3a3cdd290a4ee5db40277b6f6378340bf721cfefd3026c113",
    "banner": {
@@ -142,6 +144,7 @@
    "size": 19262,
    "sha256": "885902d3955bb982a98e0d6355cef6263a68fddce25408456ddf99e334bd597a",
    "file": "packages/com.rpk.clockwidget-1.0.1.rpk",
+   "developer": "RPK",
    "widget": {
     "width": 240,
     "height": 96
@@ -186,6 +189,7 @@
    "size": 33889,
    "sha256": "2fdcf76ff6418df3ac81d7c62ebccbc297876238aabfa46967fe49213e04920b",
    "file": "packages/com.rpk.communicate-0.2.0.rpk",
+   "developer": "RPK",
    "icon": "icons/com.rpk.communicate-33b290549e5b.png",
    "iconSha256": "33b290549e5b9fd44954be5a02fb9fcee32f9569ad7cac4f33fc424b169a0ba2",
    "banner": {
@@ -226,6 +230,7 @@
    "size": 46792,
    "sha256": "2b6e3d40ae46c08a0d9db762b5414bf25e2d93232df6c63221e90bb69e4bac68",
    "file": "packages/com.rpk.companion-1.1.0.rpk",
+   "developer": "RPK",
    "widget": {
     "width": 240,
     "height": 300
@@ -268,6 +273,7 @@
    "size": 7810693,
    "sha256": "c4c9b5076ce01b698d52601d3ec03cb5ae5af2613223e908f3e307a743c554d7",
    "file": "packages/com.rpk.deskmate-1.0.3.rpk",
+   "developer": "RPK",
    "icon": "icons/com.rpk.deskmate-f718bbb57a7c.png",
    "iconSha256": "f718bbb57a7c5d24afaaf5058c910cb48ecb71e9a0e7bcd805356255bd63f3a1",
    "banner": {
@@ -310,6 +316,7 @@
    "size": 27658,
    "sha256": "58af416f0c8964774d108f3782816e17fa1337b9143258277a9d60ab2bce0a5f",
    "file": "packages/com.rpk.gridburst-1.0.1.rpk",
+   "developer": "RPK",
    "icon": "icons/com.rpk.gridburst-a34eb800d51d.png",
    "iconSha256": "a34eb800d51da35ee142170c34291f34a8785415d597fae2c413e37c2f3bb948",
    "banner": {
@@ -355,6 +362,7 @@
    "size": 541890,
    "sha256": "deceffa7302d56677318230c96b5007892b4dc6fc7d7f536ab4e64a2551d8c4f",
    "file": "packages/com.rpk.kizuna-1.0.2.rpk",
+   "developer": "RPK",
    "icon": "icons/com.rpk.kizuna-df3227786d99.png",
    "iconSha256": "df3227786d996d871c54e5445f2cbaeecc00b773bb6e8ddc0cbc0e53426742e7",
    "banner": {
@@ -396,6 +404,7 @@
    "size": 19676,
    "sha256": "75c610ece67a59c07a0dcaf2236d94701115603c22ac873e13ad5d6dcd37d603",
    "file": "packages/com.rpk.launchwidget-1.0.0.rpk",
+   "developer": "RPK",
    "widget": {
     "width": 360,
     "height": 200
@@ -437,6 +446,7 @@
    "size": 4961,
    "sha256": "301279c7d0faad005b81710fe013388193e889f4068fde3a8e38261467ada2a8",
    "file": "packages/com.rpk.notes-1.0.0.rpk",
+   "developer": "RPK",
    "icon": "icons/com.rpk.notes-6ec3058e6c46.png",
    "iconSha256": "6ec3058e6c461bee56f0d650830596065c443984ef4f78152a628dd4573472cf",
    "banner": {
@@ -478,6 +488,7 @@
    "size": 19193,
    "sha256": "74d73415feed493eb2cc87146d5e92c8d295dfce9cddc38764dc00ea8c23026a",
    "file": "packages/com.rpk.noteswidget-1.1.0.rpk",
+   "developer": "RPK",
    "widget": {
     "width": 340,
     "height": 188
@@ -518,6 +529,7 @@
    "size": 22320,
    "sha256": "eeca85757badecf5effce97a9245fdd0b2540205ec5cacae4ad0a87ca45eb373",
    "file": "packages/com.rpk.searchwidget-1.2.3.rpk",
+   "developer": "RPK",
    "widget": {
     "width": 420,
     "height": 64
@@ -558,6 +570,7 @@
    "size": 22426,
    "sha256": "d7d4e2d43b422bc9ea85bb247d51ce766902c4ee5f5b54f9bab53eefc426a8c6",
    "file": "packages/com.rpk.snake-1.0.2.rpk",
+   "developer": "RPK",
    "icon": "icons/com.rpk.snake-f15535eb1b93.png",
    "iconSha256": "f15535eb1b9335599e53350ce135de7ae3b6924ced99bf26150af7b91def457b",
    "banner": {
@@ -600,6 +613,7 @@
    "size": 30218,
    "sha256": "2233a2bc6f0b8358e951f76a6ba021f543971bfa079dbbd148b4ea988eab254b",
    "file": "packages/com.rpk.solitaire-2.0.0.rpk",
+   "developer": "RPK",
    "icon": "icons/com.rpk.solitaire-10ca6a3d0acd.png",
    "iconSha256": "10ca6a3d0acde227820327bd4d810200d19c2a3436c12d0f7b54ca01d4c8de42",
    "banner": {
@@ -645,6 +659,7 @@
    "size": 177104,
    "sha256": "b06b682679a122629d418d3566f2aa60a8700a99772a68bcd378001c273aeb7c",
    "file": "packages/com.rpk.tsuzuki-1.2.1.rpk",
+   "developer": "RPK",
    "icon": "icons/com.rpk.tsuzuki-336c5f708c7f.png",
    "iconSha256": "336c5f708c7fd7d6682b5ae748c98d7c1e563458d8331b78cc8a678383b81611",
    "banner": {
@@ -698,6 +713,7 @@
    "size": 33908069,
    "sha256": "a0afd91bfc56141a45bb6637d6652f4699b000c721d064219be8b935bcc2ac7b",
    "file": "packages/com.rpk.tunetube-1.2.1.rpk",
+   "developer": "RPK",
    "kind": "web+backend",
    "icon": "icons/com.rpk.tunetube-487994e6adf8.png",
    "iconSha256": "487994e6adf866fad44e1f28b3cdf143ca78719eaf798328bb33c8dc5f47d1f3",
@@ -769,6 +785,294 @@
    ],
    "added": "2026-11-25",
    "updated": "2026-11-25"
+  },
+  {
+   "id": "org.rpk.book.a-christmas-carol",
+   "name": "A Christmas Carol",
+   "version": "1.0.0",
+   "description": "Ebenezer Scrooge is visited by three spirits on Christmas Eve. Dickens's warm, funny and haunting little book about changing your ways.",
+   "categories": [
+    "Books"
+   ],
+   "permissions": [],
+   "size": 373504,
+   "sha256": "e133a63b0ca3fe2506e458310a1c3f570373f4887a1b9e5a7d7831d57cedd025",
+   "file": "packages/org.rpk.book.a-christmas-carol-1.0.0.pdf",
+   "developer": "RPK",
+   "license": "Public domain",
+   "kind": "book",
+   "author": "Charles Dickens",
+   "year": "1843",
+   "pages": 156,
+   "genre": "fiction",
+   "icon": "icons/org.rpk.book.a-christmas-carol-1f23fe709148.png",
+   "iconSha256": "1f23fe709148b26ebedc63e993e881456fb44c372bc9923b27cc63ed966ef451",
+   "added": "2026-12-08",
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "org.rpk.book.alice-in-wonderland",
+   "name": "Alice’s Adventures in Wonderland",
+   "version": "1.0.0",
+   "description": "Alice follows a hurrying White Rabbit down a hole into a world of riddles, mad tea parties and a Queen who wants everyone's head. Nonsense at its most delightful.",
+   "categories": [
+    "Books"
+   ],
+   "permissions": [],
+   "size": 366466,
+   "sha256": "3b15633c69e15368d481da36f3d030af8a405b04daee1efb390ea72242aa8083",
+   "file": "packages/org.rpk.book.alice-in-wonderland-1.0.0.pdf",
+   "developer": "RPK",
+   "license": "Public domain",
+   "kind": "book",
+   "author": "Lewis Carroll",
+   "year": "1865",
+   "pages": 151,
+   "genre": "kids",
+   "icon": "icons/org.rpk.book.alice-in-wonderland-eeadd9b9e3e0.png",
+   "iconSha256": "eeadd9b9e3e032a02282daf564cce3ed67a0e227843fd0e2b8c75d6623666ebf",
+   "added": "2026-12-08",
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "org.rpk.book.dracula",
+   "name": "Dracula",
+   "version": "1.0.0",
+   "description": "Told in letters and diaries, a lawyer's trip to a Transylvanian castle becomes a race to stop the Count from reaching London.",
+   "categories": [
+    "Books"
+   ],
+   "permissions": [],
+   "size": 1892404,
+   "sha256": "97200c44cc6e6af36ba4a75e6a348782c824b28120ef4ccd967d7e752703e3bc",
+   "file": "packages/org.rpk.book.dracula-1.0.0.pdf",
+   "developer": "RPK",
+   "license": "Public domain",
+   "kind": "book",
+   "author": "Bram Stoker",
+   "year": "1897",
+   "pages": 792,
+   "genre": "mystery",
+   "icon": "icons/org.rpk.book.dracula-989a58259863.png",
+   "iconSha256": "989a58259863752cc1a78fe49db7f92b41c530142859d472bcbded9928180782",
+   "added": "2026-12-08",
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "org.rpk.book.frankenstein",
+   "name": "Frankenstein",
+   "version": "1.0.0",
+   "description": "A young scientist gives life to a creature and then abandons it. The book that began science fiction, and still one of the great stories of what we owe what we make.",
+   "categories": [
+    "Books"
+   ],
+   "permissions": [],
+   "size": 949760,
+   "sha256": "f00190d642372d37437cb8d0d2d43a4fcc60a510e9ca73987fb013c6875a9d59",
+   "file": "packages/org.rpk.book.frankenstein-1.0.0.pdf",
+   "developer": "RPK",
+   "license": "Public domain",
+   "kind": "book",
+   "author": "Mary Shelley",
+   "year": "1818",
+   "pages": 401,
+   "genre": "mystery",
+   "icon": "icons/org.rpk.book.frankenstein-db7288754ec2.png",
+   "iconSha256": "db7288754ec2595fb26e2d43b8e20df1669f1b30033d334e25c8c1c5560a7b75",
+   "added": "2026-12-08",
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "org.rpk.book.meditations",
+   "name": "Meditations",
+   "version": "1.0.0",
+   "description": "The private notebook of a Roman emperor: short, practical thoughts on calm, duty and living well. In Meric Casaubon's translation.",
+   "categories": [
+    "Books"
+   ],
+   "permissions": [],
+   "size": 813272,
+   "sha256": "d064eee3ebbbd93c1ae637afa3492e89f19b2e7b6132e6f6a5ff37aab78c6732",
+   "file": "packages/org.rpk.book.meditations-1.0.0.pdf",
+   "developer": "RPK",
+   "license": "Public domain",
+   "kind": "book",
+   "author": "Marcus Aurelius",
+   "year": "c. 180",
+   "pages": 339,
+   "genre": "law",
+   "icon": "icons/org.rpk.book.meditations-19bc9ad99dd0.png",
+   "iconSha256": "19bc9ad99dd0d968f45a7290d972a853e0f3baac667dd8181dfd920bf54cf383",
+   "added": "2026-12-08",
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "org.rpk.book.pride-and-prejudice",
+   "name": "Pride and Prejudice",
+   "version": "1.0.0",
+   "description": "Elizabeth Bennet has a quick wit and quicker judgements, and Mr Darcy has pride enough for two. Austen's sparkling comedy of manners, first impressions and second chances.",
+   "categories": [
+    "Books"
+   ],
+   "permissions": [],
+   "size": 1577439,
+   "sha256": "a7f4a86c48a83c84bccc3040939a1f54ce8707ff7354129dce70ecb03304437c",
+   "file": "packages/org.rpk.book.pride-and-prejudice-1.0.0.pdf",
+   "developer": "RPK",
+   "license": "Public domain",
+   "kind": "book",
+   "author": "Jane Austen",
+   "year": "1813",
+   "pages": 680,
+   "genre": "romance",
+   "icon": "icons/org.rpk.book.pride-and-prejudice-0c2f6b66b2e4.png",
+   "iconSha256": "0c2f6b66b2e4e6a00bd23e8c36f05ea7a3c69523d30fa87dcd1aff9b8b9ccc6b",
+   "added": "2026-12-08",
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "org.rpk.book.sherlock-holmes",
+   "name": "The Adventures of Sherlock Holmes",
+   "version": "1.0.0",
+   "description": "Twelve cases for the world's most famous detective and his loyal Dr Watson, from A Scandal in Bohemia to The Red-Headed League.",
+   "categories": [
+    "Books"
+   ],
+   "permissions": [],
+   "size": 1300160,
+   "sha256": "0acb23bf3e0958aa287d7da9296729ac0eb30899fc21b8f86093827d0b8f6eef",
+   "file": "packages/org.rpk.book.sherlock-holmes-1.0.0.pdf",
+   "developer": "RPK",
+   "license": "Public domain",
+   "kind": "book",
+   "author": "Arthur Conan Doyle",
+   "year": "1892",
+   "pages": 544,
+   "genre": "mystery",
+   "icon": "icons/org.rpk.book.sherlock-holmes-4de7c6f0eb3d.png",
+   "iconSha256": "4de7c6f0eb3d1b3cfc6cdad112a25aaecec59e63da8dbb916f3e10569c67ae86",
+   "added": "2026-12-08",
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "org.rpk.book.the-call-of-the-wild",
+   "name": "The Call of the Wild",
+   "version": "1.0.0",
+   "description": "Buck, a pampered house dog, is stolen and sold into the brutal Yukon gold rush, where he must learn the law of club and fang.",
+   "categories": [
+    "Books"
+   ],
+   "permissions": [],
+   "size": 406580,
+   "sha256": "4ee6c3e895f6045b0833488a84f39ad154ba3dc383aa8079a59b1a95663d8731",
+   "file": "packages/org.rpk.book.the-call-of-the-wild-1.0.0.pdf",
+   "developer": "RPK",
+   "license": "Public domain",
+   "kind": "book",
+   "author": "Jack London",
+   "year": "1903",
+   "pages": 167,
+   "genre": "fiction",
+   "icon": "icons/org.rpk.book.the-call-of-the-wild-943d7ef39fe3.png",
+   "iconSha256": "943d7ef39fe32e38a17123e53fc3290101f824efbaebb49fdede534ee64c66ee",
+   "added": "2026-12-08",
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "org.rpk.book.the-time-machine",
+   "name": "The Time Machine",
+   "version": "1.0.0",
+   "description": "A Victorian inventor travels 800,000 years into the future and finds humanity split in two. Short, strange and endlessly influential.",
+   "categories": [
+    "Books"
+   ],
+   "permissions": [],
+   "size": 425328,
+   "sha256": "adb33ea9693f16a2f8b6280f64a4ca0c6a31db626abcca0d47e9cc2eb504fd47",
+   "file": "packages/org.rpk.book.the-time-machine-1.0.0.pdf",
+   "developer": "RPK",
+   "license": "Public domain",
+   "kind": "book",
+   "author": "H. G. Wells",
+   "year": "1895",
+   "pages": 175,
+   "genre": "fantasy",
+   "icon": "icons/org.rpk.book.the-time-machine-55b6b05d3dc0.png",
+   "iconSha256": "55b6b05d3dc0376c9db42f13d2d8af4c70489143a2bbfefc565243618edbcdf6",
+   "added": "2026-12-08",
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "org.rpk.book.the-wizard-of-oz",
+   "name": "The Wonderful Wizard of Oz",
+   "version": "1.0.0",
+   "description": "A cyclone carries Dorothy to the land of Oz, where she sets off down the yellow brick road with a Scarecrow, a Tin Woodman and a Cowardly Lion.",
+   "categories": [
+    "Books"
+   ],
+   "permissions": [],
+   "size": 496437,
+   "sha256": "c4bd79ce2601e4029471fd4f1f4817db9904696f5c32f39bae6e1e7f64bcf1e5",
+   "file": "packages/org.rpk.book.the-wizard-of-oz-1.0.0.pdf",
+   "developer": "RPK",
+   "license": "Public domain",
+   "kind": "book",
+   "author": "L. Frank Baum",
+   "year": "1900",
+   "pages": 220,
+   "genre": "kids",
+   "icon": "icons/org.rpk.book.the-wizard-of-oz-e0cfc7b0164e.png",
+   "iconSha256": "e0cfc7b0164e0af7ed0d2c07f306200ab157de4cb52527dd83b03244ab8aa0cb",
+   "added": "2026-12-08",
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "org.rpk.book.tom-sawyer",
+   "name": "The Adventures of Tom Sawyer",
+   "version": "1.0.0",
+   "description": "Fence painting, pirate games, a buried treasure and a murder witnessed in a graveyard. Twain's classic of boyhood on the Mississippi.",
+   "categories": [
+    "Books"
+   ],
+   "permissions": [],
+   "size": 913311,
+   "sha256": "dca4222e7ecf0d62ee905a76205ddf0c3bd4b75902c8e25e8cefacd6f11ddebe",
+   "file": "packages/org.rpk.book.tom-sawyer-1.0.0.pdf",
+   "developer": "RPK",
+   "license": "Public domain",
+   "kind": "book",
+   "author": "Mark Twain",
+   "year": "1876",
+   "pages": 398,
+   "genre": "fiction",
+   "icon": "icons/org.rpk.book.tom-sawyer-a4325173e9b5.png",
+   "iconSha256": "a4325173e9b5f3065188dc48923433acb370fa8478d69a016c3e1e0bfeab9ee7",
+   "added": "2026-12-08",
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "org.rpk.book.treasure-island",
+   "name": "Treasure Island",
+   "version": "1.0.0",
+   "description": "Young Jim Hawkins, a map, a ship full of pirates and the unforgettable Long John Silver. The adventure story every adventure story borrows from.",
+   "categories": [
+    "Books"
+   ],
+   "permissions": [],
+   "size": 849805,
+   "sha256": "be1e137b171200c527cd7580193efb46f8e6759c57c704386c830b8c9891c8b5",
+   "file": "packages/org.rpk.book.treasure-island-1.0.0.pdf",
+   "developer": "RPK",
+   "license": "Public domain",
+   "kind": "book",
+   "author": "Robert Louis Stevenson",
+   "year": "1883",
+   "pages": 370,
+   "genre": "fiction",
+   "icon": "icons/org.rpk.book.treasure-island-260207774ef2.png",
+   "iconSha256": "260207774ef22c5778c57a5904ea83b19661c48d041eb05de78d6754d888d23f",
+   "added": "2026-12-08",
+   "updated": "2026-12-08"
   },
   {
    "id": "org.rpk.cursor.pebble-dark",
