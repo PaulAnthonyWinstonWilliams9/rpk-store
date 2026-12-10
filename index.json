@@ -1,8 +1,131 @@
 {
  "name": "Mega Store",
  "format": 2,
- "generated": 1796776208,
+ "generated": 1796910237,
  "apps": [
+  {
+   "id": "auto-scroll@rpk",
+   "name": "Auto Scroll",
+   "version": "1.0.0",
+   "description": "Hands-free reading: the page scrolls by itself at the speed you like. Alt+A starts and stops, the arrow keys change speed, Space pauses and Esc stops.",
+   "categories": [
+    "Browser Extension"
+   ],
+   "permissions": [],
+   "size": 7020,
+   "sha256": "3fcffc1bac071bf9d194d68f7ac34f31bcd4c4c4afe9dbf451530797f568b248",
+   "file": "packages/auto-scroll_rpk-1.0.0.xpi",
+   "developer": "RPK",
+   "kind": "extension",
+   "extPermissions": [
+    "Read and change pages on all websites",
+    "Store its own settings",
+    "See your open tabs"
+   ],
+   "icon": "icons/auto-scroll_rpk-c17d2e9060cc.png",
+   "iconSha256": "c17d2e9060ccb07ffd8e3e31f85e17f3d447a6883b6bdec28a8b35c9f2c6bd2a",
+   "banner": {
+    "colors": [
+     "#3dea69",
+     "#258f40"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/auto-scroll_rpk-s01-6b2cf3bb6690.png",
+     "sha256": "6b2cf3bb66901a2a6b5632bc070653c5223023bd645c2f6064102445ba88582a",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-10",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "calm-mode@rpk",
+   "name": "Calm Mode",
+   "version": "1.0.0",
+   "description": "A quieter web: turn pages black-and-white to make them less tempting, hide comment sections, and stop videos from playing by themselves. Switch each one on or off, and pause Calm Mode for any site.",
+   "categories": [
+    "Browser Extension"
+   ],
+   "permissions": [],
+   "size": 6673,
+   "sha256": "ba906a925c23f2944796cca8b8e9c25c45909da6ef9a1521fe41ce947beb08d6",
+   "file": "packages/calm-mode_rpk-1.0.0.xpi",
+   "developer": "RPK",
+   "kind": "extension",
+   "extPermissions": [
+    "Read and change pages on all websites",
+    "Store its own settings",
+    "See your open tabs"
+   ],
+   "icon": "icons/calm-mode_rpk-ce9df95aa2ad.png",
+   "iconSha256": "ce9df95aa2add281d6281b4e58a8c243f979d69df37b4982c488752a1c13db90",
+   "banner": {
+    "colors": [
+     "#a7a7ad",
+     "#666669"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/calm-mode_rpk-s01-fc84c2dfc1cf.png",
+     "sha256": "fc84c2dfc1cfd87da888096b6d46dcc3c2a775eaa4d6fb574d22e5a355034bc4",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/calm-mode_rpk-s02-7dfc647f1f99.png",
+     "sha256": "7dfc647f1f99d9c301935ecec568290f2ad5461a691057297ee48ee889aeb279",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-10",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "cinema-mode@rpk",
+   "name": "Cinema Mode",
+   "version": "1.0.0",
+   "description": "Dim everything on the page except the video you are watching. Turn it on from the toolbar or with Alt+C; click the dark area or press Esc to bring the page back.",
+   "categories": [
+    "Browser Extension"
+   ],
+   "permissions": [],
+   "size": 6497,
+   "sha256": "7dd938c3586ae7b5943d969e8c995780d02133beec76b25dd42b2c2131ab1e8f",
+   "file": "packages/cinema-mode_rpk-1.0.0.xpi",
+   "developer": "RPK",
+   "kind": "extension",
+   "extPermissions": [
+    "Read and change pages on all websites",
+    "Store its own settings",
+    "See your open tabs"
+   ],
+   "icon": "icons/cinema-mode_rpk-a88d0b5ba53a.png",
+   "iconSha256": "a88d0b5ba53ad1993b3a10a9f8c890dd2383079125df410dc6ecd832391bb974",
+   "banner": {
+    "colors": [
+     "#212123",
+     "#141415"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/cinema-mode_rpk-s01-f161ce460787.png",
+     "sha256": "f161ce4607870b3634d84b3a693f8007b830376df629706a3874f98ff74627f6",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-10",
+   "updated": "2026-12-10"
+  },
   {
    "id": "clean-links@rpk",
    "name": "Clean Links",
@@ -740,6 +863,369 @@
    ],
    "added": "2026-11-22",
    "updated": "2026-12-06"
+  },
+  {
+   "id": "cookie-banners@rpk",
+   "name": "No Cookie Banners",
+   "version": "1.0.0",
+   "description": "Hides the cookie and consent pop-ups that cover so many websites, and gives you back scrolling when they lock the page. Hiding is not agreeing: no cookies are accepted for you.",
+   "categories": [
+    "Browser Extension"
+   ],
+   "permissions": [],
+   "size": 7053,
+   "sha256": "eded71e26604995f040412a086c03ea5a3cf2dadcc2108a3abd76cacd01393b4",
+   "file": "packages/cookie-banners_rpk-1.0.0.xpi",
+   "developer": "RPK",
+   "kind": "extension",
+   "extPermissions": [
+    "Read and change pages on all websites",
+    "Store its own settings",
+    "See your open tabs"
+   ],
+   "icon": "icons/cookie-banners_rpk-72df0da37c0a.png",
+   "iconSha256": "72df0da37c0abb5ec24584a176973970c3453f0033975274e698f0edd21cb57f",
+   "banner": {
+    "colors": [
+     "#bf9b6e",
+     "#745f43"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/cookie-banners_rpk-s01-e82a6d511022.png",
+     "sha256": "e82a6d51102280a20ce1bd3d17e59e1388db8024923d3a2acc9a0516c733bc8c",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-10",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "copy-freedom@rpk",
+   "name": "Copy Freedom",
+   "version": "1.0.0",
+   "description": "For sites that stop you from selecting text, copying or using the right-click menu: switch it on for that site and they work again. Can also copy text without formatting or the extra lines some sites add.",
+   "categories": [
+    "Browser Extension"
+   ],
+   "permissions": [],
+   "size": 6199,
+   "sha256": "5354b1103c0fa1b894c85a4c495b9b3e79d702321478349ec10bb8ee1c12ed78",
+   "file": "packages/copy-freedom_rpk-1.0.0.xpi",
+   "developer": "RPK",
+   "kind": "extension",
+   "extPermissions": [
+    "Read and change pages on all websites",
+    "Store its own settings",
+    "See your open tabs"
+   ],
+   "icon": "icons/copy-freedom_rpk-f14d3ddaf83e.png",
+   "iconSha256": "f14d3ddaf83ed481365498eead3c01c029db1ddd2f09c05d2e122c2d319a576a",
+   "banner": {
+    "colors": [
+     "#a7a7ad",
+     "#666669"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/copy-freedom_rpk-s01-0b2dd76234ee.png",
+     "sha256": "0b2dd76234ee3aafc25fc0d8cbf7c7f4ba607e333c7f5ac5d4a84f34fe501780",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-10",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "draft-keeper@rpk",
+   "name": "Draft Keeper",
+   "version": "1.0.0",
+   "description": "Never lose a long message again. Draft Keeper quietly keeps what you type in comment boxes and editors, and offers it back if the page reloads, crashes or you close it by mistake. Drafts stay on your computer.",
+   "categories": [
+    "Browser Extension"
+   ],
+   "permissions": [],
+   "size": 7661,
+   "sha256": "cea21d254184060f8f4269e650d27516608ce97776d9a7fd66d1eafe6aa86fb5",
+   "file": "packages/draft-keeper_rpk-1.0.0.xpi",
+   "developer": "RPK",
+   "kind": "extension",
+   "extPermissions": [
+    "Read and change pages on all websites",
+    "Store its own settings",
+    "See your open tabs"
+   ],
+   "icon": "icons/draft-keeper_rpk-a40a44469953.png",
+   "iconSha256": "a40a444699535af3f265a2609da1c437c381eb23cc9b12e59c543514273bbb71",
+   "banner": {
+    "colors": [
+     "#38f667",
+     "#22963f"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/draft-keeper_rpk-s01-bfeb7727fca6.png",
+     "sha256": "bfeb7727fca61cf5761e431b1fcf5dbd1808052186c67ae63c821bb1fd396b52",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-10",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "easy-read@rpk",
+   "name": "Easy Read",
+   "version": "1.0.0",
+   "description": "Make any site easier to read: bigger text, roomier lines and letters, a clear font and a narrower column. Each site remembers its own settings.",
+   "categories": [
+    "Browser Extension"
+   ],
+   "permissions": [],
+   "size": 6929,
+   "sha256": "be4363e87e6a26a167e4ac673d447a346db0ad1108e2e1b240749a49808334e5",
+   "file": "packages/easy-read_rpk-1.0.0.xpi",
+   "developer": "RPK",
+   "kind": "extension",
+   "extPermissions": [
+    "Read and change pages on all websites",
+    "Store its own settings",
+    "See your open tabs"
+   ],
+   "icon": "icons/easy-read_rpk-7e84a9ffbd8a.png",
+   "iconSha256": "7e84a9ffbd8a0ebabf29d5264cb617defbff79fa485a30cfa695b1a906e74e02",
+   "banner": {
+    "colors": [
+     "#ffaf00",
+     "#b76b00"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/easy-read_rpk-s01-fa74f6c55a5e.png",
+     "sha256": "fa74f6c55a5e7c54a3e82dffd6267d067987bc714830a521d706c68ee802a1f7",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/easy-read_rpk-s02-757cf5d7708f.png",
+     "sha256": "757cf5d7708f309a526a888725e8ab61e68d5a9c168710b2fcf3e827dc05471e",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-10",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "focus-timer@rpk",
+   "name": "Focus Timer",
+   "version": "1.0.0",
+   "description": "A calm focus timer in your browser: pick 15, 25, 45 or 60 minutes, see a small countdown on every page, and get a gentle \"take a break\" card when time is up.",
+   "categories": [
+    "Browser Extension"
+   ],
+   "permissions": [],
+   "size": 7818,
+   "sha256": "b7bd1ebd3cce5c7e699b7b9d88985a78adb96b9c75e4635d830cba0bef199257",
+   "file": "packages/focus-timer_rpk-1.0.0.xpi",
+   "developer": "RPK",
+   "kind": "extension",
+   "extPermissions": [
+    "Read and change pages on all websites",
+    "Store its own settings",
+    "See your open tabs"
+   ],
+   "icon": "icons/focus-timer_rpk-a98f2dfdfec4.png",
+   "iconSha256": "a98f2dfdfec4bf53401dbb7c822237ec55f82b7c44c3c0d614ae9a371bd837fb",
+   "banner": {
+    "colors": [
+     "#ff7e57",
+     "#b74d35"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/focus-timer_rpk-s01-84522a3e2c9f.png",
+     "sha256": "84522a3e2c9fcf052712145b5e4eb53a76d6268309e00bb9dc7feb0f7b091547",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/focus-timer_rpk-s02-7807e0c394bc.png",
+     "sha256": "7807e0c394bc7494a1cdb5bb77fb0f8a360153e94b1be83c6ce0aa98f51803a4",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-10",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "highlighter@rpk",
+   "name": "Highlighter",
+   "version": "1.0.0",
+   "description": "Select text on any page and mark it in yellow, green, blue or pink. Your highlights come back when you return to the page, and the toolbar button lists and copies them.",
+   "categories": [
+    "Browser Extension"
+   ],
+   "permissions": [],
+   "size": 8168,
+   "sha256": "8ab4ac61c49662dc240cf72ca2974001aea4cd840d824c2332fef3db07599388",
+   "file": "packages/highlighter_rpk-1.0.0.xpi",
+   "developer": "RPK",
+   "kind": "extension",
+   "extPermissions": [
+    "Read and change pages on all websites",
+    "Store its own settings",
+    "See your open tabs"
+   ],
+   "icon": "icons/highlighter_rpk-03895b5926d8.png",
+   "iconSha256": "03895b5926d8e3b7c2936480a40d3cb3387fdcf89b1e0429cab05116a5ef9eff",
+   "banner": {
+    "colors": [
+     "#fff000",
+     "#b79200"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/highlighter_rpk-s01-cf65971660ea.png",
+     "sha256": "cf65971660ead32e7076091911668a8dec9834d2fc3ed2dee482945fb929b16f",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-10",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "image-zoom@rpk",
+   "name": "Image Zoom",
+   "version": "1.0.0",
+   "description": "Point at a small picture (or a link to one) and see it big, right next to the pointer. Works on thumbnails, galleries and shops. Hold Shift instead if you prefer.",
+   "categories": [
+    "Browser Extension"
+   ],
+   "permissions": [],
+   "size": 7275,
+   "sha256": "2ca44999cf50e3546dd9fa2f9559ce7d90e92adc883089206bec39a1fee90d9a",
+   "file": "packages/image-zoom_rpk-1.0.0.xpi",
+   "developer": "RPK",
+   "kind": "extension",
+   "extPermissions": [
+    "Read and change pages on all websites",
+    "Store its own settings",
+    "See your open tabs"
+   ],
+   "icon": "icons/image-zoom_rpk-89b4bdeec3b0.png",
+   "iconSha256": "89b4bdeec3b0af0b21f5cb9d02a353ca936375b7900c62f1ab0ab4d6023cbfcd",
+   "banner": {
+    "colors": [
+     "#ff4070",
+     "#b72744"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/image-zoom_rpk-s01-0e3c008c4cce.png",
+     "sha256": "0e3c008c4cce8ef21f73aa6e83976c61a843d4f130c415c97013fbe0325c4587",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-10",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "link-peek@rpk",
+   "name": "Link Peek",
+   "version": "1.0.0",
+   "description": "Point at a link to see where it really goes before you click: the site, the path, and whether it opens a new tab or downloads a file. Warns you when a link's text names a different site than the one it leads to.",
+   "categories": [
+    "Browser Extension"
+   ],
+   "permissions": [],
+   "size": 7230,
+   "sha256": "18792b3acc4b2f9fd8bbf92e86b352dc5c4104cc48a20b8e3c587781aa3d0841",
+   "file": "packages/link-peek_rpk-1.0.0.xpi",
+   "developer": "RPK",
+   "kind": "extension",
+   "extPermissions": [
+    "Read and change pages on all websites",
+    "Store its own settings",
+    "See your open tabs"
+   ],
+   "icon": "icons/link-peek_rpk-7840d7d2ebea.png",
+   "iconSha256": "7840d7d2ebea8d32f31fd08ebf29e50b22b59c187163a41c6d740c5254b6e46c",
+   "banner": {
+    "colors": [
+     "#76f7ff",
+     "#4897b7"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/link-peek_rpk-s01-aa13345c1997.png",
+     "sha256": "aa13345c19972885a0feacfe6826e2aa04c703aecb6b2b3dc112facdc5474966",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-10",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "multi-find@rpk",
+   "name": "Multi Find",
+   "version": "1.0.0",
+   "description": "Look for several words at once: each one gets its own colour on the page, with a count. Click a word to jump from one place to the next.",
+   "categories": [
+    "Browser Extension"
+   ],
+   "permissions": [],
+   "size": 6823,
+   "sha256": "809813d3761cbf1294f17f57d00ed9354cac6d258c6665ab4ada003b32dd6c1e",
+   "file": "packages/multi-find_rpk-1.0.0.xpi",
+   "developer": "RPK",
+   "kind": "extension",
+   "extPermissions": [
+    "Read and change pages on all websites",
+    "Store its own settings",
+    "See your open tabs"
+   ],
+   "icon": "icons/multi-find_rpk-fc82b04a2b56.png",
+   "iconSha256": "fc82b04a2b5674493050b60b2623c9586cae1009b8f2b9b5d222c90db6942950",
+   "banner": {
+    "colors": [
+     "#ffbb0b",
+     "#b77207"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/multi-find_rpk-s01-51084deccd50.png",
+     "sha256": "51084deccd50f512015e06579b3a6a559b81c24c46fff5ac196ce3bf0a312c43",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-10",
+   "updated": "2026-12-10"
   },
   {
    "id": "night-pages@rpk",
@@ -2325,6 +2811,168 @@
    "updated": "2026-12-06"
   },
   {
+   "id": "page-notes@rpk",
+   "name": "Page Notes",
+   "version": "1.0.0",
+   "description": "Write a private note on any web page. The note is waiting in the corner next time you open that page, and the toolbar button lists every note you have made.",
+   "categories": [
+    "Browser Extension"
+   ],
+   "permissions": [],
+   "size": 6893,
+   "sha256": "c55b51eec990cb91fc0278278bf0c5f6656814455e096e96cfef5d78c74c3fb1",
+   "file": "packages/page-notes_rpk-1.0.0.xpi",
+   "developer": "RPK",
+   "kind": "extension",
+   "extPermissions": [
+    "Read and change pages on all websites",
+    "Store its own settings",
+    "See your open tabs"
+   ],
+   "icon": "icons/page-notes_rpk-257570fd2a0b.png",
+   "iconSha256": "257570fd2a0b1202f6076502bd96d3c847a1a76d78ec8ce126da83a92a456ef7",
+   "banner": {
+    "colors": [
+     "#ffcf25",
+     "#b77e17"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/page-notes_rpk-s01-46e8ac026f29.png",
+     "sha256": "46e8ac026f295768922d3929d2bcdca2e976ad5baa8aa3e91edb928b22e2e42f",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-10",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "page-palette@rpk",
+   "name": "Page Palette",
+   "version": "1.0.0",
+   "description": "See the colours and fonts a web page is made of. Click a colour to copy its code; great for designers, makers and anyone who likes a look.",
+   "categories": [
+    "Browser Extension"
+   ],
+   "permissions": [],
+   "size": 7511,
+   "sha256": "fde44c321c8864dc78660bfb455c4a2418b80291c6d1228275803594b7c9365b",
+   "file": "packages/page-palette_rpk-1.0.0.xpi",
+   "developer": "RPK",
+   "kind": "extension",
+   "extPermissions": [
+    "Read and change pages on all websites",
+    "Store its own settings",
+    "See your open tabs"
+   ],
+   "icon": "icons/page-palette_rpk-dec8ccf3883f.png",
+   "iconSha256": "dec8ccf3883f359fac12758ec6d3e0cd80b40d8c0cae959a4fbf1284805c4fee",
+   "banner": {
+    "colors": [
+     "#ff3564",
+     "#b7203d"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/page-palette_rpk-s01-a19bb945c075.png",
+     "sha256": "a19bb945c075a8f9ab7329da1c4fa51bfffa9dd6b96c71fc4624fea6fe44826e",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-10",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "page-stats@rpk",
+   "name": "Page Stats",
+   "version": "1.0.0",
+   "description": "Words, reading time, links, pictures and headings of the page you are on, plus the word count of whatever you select. Handy for writers, students and long reads.",
+   "categories": [
+    "Browser Extension"
+   ],
+   "permissions": [],
+   "size": 5586,
+   "sha256": "458a8ba0573e96691e40e185f0f1614834b7c295de1df354f6ebd33258853529",
+   "file": "packages/page-stats_rpk-1.0.0.xpi",
+   "developer": "RPK",
+   "kind": "extension",
+   "extPermissions": [
+    "Read and change pages on all websites",
+    "Store its own settings",
+    "See your open tabs"
+   ],
+   "icon": "icons/page-stats_rpk-232b7271038b.png",
+   "iconSha256": "232b7271038b6c1cee84b8b00c44710263786a178d1a5279df1488af0cee868f",
+   "banner": {
+    "colors": [
+     "#38cfea",
+     "#227e8f"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/page-stats_rpk-s01-fb6312df54f8.png",
+     "sha256": "fb6312df54f8261d8314f3518c0a0167eb5a3341f3abb5edabc8e9d825b4e314",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-10",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "quiet-sites@rpk",
+   "name": "Quiet Sites",
+   "version": "1.0.0",
+   "description": "Keep distracting websites away while you work: add a site to your quiet list and it shows a calm \"quiet time\" card instead. Choose the hours, or allow a site for 5 minutes when you really need it.",
+   "categories": [
+    "Browser Extension"
+   ],
+   "permissions": [],
+   "size": 8035,
+   "sha256": "58866b05470a8edd5ee8a087bf53fe0098e7af816d380d3ae7381d2af86dd86f",
+   "file": "packages/quiet-sites_rpk-1.0.0.xpi",
+   "developer": "RPK",
+   "kind": "extension",
+   "extPermissions": [
+    "Read and change pages on all websites",
+    "Store its own settings",
+    "See your open tabs"
+   ],
+   "icon": "icons/quiet-sites_rpk-1cda56a5102c.png",
+   "iconSha256": "1cda56a5102cf8270291e1e5c3c4909919062d808717fc1255a87f99de85ec29",
+   "banner": {
+    "colors": [
+     "#6e6cff",
+     "#4342a5"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/quiet-sites_rpk-s01-80a141c69b1c.png",
+     "sha256": "80a141c69b1ca4d116e9b55212e8fa96d1444622890992da371fe76f7ff3731c",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/quiet-sites_rpk-s02-292e63f0f67c.png",
+     "sha256": "292e63f0f67c26c7be0b9f294179c65a28b2da0666d7241462caf65f6255397c",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-10",
+   "updated": "2026-12-10"
+  },
+  {
    "id": "reader@megastore.local",
    "name": "Reader Mode",
    "version": "1.0.1",
@@ -2361,6 +3009,45 @@
    ],
    "added": "2026-11-25",
    "updated": "2026-11-25"
+  },
+  {
+   "id": "reading-progress@rpk",
+   "name": "Reading Progress",
+   "version": "1.0.0",
+   "description": "A thin bar across the top shows how far you are through a long page, and a small \"4 min left\" tag tells you how much reading is left.",
+   "categories": [
+    "Browser Extension"
+   ],
+   "permissions": [],
+   "size": 6232,
+   "sha256": "403603fc9ca5610e5ae061d987bdfdcf373a6afe308a50406632c7a7c965eb30",
+   "file": "packages/reading-progress_rpk-1.0.0.xpi",
+   "developer": "RPK",
+   "kind": "extension",
+   "extPermissions": [
+    "Read and change pages on all websites",
+    "Store its own settings",
+    "See your open tabs"
+   ],
+   "icon": "icons/reading-progress_rpk-7fa35aee1600.png",
+   "iconSha256": "7fa35aee16002d2b09d345d6af52f5ef63268fffc28f344c1de39cd75296c949",
+   "banner": {
+    "colors": [
+     "#0b9bff",
+     "#075fb7"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/reading-progress_rpk-s01-a961186da06f.png",
+     "sha256": "a961186da06fac8d9d121d09543cc4423c10693eef597b785687e2323a755a20",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-10",
+   "updated": "2026-12-10"
   },
   {
    "id": "shield@megastore.local",
@@ -2406,6 +3093,122 @@
    ],
    "added": "2026-11-25",
    "updated": "2026-11-25"
+  },
+  {
+   "id": "site-time@rpk",
+   "name": "Site Time",
+   "version": "1.0.0",
+   "description": "See where your time online goes: Site Time counts the minutes you actively spend on each website, today and this week. Everything stays on your computer.",
+   "categories": [
+    "Browser Extension"
+   ],
+   "permissions": [],
+   "size": 7179,
+   "sha256": "52ed238387c5dd5537f05aa49ee580d21fff73e2f8c27043f119c415b8d14d8c",
+   "file": "packages/site-time_rpk-1.0.0.xpi",
+   "developer": "RPK",
+   "kind": "extension",
+   "extPermissions": [
+    "Read and change pages on all websites",
+    "Store its own settings",
+    "See your open tabs"
+   ],
+   "icon": "icons/site-time_rpk-6c48a5199a7a.png",
+   "iconSha256": "6c48a5199a7ab2cde2dcdb0677d2dbfcdaef0cefa8ebb26534bc87656f026f07",
+   "banner": {
+    "colors": [
+     "#6aecff",
+     "#4090b4"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/site-time_rpk-s01-c55143412205.png",
+     "sha256": "c551434122058e21ce6ca19c11d3195e2d938726b056644bbc8df45d2b152eb0",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-10",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "tab-shelf@rpk",
+   "name": "Tab Shelf",
+   "version": "1.0.0",
+   "description": "Put your open tabs on a shelf and come back to them later: save all tabs (or just this one) as a named group, then reopen the whole group or any single page with one click.",
+   "categories": [
+    "Browser Extension"
+   ],
+   "permissions": [],
+   "size": 5266,
+   "sha256": "be29b12c7b346a9e654880c40fa3b8a19c1d61cf113942554f72cd737550a5b1",
+   "file": "packages/tab-shelf_rpk-1.0.0.xpi",
+   "developer": "RPK",
+   "kind": "extension",
+   "extPermissions": [
+    "Store its own settings",
+    "See your open tabs"
+   ],
+   "icon": "icons/tab-shelf_rpk-865be8dc6f67.png",
+   "iconSha256": "865be8dc6f67aaca0ab0e9f6c7df332cdbecd2db4faf1e3c135ae07117e3a93c",
+   "banner": {
+    "colors": [
+     "#e16aff",
+     "#8940ae"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/tab-shelf_rpk-s01-0e0ff15cc2aa.png",
+     "sha256": "0e0ff15cc2aa6c6548df3bb64949d1fea2083061c3fd0248403be3a7f8638d8c",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-10",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "unit-converter@rpk",
+   "name": "Unit Converter",
+   "version": "1.0.0",
+   "description": "Select a measurement on any page, like \"5 miles\", \"350 °F\" or \"2 lb\", and see it converted right there. Lengths, weights, volumes, areas, speeds and temperatures, in metric or imperial.",
+   "categories": [
+    "Browser Extension"
+   ],
+   "permissions": [],
+   "size": 7954,
+   "sha256": "1311ac78cce5930b40eceabc8cd0457f788237471476a266a695a1c97a2b8e3e",
+   "file": "packages/unit-converter_rpk-1.0.0.xpi",
+   "developer": "RPK",
+   "kind": "extension",
+   "extPermissions": [
+    "Read and change pages on all websites",
+    "Store its own settings",
+    "See your open tabs"
+   ],
+   "icon": "icons/unit-converter_rpk-3cdf2609e000.png",
+   "iconSha256": "3cdf2609e000d8ed3b40da94f2b3ebae1adbae177d991580598f527fe7079e5c",
+   "banner": {
+    "colors": [
+     "#caa77a",
+     "#7b664a"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/unit-converter_rpk-s01-68af4bf97724.png",
+     "sha256": "68af4bf97724f98c2ff680e3f8bc7204bdc22b204360c3f8204ffb362c82c8c0",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-10",
+   "updated": "2026-12-10"
   },
   {
    "id": "video-speed@rpk",
