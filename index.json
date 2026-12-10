@@ -1,7 +1,7 @@
 {
  "name": "Mega Store",
  "format": 2,
- "generated": 1796910237,
+ "generated": 1796946079,
  "apps": [
   {
    "id": "auto-scroll@rpk",
@@ -3203,6 +3203,47 @@
     {
      "file": "screens/unit-converter_rpk-s01-68af4bf97724.png",
      "sha256": "68af4bf97724f98c2ff680e3f8bc7204bdc22b204360c3f8204ffb362c82c8c0",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-10",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "video-downloader@rpk",
+   "name": "Video Downloader",
+   "version": "1.0.0",
+   "description": "Save the videos on a web page to your Downloads folder, in the format you want: MP4, MKV, WebM, MOV, AVI or GIF, or just the sound as MP3, M4A, Opus, WAV or FLAC. Finds plain video files, streamed video (HLS and DASH) and embedded players, lets you pick the quality, and puts a Download button on videos. Copy-protected (DRM) video can't be saved.",
+   "categories": [
+    "Browser Extension"
+   ],
+   "permissions": [],
+   "size": 13307,
+   "sha256": "eccbb4983053c41b2b9e7082430ebfb17fcfde31e651bcd93d5a3cb38ce32e4e",
+   "file": "packages/video-downloader_rpk-1.0.0.xpi",
+   "developer": "RPK",
+   "kind": "extension",
+   "extPermissions": [
+    "Read and change pages on all websites",
+    "Store its own settings",
+    "See your open tabs",
+    "downloads",
+    "rpkVideo"
+   ],
+   "icon": "icons/video-downloader_rpk-229a2c81b97e.png",
+   "iconSha256": "229a2c81b97ed1ffdfe06da1887572214840e5c72072a4f19b2ed4f62821e635",
+   "banner": {
+    "colors": [
+     "#e5484d",
+     "#9b1f27"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/video-downloader_rpk-s01-9b4d15421588.png",
+     "sha256": "9b4d154215880845871e5cbe53921b3f6779b3670be621ae3868405dc16e3114",
      "width": 1280,
      "height": 800
     }
