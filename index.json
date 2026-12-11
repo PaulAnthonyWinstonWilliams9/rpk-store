@@ -1,7 +1,7 @@
 {
  "name": "Mega Store",
  "format": 2,
- "generated": 1797018227,
+ "generated": 1797027435,
  "apps": [
   {
    "id": "auto-scroll@rpk",
@@ -516,8 +516,8 @@
   {
    "id": "com.rpk.deskmate",
    "name": "DeskMate",
-   "version": "1.0.3",
-   "description": "Mira, a 3D anime desk mate who walks your desktop, sits on windows, climbs the screen edges, follows your pointer, talks and wants head pats.",
+   "version": "1.2.5",
+   "description": "Mira, a 3D anime desk mate who walks your desktop, sits on windows, climbs the screen edges, flies around, plays peekaboo, follows your pointer, talks and wants head pats. Chats with the cloud AI you choose (your provider, your key).",
    "categories": [
     "Utility"
    ],
@@ -526,14 +526,15 @@
     "desktop",
     "speech",
     "gpu",
-    "background"
+    "background",
+    "ai"
    ],
-   "size": 7810693,
-   "sha256": "c4c9b5076ce01b698d52601d3ec03cb5ae5af2613223e908f3e307a743c554d7",
-   "file": "packages/com.rpk.deskmate-1.0.3.rpk",
+   "size": 7840857,
+   "sha256": "92a80409da75cabfa3a0c6ccecbec5aff4d3eff7ca92c0961158491be0082ef4",
+   "file": "packages/com.rpk.deskmate-1.2.5.rpk",
    "developer": "RPK",
-   "icon": "icons/com.rpk.deskmate-f718bbb57a7c.png",
-   "iconSha256": "f718bbb57a7c5d24afaaf5058c910cb48ecb71e9a0e7bcd805356255bd63f3a1",
+   "icon": "icons/com.rpk.deskmate-983517637a16.png",
+   "iconSha256": "983517637a16c04cf07b0958083e08ead59747129760814240fa4b1a566b41e9",
    "banner": {
     "colors": [
      "#a77ce8",
@@ -556,7 +557,7 @@
     }
    ],
    "added": "2026-12-06",
-   "updated": "2026-12-06"
+   "updated": "2026-12-11"
   },
   {
    "id": "com.rpk.driveswidget",
