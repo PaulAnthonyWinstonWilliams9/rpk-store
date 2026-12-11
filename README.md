@@ -14,7 +14,7 @@ widgets, browser extensions, wallpapers and pointer themes.
 | Apps and games | 11 | Calculator, Clock, Notes, Communicate, Gridburst, Snake, Solitaire, Kizuna Plaza, DeskMate, TuneTube, Tsuzuki |
 | Widgets | 14 | Clock, Sticky Note, Web Search, Launcher, Desktop Buddy, Day & Date, Month, CPU Meter, Memory Meter, Drives, Network Meter, Battery, Weather, System Info |
 | Browser extensions | 5 | Mega Shield, Reader Mode, Night Pages, Clean Links, Video Speed |
-| Wallpapers | 12 | Live scenes (Lagoon, Ember, Prism, Starfield, Meadow Hills, Contour), pictures and wallpaper packs |
+| Wallpapers | 17 | Interactive flights that follow the mouse (Sky Rush, Galaxy Spin, Warp Drive, Event Horizon, Storm Rider), live scenes (Lagoon, Ember, Prism, Starfield, Meadow Hills, Contour), pictures and wallpaper packs |
 | Pointer themes | 4 | Pebble Light, Dark, Ocean and Sakura |
 
 ## A look around
