@@ -1,7 +1,7 @@
 {
  "name": "Mega Store",
  "format": 2,
- "generated": 1796946079,
+ "generated": 1797018227,
  "apps": [
   {
    "id": "auto-scroll@rpk",
@@ -164,6 +164,51 @@
    ],
    "added": "2026-11-25",
    "updated": "2026-11-25"
+  },
+  {
+   "id": "com.rpk.batterywidget",
+   "name": "Battery",
+   "version": "1.0.0",
+   "description": "Battery level, charging and time left.",
+   "categories": [
+    "Utility"
+   ],
+   "permissions": [
+    "storage"
+   ],
+   "size": 24271,
+   "sha256": "6722549634e82909601b3fce0391cae552f35cb3edcbe6f78bb46a1391dad233",
+   "file": "packages/com.rpk.batterywidget-1.0.0.rpk",
+   "developer": "RPK",
+   "widget": {
+    "width": 250,
+    "height": 140
+   },
+   "icon": "icons/com.rpk.batterywidget-87e49e8a6a5d.png",
+   "iconSha256": "87e49e8a6a5d9aae577a6ddc586b2eb9805517b6bf2782eafbf6006aae729747",
+   "banner": {
+    "colors": [
+     "#4cd964",
+     "#1e7a34"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/com.rpk.batterywidget-s01-eb4ddaf08aa3.png",
+     "sha256": "eb4ddaf08aa3f4202dda5a6d9ba343c51ee23def2220b85507425ca33f771539",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/com.rpk.batterywidget-s02-862585925a5a.png",
+     "sha256": "862585925a5a99b84487a9c899febdcff3f64549d1655faaf2c2b6a5aa160327",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-11",
+   "updated": "2026-12-11"
   },
   {
    "id": "com.rpk.calculator",
@@ -379,6 +424,96 @@
    "updated": "2026-11-29"
   },
   {
+   "id": "com.rpk.cpuwidget",
+   "name": "CPU Meter",
+   "version": "1.0.0",
+   "description": "Processor load as a ring or a graph, with temperature, speed and every core.",
+   "categories": [
+    "Utility"
+   ],
+   "permissions": [
+    "storage"
+   ],
+   "size": 31205,
+   "sha256": "c93ae01db806cd913c038a624d83283e537e0a601bc435d1e213a2bbd802041c",
+   "file": "packages/com.rpk.cpuwidget-1.0.0.rpk",
+   "developer": "RPK",
+   "widget": {
+    "width": 220,
+    "height": 240
+   },
+   "icon": "icons/com.rpk.cpuwidget-d76c44a1a416.png",
+   "iconSha256": "d76c44a1a4162e6ee5a3acc9770cb546fd95d17ff2af6b6ac45d3233c324191b",
+   "banner": {
+    "colors": [
+     "#2fb4ff",
+     "#0a5a9c"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/com.rpk.cpuwidget-s01-fc9fa77eeaae.png",
+     "sha256": "fc9fa77eeaaebd97d5e89bdadc6491c80b43e9b64cf63cfda68654b5add87aec",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/com.rpk.cpuwidget-s02-bccfe63baca0.png",
+     "sha256": "bccfe63baca04df0da2ee87414781e3ae492cf1c4a15166360ee4eb5ca689e0b",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-11",
+   "updated": "2026-12-11"
+  },
+  {
+   "id": "com.rpk.daywidget",
+   "name": "Day & Date",
+   "version": "1.0.0",
+   "description": "A big day name, the date and the time, straight on your wallpaper.",
+   "categories": [
+    "Utility"
+   ],
+   "permissions": [
+    "storage"
+   ],
+   "size": 23738,
+   "sha256": "846748a3f9c8904d0006705c98af6b5fdd3fc3e97208a5e3824799b71d6ad509",
+   "file": "packages/com.rpk.daywidget-1.0.0.rpk",
+   "developer": "RPK",
+   "widget": {
+    "width": 360,
+    "height": 150
+   },
+   "icon": "icons/com.rpk.daywidget-4d0a16791d70.png",
+   "iconSha256": "4d0a16791d704f8dece63700f43cae3337461284502dab63bfaab43cdc568217",
+   "banner": {
+    "colors": [
+     "#5b6b8c",
+     "#2b3445"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/com.rpk.daywidget-s01-a1586433ad60.png",
+     "sha256": "a1586433ad6040a2f855a3c75a11901ad0908a64245dec1573eb966d187487ab",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/com.rpk.daywidget-s02-b821955702cc.png",
+     "sha256": "b821955702cc727897012f31bcedb757e206d3e87fbcfe2755d3e494c54d6c2a",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-11",
+   "updated": "2026-12-11"
+  },
+  {
    "id": "com.rpk.deskmate",
    "name": "DeskMate",
    "version": "1.0.3",
@@ -422,6 +557,51 @@
    ],
    "added": "2026-12-06",
    "updated": "2026-12-06"
+  },
+  {
+   "id": "com.rpk.driveswidget",
+   "name": "Drives",
+   "version": "1.0.0",
+   "description": "Space left on every drive, including USB sticks while they are plugged in.",
+   "categories": [
+    "Utility"
+   ],
+   "permissions": [
+    "storage"
+   ],
+   "size": 23827,
+   "sha256": "32162c80cd015a3fdeb3e073cc3901756a0e85f4ab9d2da42490ce06b70fdb68",
+   "file": "packages/com.rpk.driveswidget-1.0.0.rpk",
+   "developer": "RPK",
+   "widget": {
+    "width": 290,
+    "height": 170
+   },
+   "icon": "icons/com.rpk.driveswidget-9f9514ec2d2c.png",
+   "iconSha256": "9f9514ec2d2c3d67d51a00dd23a41c51e4cf0a70d47edafe9fd6bc52dedf3567",
+   "banner": {
+    "colors": [
+     "#a1887f",
+     "#5d4037"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/com.rpk.driveswidget-s01-3bdead720b34.png",
+     "sha256": "3bdead720b34217f13284bafcd578838ce2a3fd1477b8efa466d9c85a1b7065c",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/com.rpk.driveswidget-s02-aac3cc8f49e3.png",
+     "sha256": "aac3cc8f49e3e8b18b7f8c78a124e2334607440dfe16e908db8ec7f34e375122",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-11",
+   "updated": "2026-12-11"
   },
   {
    "id": "com.rpk.gridburst",
@@ -551,6 +731,141 @@
    ],
    "added": "2026-11-28",
    "updated": "2026-11-28"
+  },
+  {
+   "id": "com.rpk.memwidget",
+   "name": "Memory Meter",
+   "version": "1.0.0",
+   "description": "How much memory is in use, as a ring or a bar, with swap.",
+   "categories": [
+    "Utility"
+   ],
+   "permissions": [
+    "storage"
+   ],
+   "size": 23896,
+   "sha256": "6f752d2dde910eaf2d2add4157598de6461ce9ea0d7e2b8f3a33ac3bda545323",
+   "file": "packages/com.rpk.memwidget-1.0.0.rpk",
+   "developer": "RPK",
+   "widget": {
+    "width": 220,
+    "height": 230
+   },
+   "icon": "icons/com.rpk.memwidget-b2e06ace3cc9.png",
+   "iconSha256": "b2e06ace3cc9d774c628f3381f61eb6927854d6869cf95b90ca628738971fd7c",
+   "banner": {
+    "colors": [
+     "#b15cff",
+     "#5a1f9a"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/com.rpk.memwidget-s01-dedd762e0154.png",
+     "sha256": "dedd762e015457c7f04ebf29a927f20d343a9c5d696e3060bef72bcaf991fb08",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/com.rpk.memwidget-s02-eb72a3113ac6.png",
+     "sha256": "eb72a3113ac65eb157cb396a9fbd87d30bf2dc23beb648586543f19577be7d34",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-11",
+   "updated": "2026-12-11"
+  },
+  {
+   "id": "com.rpk.monthwidget",
+   "name": "Month",
+   "version": "1.0.0",
+   "description": "This month at a glance, with today marked.",
+   "categories": [
+    "Utility"
+   ],
+   "permissions": [
+    "storage"
+   ],
+   "size": 24761,
+   "sha256": "436ae36848fa1c41014e5266be7c1f9b3c3b4807fca1df704e09ce0d9d0d57d9",
+   "file": "packages/com.rpk.monthwidget-1.0.0.rpk",
+   "developer": "RPK",
+   "widget": {
+    "width": 260,
+    "height": 250
+   },
+   "icon": "icons/com.rpk.monthwidget-1f844d44f5b9.png",
+   "iconSha256": "1f844d44f5b9810aef2472536ecbfd35250958f9129988fea136c081fb12f2d1",
+   "banner": {
+    "colors": [
+     "#ff6b6b",
+     "#b0302f"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/com.rpk.monthwidget-s01-9d70f8dcf6ce.png",
+     "sha256": "9d70f8dcf6ce5fd1ac75df61abc635f7a51c73bce23d703d7980e07f7a5a5e36",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/com.rpk.monthwidget-s02-d96908747e05.png",
+     "sha256": "d96908747e0577745e0f5ddd013e9e8c3b14b046859c70ce81b84d8a7485b40f",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-11",
+   "updated": "2026-12-11"
+  },
+  {
+   "id": "com.rpk.netwidget",
+   "name": "Network Meter",
+   "version": "1.0.0",
+   "description": "Download and upload speed with a live graph.",
+   "categories": [
+    "Utility"
+   ],
+   "permissions": [
+    "storage"
+   ],
+   "size": 26954,
+   "sha256": "34fa6fd97c2d67264deb1adf96bec35e9572e1b41df1d28b0f8557f2f21c1923",
+   "file": "packages/com.rpk.netwidget-1.0.0.rpk",
+   "developer": "RPK",
+   "widget": {
+    "width": 290,
+    "height": 160
+   },
+   "icon": "icons/com.rpk.netwidget-4b00be03b08f.png",
+   "iconSha256": "4b00be03b08f6fcab76afa3a35f25667fe9f85fc09b0e42164821fbc3193d125",
+   "banner": {
+    "colors": [
+     "#26d0ce",
+     "#0b6d78"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/com.rpk.netwidget-s01-4e3796bde494.png",
+     "sha256": "4e3796bde4947ccaac1c841ef5f1c7e4a044c98c42570e713c1d9eb782f48635",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/com.rpk.netwidget-s02-27eff65cda5b.png",
+     "sha256": "27eff65cda5b5d9f9824390d608b1aab76d13eff33d3987f650d47e19e795317",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-11",
+   "updated": "2026-12-11"
   },
   {
    "id": "com.rpk.notes",
@@ -764,6 +1079,51 @@
    "updated": "2026-12-06"
   },
   {
+   "id": "com.rpk.sysinfowidget",
+   "name": "System Info",
+   "version": "1.0.0",
+   "description": "System name, processor, uptime and load in a neat list.",
+   "categories": [
+    "Utility"
+   ],
+   "permissions": [
+    "storage"
+   ],
+   "size": 27177,
+   "sha256": "0298d6483f67b43a926c0af92426e75887bae8c4282e7c3543924bd3bc81dacc",
+   "file": "packages/com.rpk.sysinfowidget-1.0.0.rpk",
+   "developer": "RPK",
+   "widget": {
+    "width": 300,
+    "height": 200
+   },
+   "icon": "icons/com.rpk.sysinfowidget-0f6208991c6e.png",
+   "iconSha256": "0f6208991c6e11b1edd0f787d487b40bf113d4301324b995613fb41544b036fe",
+   "banner": {
+    "colors": [
+     "#78909c",
+     "#37474f"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/com.rpk.sysinfowidget-s01-0219020f86b2.png",
+     "sha256": "0219020f86b282fd7b390f5ad823b92c69b26ffcab1a58c0317eee132f0e583f",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/com.rpk.sysinfowidget-s02-04b3a393c773.png",
+     "sha256": "04b3a393c77309c86c26b976478a512c173620811c061226773705c9b3d48a88",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-11",
+   "updated": "2026-12-11"
+  },
+  {
    "id": "com.rpk.tsuzuki",
    "name": "Tsuzuki",
    "version": "1.2.1",
@@ -863,6 +1223,52 @@
    ],
    "added": "2026-11-22",
    "updated": "2026-12-06"
+  },
+  {
+   "id": "com.rpk.weatherwidget",
+   "name": "Weather",
+   "version": "1.0.0",
+   "description": "Weather now and the next days for your city (Open-Meteo, no account).",
+   "categories": [
+    "Utility"
+   ],
+   "permissions": [
+    "network",
+    "storage"
+   ],
+   "size": 29265,
+   "sha256": "eac8ced7562ddfa90426bfb27a89e74468421cfbf67a2c40926a8c5bf4372286",
+   "file": "packages/com.rpk.weatherwidget-1.0.0.rpk",
+   "developer": "RPK",
+   "widget": {
+    "width": 300,
+    "height": 200
+   },
+   "icon": "icons/com.rpk.weatherwidget-02a624ea9729.png",
+   "iconSha256": "02a624ea97292a64987a8c4df7d19c9e5e97c6887ba3a5cd6a460cc8c1c5af36",
+   "banner": {
+    "colors": [
+     "#4fb3ff",
+     "#1460b8"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/com.rpk.weatherwidget-s01-54fea8ac12d1.png",
+     "sha256": "54fea8ac12d1b53609db2805bbc3cbebec551f41492ff013d090675261974f20",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/com.rpk.weatherwidget-s02-79cb6343c650.png",
+     "sha256": "79cb6343c6501ea4b3ed93da4f80d00bd3a0f96b82bac6aba2b6daff40b8e31e",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-11",
+   "updated": "2026-12-11"
   },
   {
    "id": "cookie-banners@rpk",
