@@ -1,7 +1,7 @@
 {
  "name": "Mega Store",
  "format": 2,
- "generated": 1797027435,
+ "generated": 1797028534,
  "apps": [
   {
    "id": "auto-scroll@rpk",
@@ -2396,6 +2396,232 @@
    "updated": "2026-12-06"
   },
   {
+   "id": "org.rpk.wall.store.event-horizon",
+   "name": "Event Horizon",
+   "version": "1.0.0",
+   "description": "Orbit a black hole that bends the light of everything behind it. The mouse swings you around and over the burning disc.",
+   "categories": [
+    "Customization"
+   ],
+   "permissions": [],
+   "size": 1774928,
+   "sha256": "b08823d1a2e88298a18e9b33340154750fa233ad2e82ba9b40b70c0070e2ad53",
+   "file": "packages/org.rpk.wall.store.event-horizon-1.0.0.rpk",
+   "developer": "RPK",
+   "license": "CC0-1.0",
+   "wallpaper": {
+    "type": "web",
+    "entry": "app/index.html",
+    "poster": "app/poster.png",
+    "options": [
+     {
+      "id": "palette",
+      "name": "Colours",
+      "type": "choice",
+      "default": "furnace",
+      "choices": [
+       {
+        "value": "furnace",
+        "label": "Furnace"
+       },
+       {
+        "value": "blue-giant",
+        "label": "Blue giant"
+       },
+       {
+        "value": "violet",
+        "label": "Violet"
+       },
+       {
+        "value": "white-hot",
+        "label": "White hot"
+       }
+      ]
+     },
+     {
+      "id": "mouse",
+      "name": "Follow the mouse",
+      "type": "toggle",
+      "default": true
+     },
+     {
+      "id": "speed",
+      "name": "Speed",
+      "type": "choice",
+      "default": "1",
+      "choices": [
+       {
+        "value": "0.5",
+        "label": "Slow"
+       },
+       {
+        "value": "1",
+        "label": "Normal"
+       },
+       {
+        "value": "1.8",
+        "label": "Fast"
+       },
+       {
+        "value": "0",
+        "label": "Still (no animation)"
+       }
+      ]
+     }
+    ]
+   },
+   "category": "Space & Sky",
+   "icon": "icons/org.rpk.wall.store.event-horizon-1876d51d8e36.png",
+   "iconSha256": "1876d51d8e361eb70c6e37543cd5508da3df6e71d8a84d53d39688faf4aa92a4",
+   "bannerImage": {
+    "file": "screens/org.rpk.wall.store.event-horizon-banner-e10c8adbc6a3.png",
+    "sha256": "e10c8adbc6a346db1305de3d2b8760ec5490ddfe6a8f2150372bd3b44965c836",
+    "width": 1280,
+    "height": 441
+   },
+   "screenshots": [
+    {
+     "file": "screens/org.rpk.wall.store.event-horizon-s01-62e417f76c97.png",
+     "sha256": "62e417f76c975869bb4faada2f6edf05c2e4b3695bad21167ec5aef38b169cdc",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.event-horizon-s02-f06b2adeab88.png",
+     "sha256": "f06b2adeab8833bc8c2480a42e3cc19d07c72c3983a2675f3f86305f9b58e2ef",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.event-horizon-s03-2242da67d184.png",
+     "sha256": "2242da67d184da7e7b009c5a4552f6369d2255b2ba0b6d2eea360d426487208c",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.event-horizon-s04-24dde612f826.png",
+     "sha256": "24dde612f826154a5b7c1b0c44c2001ad04106d2e97a448eb781ba5921f7d201",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-11",
+   "updated": "2026-12-11"
+  },
+  {
+   "id": "org.rpk.wall.store.galaxy-spin",
+   "name": "Galaxy Spin",
+   "version": "1.0.0",
+   "description": "A giant spiral galaxy turning in front of you. Move the mouse to tilt it in 3D; flick to whip it round faster.",
+   "categories": [
+    "Customization"
+   ],
+   "permissions": [],
+   "size": 2437320,
+   "sha256": "86284d96eca7fa399a450eefbda7e20cbaee73231a568bf2e09146318b9dbfe9",
+   "file": "packages/org.rpk.wall.store.galaxy-spin-1.0.0.rpk",
+   "developer": "RPK",
+   "license": "CC0-1.0",
+   "wallpaper": {
+    "type": "web",
+    "entry": "app/index.html",
+    "poster": "app/poster.png",
+    "options": [
+     {
+      "id": "palette",
+      "name": "Colours",
+      "type": "choice",
+      "default": "cosmic",
+      "choices": [
+       {
+        "value": "cosmic",
+        "label": "Cosmic"
+       },
+       {
+        "value": "ice",
+        "label": "Ice"
+       },
+       {
+        "value": "inferno",
+        "label": "Inferno"
+       },
+       {
+        "value": "emerald",
+        "label": "Emerald"
+       }
+      ]
+     },
+     {
+      "id": "mouse",
+      "name": "Follow the mouse",
+      "type": "toggle",
+      "default": true
+     },
+     {
+      "id": "speed",
+      "name": "Speed",
+      "type": "choice",
+      "default": "1",
+      "choices": [
+       {
+        "value": "0.5",
+        "label": "Slow"
+       },
+       {
+        "value": "1",
+        "label": "Normal"
+       },
+       {
+        "value": "1.8",
+        "label": "Fast"
+       },
+       {
+        "value": "0",
+        "label": "Still (no animation)"
+       }
+      ]
+     }
+    ]
+   },
+   "category": "Space & Sky",
+   "icon": "icons/org.rpk.wall.store.galaxy-spin-ce05b35969b9.png",
+   "iconSha256": "ce05b35969b95d71a39d46ebfc6f53fa6c63941dbd392a70c7d81df2fe30dab5",
+   "bannerImage": {
+    "file": "screens/org.rpk.wall.store.galaxy-spin-banner-2f428ba941f8.png",
+    "sha256": "2f428ba941f86a62cdd5f08cdf24f246becba45a50cb61e4d1786b25840a7e08",
+    "width": 1280,
+    "height": 441
+   },
+   "screenshots": [
+    {
+     "file": "screens/org.rpk.wall.store.galaxy-spin-s01-b7e469ca3914.png",
+     "sha256": "b7e469ca3914a750978830dd2d8925e93956575aacdba305092769387e6480fa",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.galaxy-spin-s02-a37ca8dd09df.png",
+     "sha256": "a37ca8dd09df42c00f9f55ddce6a8e26c3c143affef7bb546166f0338e7d30f1",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.galaxy-spin-s03-ba312ca7bbf1.png",
+     "sha256": "ba312ca7bbf15b8908e373d80308f2f92673c6a0c53a5beaa536ac8f3f64f6fa",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.galaxy-spin-s04-cdb457632386.png",
+     "sha256": "cdb4576323867e18ca64838f5a48a2c567fa28992f642f53047efbcc23aa9517",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-11",
+   "updated": "2026-12-11"
+  },
+  {
    "id": "org.rpk.wall.store.lagoon",
    "name": "Lagoon",
    "version": "1.0.0",
@@ -3105,6 +3331,119 @@
    "updated": "2026-12-06"
   },
   {
+   "id": "org.rpk.wall.store.sky-rush",
+   "name": "Sky Rush",
+   "version": "1.0.0",
+   "description": "Fly through towering sunlit clouds. Move the mouse to bank, climb and dive; flick it to speed up.",
+   "categories": [
+    "Customization"
+   ],
+   "permissions": [],
+   "size": 3396142,
+   "sha256": "2a4ba1aa3b504da8349df2d1ea0174d7dfaa8a52b43a8ed4e12dc0067e8f9e13",
+   "file": "packages/org.rpk.wall.store.sky-rush-1.0.0.rpk",
+   "developer": "RPK",
+   "license": "CC0-1.0",
+   "wallpaper": {
+    "type": "web",
+    "entry": "app/index.html",
+    "poster": "app/poster.png",
+    "options": [
+     {
+      "id": "sky",
+      "name": "Sky",
+      "type": "choice",
+      "default": "sunset",
+      "choices": [
+       {
+        "value": "day",
+        "label": "Day"
+       },
+       {
+        "value": "sunset",
+        "label": "Sunset"
+       },
+       {
+        "value": "candy",
+        "label": "Candy dawn"
+       },
+       {
+        "value": "moon",
+        "label": "Moonlight"
+       }
+      ]
+     },
+     {
+      "id": "mouse",
+      "name": "Follow the mouse",
+      "type": "toggle",
+      "default": true
+     },
+     {
+      "id": "speed",
+      "name": "Speed",
+      "type": "choice",
+      "default": "1",
+      "choices": [
+       {
+        "value": "0.5",
+        "label": "Slow"
+       },
+       {
+        "value": "1",
+        "label": "Normal"
+       },
+       {
+        "value": "1.8",
+        "label": "Fast"
+       },
+       {
+        "value": "0",
+        "label": "Still (no animation)"
+       }
+      ]
+     }
+    ]
+   },
+   "category": "Space & Sky",
+   "icon": "icons/org.rpk.wall.store.sky-rush-c4671fbce800.png",
+   "iconSha256": "c4671fbce800775798a132dda6b1f121f13101e00b9513a810fc251d7e2b960b",
+   "bannerImage": {
+    "file": "screens/org.rpk.wall.store.sky-rush-banner-c76b6a2c85d3.png",
+    "sha256": "c76b6a2c85d3f278dd372d0072b7d0a78d2aee7db39fd487895176a9c089d532",
+    "width": 1280,
+    "height": 441
+   },
+   "screenshots": [
+    {
+     "file": "screens/org.rpk.wall.store.sky-rush-s01-510ea723a8ac.png",
+     "sha256": "510ea723a8ac35336acc8335f1402c04ba722aa7fbda0f8dfdd4015b3d3e0e8d",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.sky-rush-s02-a4c63229a8f1.png",
+     "sha256": "a4c63229a8f12759abcd8892891c53bce2074e12c10c4cc80ad30a4c438aaf9a",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.sky-rush-s03-de51ad348559.png",
+     "sha256": "de51ad3485591eabb0eeb54409cd0b4a2060400d3cb23aec8af630f122baeb5e",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.sky-rush-s04-c5482a2e45ec.png",
+     "sha256": "c5482a2e45ec1f6ffd097ad41566bcefbbf2aace5a3689ec3e60d9fdb37c852e",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-11",
+   "updated": "2026-12-11"
+  },
+  {
    "id": "org.rpk.wall.store.starfield",
    "name": "Starfield",
    "version": "1.0.0",
@@ -3216,6 +3555,238 @@
    ],
    "added": "2026-12-06",
    "updated": "2026-12-06"
+  },
+  {
+   "id": "org.rpk.wall.store.storm-rider",
+   "name": "Storm Rider",
+   "version": "1.0.0",
+   "description": "Fly through a thunderstorm at night. Lightning strikes where your mouse is; flick the mouse to call a bolt down.",
+   "categories": [
+    "Customization"
+   ],
+   "permissions": [],
+   "size": 2767202,
+   "sha256": "b382f738795640292563ae0cee84589c420eb0717d66367f1a356609703c419a",
+   "file": "packages/org.rpk.wall.store.storm-rider-1.0.0.rpk",
+   "developer": "RPK",
+   "license": "CC0-1.0",
+   "wallpaper": {
+    "type": "web",
+    "entry": "app/index.html",
+    "poster": "app/poster.png",
+    "options": [
+     {
+      "id": "palette",
+      "name": "Colours",
+      "type": "choice",
+      "default": "electric",
+      "choices": [
+       {
+        "value": "electric",
+        "label": "Electric"
+       },
+       {
+        "value": "violet",
+        "label": "Violet"
+       },
+       {
+        "value": "toxic",
+        "label": "Toxic"
+       },
+       {
+        "value": "blood-moon",
+        "label": "Blood moon"
+       }
+      ]
+     },
+     {
+      "id": "rain",
+      "name": "Rain",
+      "type": "toggle",
+      "default": true
+     },
+     {
+      "id": "mouse",
+      "name": "Follow the mouse",
+      "type": "toggle",
+      "default": true
+     },
+     {
+      "id": "speed",
+      "name": "Speed",
+      "type": "choice",
+      "default": "1",
+      "choices": [
+       {
+        "value": "0.5",
+        "label": "Slow"
+       },
+       {
+        "value": "1",
+        "label": "Normal"
+       },
+       {
+        "value": "1.8",
+        "label": "Fast"
+       },
+       {
+        "value": "0",
+        "label": "Still (no animation)"
+       }
+      ]
+     }
+    ]
+   },
+   "category": "Space & Sky",
+   "icon": "icons/org.rpk.wall.store.storm-rider-be6795ec6663.png",
+   "iconSha256": "be6795ec666305c066a35897cf0cb278b0bcf7d52a50e67fe4279552e9105212",
+   "bannerImage": {
+    "file": "screens/org.rpk.wall.store.storm-rider-banner-f9b5254537eb.png",
+    "sha256": "f9b5254537eb7fbb2bb58b02b659478174a8909d6ee1c73a7aaa45709028783f",
+    "width": 1280,
+    "height": 441
+   },
+   "screenshots": [
+    {
+     "file": "screens/org.rpk.wall.store.storm-rider-s01-b88b2e4aefa4.png",
+     "sha256": "b88b2e4aefa469bb739cc6304b7aaa7c077c12391c9b2fd236fa2e0237c921c9",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.storm-rider-s02-ff10ea3e4bd1.png",
+     "sha256": "ff10ea3e4bd1f6642497018753e9613fd70edfb57facefa6f4c057f650b01f7e",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.storm-rider-s03-c25f254b4ac6.png",
+     "sha256": "c25f254b4ac62ed9898c68495c6b985383f9ce859d69a89ae0e9d5385fc99151",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.storm-rider-s04-6d5a0188087f.png",
+     "sha256": "6d5a0188087fd513008f0aa26d0fa39436c5cc73f328611288ca50a581711b6d",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-11",
+   "updated": "2026-12-11"
+  },
+  {
+   "id": "org.rpk.wall.store.warp-drive",
+   "name": "Warp Drive",
+   "version": "1.0.0",
+   "description": "Punch through hyperspace in a tunnel of streaking starlight. The mouse steers the tunnel; flick it to hit the boost.",
+   "categories": [
+    "Customization"
+   ],
+   "permissions": [],
+   "size": 2367325,
+   "sha256": "8ab5b4883d019706b04c9d6f1a76e3e82b374727bd8d674bdf13e2762bd7f9fb",
+   "file": "packages/org.rpk.wall.store.warp-drive-1.0.0.rpk",
+   "developer": "RPK",
+   "license": "CC0-1.0",
+   "wallpaper": {
+    "type": "web",
+    "entry": "app/index.html",
+    "poster": "app/poster.png",
+    "options": [
+     {
+      "id": "palette",
+      "name": "Colours",
+      "type": "choice",
+      "default": "hyper-blue",
+      "choices": [
+       {
+        "value": "hyper-blue",
+        "label": "Hyper blue"
+       },
+       {
+        "value": "plasma",
+        "label": "Plasma"
+       },
+       {
+        "value": "solar",
+        "label": "Solar"
+       },
+       {
+        "value": "matrix",
+        "label": "Matrix"
+       }
+      ]
+     },
+     {
+      "id": "mouse",
+      "name": "Follow the mouse",
+      "type": "toggle",
+      "default": true
+     },
+     {
+      "id": "speed",
+      "name": "Speed",
+      "type": "choice",
+      "default": "1",
+      "choices": [
+       {
+        "value": "0.5",
+        "label": "Slow"
+       },
+       {
+        "value": "1",
+        "label": "Normal"
+       },
+       {
+        "value": "1.8",
+        "label": "Fast"
+       },
+       {
+        "value": "0",
+        "label": "Still (no animation)"
+       }
+      ]
+     }
+    ]
+   },
+   "category": "Space & Sky",
+   "icon": "icons/org.rpk.wall.store.warp-drive-4e46ee75618a.png",
+   "iconSha256": "4e46ee75618a9191056e326cdf1bfba5faeceddaffa991ea59b545d76f126939",
+   "bannerImage": {
+    "file": "screens/org.rpk.wall.store.warp-drive-banner-b62a1255e5dd.png",
+    "sha256": "b62a1255e5dd73f4566763bf83484f0f0986e9017d72baeb724896c96f4d85e2",
+    "width": 1280,
+    "height": 441
+   },
+   "screenshots": [
+    {
+     "file": "screens/org.rpk.wall.store.warp-drive-s01-6cfaaf93e94c.png",
+     "sha256": "6cfaaf93e94c175407551b3971ed228ef45590faae8b2beb099a3caa2661c6db",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.warp-drive-s02-040c752af324.png",
+     "sha256": "040c752af324836b6cb6eb04f167f04e8ee9761042cf08cc8dd819ccf8c342d3",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.warp-drive-s03-a83dc6285790.png",
+     "sha256": "a83dc6285790ec36fe6155d8fd4ff2a1b8374b22502f9211b946117d2e076a75",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/org.rpk.wall.store.warp-drive-s04-721454c0510a.png",
+     "sha256": "721454c0510a6c68b35151abfdfbc0f356d4b9aaded13eb5ca77116321dc9315",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-11",
+   "updated": "2026-12-11"
   },
   {
    "id": "page-notes@rpk",
