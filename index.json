@@ -1,7 +1,7 @@
 {
  "name": "Mega Store",
  "format": 2,
- "generated": 1797028534,
+ "generated": 1797032399,
  "apps": [
   {
    "id": "auto-scroll@rpk",
@@ -3333,15 +3333,15 @@
   {
    "id": "org.rpk.wall.store.sky-rush",
    "name": "Sky Rush",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "description": "Fly through towering sunlit clouds. Move the mouse to bank, climb and dive; flick it to speed up.",
    "categories": [
     "Customization"
    ],
    "permissions": [],
-   "size": 3396142,
-   "sha256": "2a4ba1aa3b504da8349df2d1ea0174d7dfaa8a52b43a8ed4e12dc0067e8f9e13",
-   "file": "packages/org.rpk.wall.store.sky-rush-1.0.0.rpk",
+   "size": 1673780,
+   "sha256": "4ce8ff60eafc078d06bd246f9eefe4c881dd4ba2a0fa666a3791fbb3bdf14061",
+   "file": "packages/org.rpk.wall.store.sky-rush-1.0.1.rpk",
    "developer": "RPK",
    "license": "CC0-1.0",
    "wallpaper": {
@@ -3406,36 +3406,36 @@
     ]
    },
    "category": "Space & Sky",
-   "icon": "icons/org.rpk.wall.store.sky-rush-c4671fbce800.png",
-   "iconSha256": "c4671fbce800775798a132dda6b1f121f13101e00b9513a810fc251d7e2b960b",
+   "icon": "icons/org.rpk.wall.store.sky-rush-30b010e5eda7.png",
+   "iconSha256": "30b010e5eda7b8445ee144f85cafd92350e281df5e4b29d18dc3bc78bd28f3d5",
    "bannerImage": {
-    "file": "screens/org.rpk.wall.store.sky-rush-banner-c76b6a2c85d3.png",
-    "sha256": "c76b6a2c85d3f278dd372d0072b7d0a78d2aee7db39fd487895176a9c089d532",
+    "file": "screens/org.rpk.wall.store.sky-rush-banner-d477576cd534.png",
+    "sha256": "d477576cd5349fc7a86c71c0357de31b3ca1ba8a9fc463321b4c8843004339c5",
     "width": 1280,
     "height": 441
    },
    "screenshots": [
     {
-     "file": "screens/org.rpk.wall.store.sky-rush-s01-510ea723a8ac.png",
-     "sha256": "510ea723a8ac35336acc8335f1402c04ba722aa7fbda0f8dfdd4015b3d3e0e8d",
+     "file": "screens/org.rpk.wall.store.sky-rush-s01-cf2b68d4d518.png",
+     "sha256": "cf2b68d4d5181a0116208f371881635a974ec773a857334a0750ba55846b7331",
      "width": 1280,
      "height": 800
     },
     {
-     "file": "screens/org.rpk.wall.store.sky-rush-s02-a4c63229a8f1.png",
-     "sha256": "a4c63229a8f12759abcd8892891c53bce2074e12c10c4cc80ad30a4c438aaf9a",
+     "file": "screens/org.rpk.wall.store.sky-rush-s02-673faee03c69.png",
+     "sha256": "673faee03c691ade91d7b4a2104293019ec8a017b8f7c710546f42ac905dcbf7",
      "width": 1280,
      "height": 800
     },
     {
-     "file": "screens/org.rpk.wall.store.sky-rush-s03-de51ad348559.png",
-     "sha256": "de51ad3485591eabb0eeb54409cd0b4a2060400d3cb23aec8af630f122baeb5e",
+     "file": "screens/org.rpk.wall.store.sky-rush-s03-1d253ac1a521.png",
+     "sha256": "1d253ac1a521b265e35ae566f35fda6b19568997f40c9e0db77e713871a56230",
      "width": 1280,
      "height": 800
     },
     {
-     "file": "screens/org.rpk.wall.store.sky-rush-s04-c5482a2e45ec.png",
-     "sha256": "c5482a2e45ec1f6ffd097ad41566bcefbbf2aace5a3689ec3e60d9fdb37c852e",
+     "file": "screens/org.rpk.wall.store.sky-rush-s04-d6c1e0a1c954.png",
+     "sha256": "d6c1e0a1c954d0fa71732f63351cac0f7df912e7755bbbce2e38bd851a1ebfe5",
      "width": 1280,
      "height": 800
     }
@@ -3559,15 +3559,15 @@
   {
    "id": "org.rpk.wall.store.storm-rider",
    "name": "Storm Rider",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "description": "Fly through a thunderstorm at night. Lightning strikes where your mouse is; flick the mouse to call a bolt down.",
    "categories": [
     "Customization"
    ],
    "permissions": [],
-   "size": 2767202,
-   "sha256": "b382f738795640292563ae0cee84589c420eb0717d66367f1a356609703c419a",
-   "file": "packages/org.rpk.wall.store.storm-rider-1.0.0.rpk",
+   "size": 1758161,
+   "sha256": "cca6e18c9636bcfd18d1dfd48d6dc9a9343a1bdef8736b98a9cc8c76de0cc102",
+   "file": "packages/org.rpk.wall.store.storm-rider-1.0.1.rpk",
    "developer": "RPK",
    "license": "CC0-1.0",
    "wallpaper": {
@@ -3638,36 +3638,36 @@
     ]
    },
    "category": "Space & Sky",
-   "icon": "icons/org.rpk.wall.store.storm-rider-be6795ec6663.png",
-   "iconSha256": "be6795ec666305c066a35897cf0cb278b0bcf7d52a50e67fe4279552e9105212",
+   "icon": "icons/org.rpk.wall.store.storm-rider-f51631eae11f.png",
+   "iconSha256": "f51631eae11f466a1d2e704efde4bb2499ea79f7e7d941faf1af5752bf80338a",
    "bannerImage": {
-    "file": "screens/org.rpk.wall.store.storm-rider-banner-f9b5254537eb.png",
-    "sha256": "f9b5254537eb7fbb2bb58b02b659478174a8909d6ee1c73a7aaa45709028783f",
+    "file": "screens/org.rpk.wall.store.storm-rider-banner-d1543f200b0f.png",
+    "sha256": "d1543f200b0f64f616e396043d3f8f9575105e5b697335b95331215ff6573666",
     "width": 1280,
     "height": 441
    },
    "screenshots": [
     {
-     "file": "screens/org.rpk.wall.store.storm-rider-s01-b88b2e4aefa4.png",
-     "sha256": "b88b2e4aefa469bb739cc6304b7aaa7c077c12391c9b2fd236fa2e0237c921c9",
+     "file": "screens/org.rpk.wall.store.storm-rider-s01-631cca5bbaeb.png",
+     "sha256": "631cca5bbaeb22924ae81d03bc3c5f517ebb6d30a455abcd5e33859156d4764e",
      "width": 1280,
      "height": 800
     },
     {
-     "file": "screens/org.rpk.wall.store.storm-rider-s02-ff10ea3e4bd1.png",
-     "sha256": "ff10ea3e4bd1f6642497018753e9613fd70edfb57facefa6f4c057f650b01f7e",
+     "file": "screens/org.rpk.wall.store.storm-rider-s02-3f06b405b086.png",
+     "sha256": "3f06b405b086f8b504dea17238c50152cb00e09300b6305505120c68ba10df26",
      "width": 1280,
      "height": 800
     },
     {
-     "file": "screens/org.rpk.wall.store.storm-rider-s03-c25f254b4ac6.png",
-     "sha256": "c25f254b4ac62ed9898c68495c6b985383f9ce859d69a89ae0e9d5385fc99151",
+     "file": "screens/org.rpk.wall.store.storm-rider-s03-c27de8ccf0ea.png",
+     "sha256": "c27de8ccf0ea2a0b7facae2cba731309db33639e841e6f2ba810ff8e1a271fe3",
      "width": 1280,
      "height": 800
     },
     {
-     "file": "screens/org.rpk.wall.store.storm-rider-s04-6d5a0188087f.png",
-     "sha256": "6d5a0188087fd513008f0aa26d0fa39436c5cc73f328611288ca50a581711b6d",
+     "file": "screens/org.rpk.wall.store.storm-rider-s04-f2da3a04e38e.png",
+     "sha256": "f2da3a04e38ecf668f406b1f94d60425c5da168ec9742e5b0095ac6120624ba6",
      "width": 1280,
      "height": 800
     }
