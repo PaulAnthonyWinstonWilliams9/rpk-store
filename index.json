@@ -1,7 +1,7 @@
 {
  "name": "Mega Store",
  "format": 2,
- "generated": 1797100875,
+ "generated": 1797101602,
  "apps": [
   {
    "id": "auto-scroll@rpk",
@@ -1274,7 +1274,7 @@
   {
    "id": "com.rpk.webx",
    "name": "WebX",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "description": "See the web pages your AI terminal tool builds, live. Reloads when the code changes, and gives the AI a webx command to refresh the page, change the port, read errors and take a picture.",
    "categories": [
     "Development",
@@ -1285,11 +1285,12 @@
     "gpu",
     "network",
     "net.listen",
-    "fs.home"
+    "fs.home",
+    "fs.read:/media"
    ],
-   "size": 32981,
-   "sha256": "e0d2129338df09debe2c8ecc9710e189cc186ddc6719c2ce8c33ff0c24928e27",
-   "file": "packages/com.rpk.webx-1.0.0.rpk",
+   "size": 34097,
+   "sha256": "8152f4db275b802bf5c31578f565609cb08db39d1fb38cf1ce63e5bd410dcc64",
+   "file": "packages/com.rpk.webx-1.0.1.rpk",
    "developer": "RPK",
    "kind": "web+backend",
    "icon": "icons/com.rpk.webx-2e7bd7aeee67.png",
