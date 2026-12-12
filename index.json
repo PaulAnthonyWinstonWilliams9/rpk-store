@@ -1,7 +1,7 @@
 {
  "name": "Mega Store",
  "format": 2,
- "generated": 1797101602,
+ "generated": 1797103357,
  "apps": [
   {
    "id": "auto-scroll@rpk",
@@ -1274,8 +1274,8 @@
   {
    "id": "com.rpk.webx",
    "name": "WebX",
-   "version": "1.0.1",
-   "description": "See the web pages your AI terminal tool builds, live. Reloads when the code changes, and gives the AI a webx command to refresh the page, change the port, read errors and take a picture.",
+   "version": "1.1.0",
+   "description": "Build web sites with your AI and watch them live. Run Claude Code or OpenCode in the side panel: the AI knows it is in WebX and can show, refresh and check the page. Reloads when the code changes.",
    "categories": [
     "Development",
     "Utility"
@@ -1286,11 +1286,11 @@
     "network",
     "net.listen",
     "fs.home",
-    "fs.read:/media"
+    "fs.write:/media"
    ],
-   "size": 34097,
-   "sha256": "8152f4db275b802bf5c31578f565609cb08db39d1fb38cf1ce63e5bd410dcc64",
-   "file": "packages/com.rpk.webx-1.0.1.rpk",
+   "size": 167006,
+   "sha256": "a9b1c5c9ab50ac4638686a45f44406e32459579bead85758ad41b3aa7d849022",
+   "file": "packages/com.rpk.webx-1.1.0.rpk",
    "developer": "RPK",
    "kind": "web+backend",
    "icon": "icons/com.rpk.webx-2e7bd7aeee67.png",
@@ -1305,32 +1305,32 @@
    },
    "screenshots": [
     {
-     "file": "screens/com.rpk.webx-s01-f1aa1fb81725.png",
-     "sha256": "f1aa1fb81725c3fdcd7343fa8cd1c6b178d0a64e026ffaee9b51a626f3edd788",
+     "file": "screens/com.rpk.webx-s01-d569581d0614.png",
+     "sha256": "d569581d0614e6e9994abcd51a090ea276b3d226083378677e14b82506e9e2ca",
      "width": 1280,
      "height": 800
     },
     {
-     "file": "screens/com.rpk.webx-s02-4b2045cf464b.png",
-     "sha256": "4b2045cf464b44fbbfeadbed7c2f0a58152de630991ec3f86b11a960c76d805b",
+     "file": "screens/com.rpk.webx-s02-91ad9514bd69.png",
+     "sha256": "91ad9514bd69cdd14db5d7a6098eef9580cc1d49c5ef43ac517193781e9219cd",
      "width": 1280,
      "height": 800
     },
     {
-     "file": "screens/com.rpk.webx-s03-4fdc861b62e9.png",
-     "sha256": "4fdc861b62e9a12db2ec4ac85a03552ae28a135561e716438c8627d912d617f8",
+     "file": "screens/com.rpk.webx-s03-dbc990d0bd03.png",
+     "sha256": "dbc990d0bd038579df07007de176099761d55b05c52334358c00cc8e7955e4ad",
      "width": 1280,
      "height": 800
     },
     {
-     "file": "screens/com.rpk.webx-s04-07063e0c85d3.png",
-     "sha256": "07063e0c85d39877f7bb9a268b261f01bb7a260111da2221bcddf32bfe1e7c9e",
+     "file": "screens/com.rpk.webx-s04-d136b55a67f5.png",
+     "sha256": "d136b55a67f5de27c3ca82733d037698f424a469717dd8606c7c395fb353ee92",
      "width": 1280,
      "height": 800
     },
     {
-     "file": "screens/com.rpk.webx-s05-212fff328e05.png",
-     "sha256": "212fff328e0502240d92ddec598cf78369ae46a54217997a35a0da0b022dcba0",
+     "file": "screens/com.rpk.webx-s05-176c1b196c7e.png",
+     "sha256": "176c1b196c7ee2251db64b2282799cb1d2a15afe70df0fbf715f623179d5a776",
      "width": 1280,
      "height": 800
     }
