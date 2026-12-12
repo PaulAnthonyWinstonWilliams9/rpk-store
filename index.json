@@ -1,7 +1,7 @@
 {
  "name": "Mega Store",
  "format": 2,
- "generated": 1797105154,
+ "generated": 1797105419,
  "apps": [
   {
    "id": "auto-scroll@rpk",
@@ -1327,8 +1327,8 @@
   {
    "id": "com.rpk.webx",
    "name": "WebX",
-   "version": "1.1.0",
-   "description": "Build web sites with your AI and watch them live. Run Claude Code or OpenCode in the side panel: the AI knows it is in WebX and can show, refresh and check the page. Reloads when the code changes.",
+   "version": "1.2.0",
+   "description": "Make your own web site without coding. Say what you want in plain words; your AI (Claude Code or OpenCode) builds it while you watch, and one button asks it to fix what is not working.",
    "categories": [
     "Development",
     "Utility"
@@ -1341,9 +1341,9 @@
     "fs.home",
     "fs.write:/media"
    ],
-   "size": 167006,
-   "sha256": "a9b1c5c9ab50ac4638686a45f44406e32459579bead85758ad41b3aa7d849022",
-   "file": "packages/com.rpk.webx-1.1.0.rpk",
+   "size": 170841,
+   "sha256": "037513e9d73e1ee41a5e415ab89af641811d47af8504c02056a007365185a71c",
+   "file": "packages/com.rpk.webx-1.2.0.rpk",
    "developer": "RPK",
    "kind": "web+backend",
    "icon": "icons/com.rpk.webx-2e7bd7aeee67.png",
@@ -1358,32 +1358,32 @@
    },
    "screenshots": [
     {
-     "file": "screens/com.rpk.webx-s01-d569581d0614.png",
-     "sha256": "d569581d0614e6e9994abcd51a090ea276b3d226083378677e14b82506e9e2ca",
+     "file": "screens/com.rpk.webx-s01-554eca638b3f.png",
+     "sha256": "554eca638b3ff651eb989b4f4622fe2063f4a0fcdd9b110dea09043364a0fd79",
      "width": 1280,
      "height": 800
     },
     {
-     "file": "screens/com.rpk.webx-s02-91ad9514bd69.png",
-     "sha256": "91ad9514bd69cdd14db5d7a6098eef9580cc1d49c5ef43ac517193781e9219cd",
+     "file": "screens/com.rpk.webx-s02-d33fcf55a5fb.png",
+     "sha256": "d33fcf55a5fb19a3fbebe0a79f1b01f70ba3f7920cec237084895b382a65044c",
      "width": 1280,
      "height": 800
     },
     {
-     "file": "screens/com.rpk.webx-s03-dbc990d0bd03.png",
-     "sha256": "dbc990d0bd038579df07007de176099761d55b05c52334358c00cc8e7955e4ad",
+     "file": "screens/com.rpk.webx-s03-10b648c873d2.png",
+     "sha256": "10b648c873d2fb73892ab0f079ec747b29bb50f3ec6735d216d032a57ba3654c",
      "width": 1280,
      "height": 800
     },
     {
-     "file": "screens/com.rpk.webx-s04-d136b55a67f5.png",
-     "sha256": "d136b55a67f5de27c3ca82733d037698f424a469717dd8606c7c395fb353ee92",
+     "file": "screens/com.rpk.webx-s04-ea03ea4f3950.png",
+     "sha256": "ea03ea4f3950727f896735588ddf942e160955652cf0a5118cf9d24715760345",
      "width": 1280,
      "height": 800
     },
     {
-     "file": "screens/com.rpk.webx-s05-176c1b196c7e.png",
-     "sha256": "176c1b196c7ee2251db64b2282799cb1d2a15afe70df0fbf715f623179d5a776",
+     "file": "screens/com.rpk.webx-s05-801d49257be9.png",
+     "sha256": "801d49257be93e968ec3a1b61309e1cf83e820807e63ea27a23ab00aa9c499fd",
      "width": 1280,
      "height": 800
     }
