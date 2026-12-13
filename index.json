@@ -1,7 +1,7 @@
 {
  "name": "Mega Store",
  "format": 2,
- "generated": 1797173273,
+ "generated": 1797174628,
  "apps": [
   {
    "id": "auto-scroll@rpk",
@@ -607,8 +607,8 @@
   {
    "id": "com.rpk.flix",
    "name": "Flix",
-   "version": "1.0.4",
-   "description": "Your videos on a streaming-style home screen, with add-on sources, live channel lists and a TV mode for your remote.",
+   "version": "1.0.5",
+   "description": "Your videos on a streaming-style home screen, with a Store for add-on sources, live channel lists and a TV mode for your remote.",
    "categories": [
     "Video",
     "AudioVideo",
@@ -620,9 +620,9 @@
     "network",
     "gpu"
    ],
-   "size": 215684,
-   "sha256": "95db0b6a66caabfd727f64a0d884cfaef02d6836b4d15a862ab8155207be6792",
-   "file": "packages/com.rpk.flix-1.0.4.rpk",
+   "size": 224111,
+   "sha256": "996bdc8e2c608a7571e09b6c25f181849a6ef5698a0fb894eb739393c40cbdf3",
+   "file": "packages/com.rpk.flix-1.0.5.rpk",
    "developer": "RPK",
    "icon": "icons/com.rpk.flix-4a9595fbd73f.png",
    "iconSha256": "4a9595fbd73f3f28ee57a3f53ceb0d3f72d8c9711827f8b278845fa8b04c2650",
