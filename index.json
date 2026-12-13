@@ -1,7 +1,7 @@
 {
  "name": "Mega Store",
  "format": 2,
- "generated": 1797174628,
+ "generated": 1797192729,
  "apps": [
   {
    "id": "auto-scroll@rpk",
@@ -1327,7 +1327,7 @@
   {
    "id": "com.rpk.webx",
    "name": "WebX",
-   "version": "1.4.2",
+   "version": "1.4.4",
    "description": "Make your own web site without coding. Say what you want and an AI builds it while you watch, or start with a finished example. Click anything to change it, add your pictures, go back to any earlier version, and put your site online with one button. No AI yet? WebX gets one for you, free to start.",
    "categories": [
     "Development",
@@ -1341,9 +1341,9 @@
     "fs.home",
     "fs.write:/media"
    ],
-   "size": 317416,
-   "sha256": "6a924fc503c9efa4d284cc4f0eaaa892a25cc26af0d488391fa7854584d9c66a",
-   "file": "packages/com.rpk.webx-1.4.2.rpk",
+   "size": 321029,
+   "sha256": "e2d343bda88a098c4733466442a7ba6b9a8d14102261760c1d747f0eb486c079",
+   "file": "packages/com.rpk.webx-1.4.4.rpk",
    "developer": "RPK",
    "kind": "web+backend",
    "icon": "icons/com.rpk.webx-2e7bd7aeee67.png",
