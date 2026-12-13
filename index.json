@@ -1,7 +1,7 @@
 {
  "name": "Mega Store",
  "format": 2,
- "generated": 1797145050,
+ "generated": 1797168027,
  "apps": [
   {
    "id": "auto-scroll@rpk",
@@ -607,7 +607,7 @@
   {
    "id": "com.rpk.flix",
    "name": "Flix",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "description": "Your videos on a streaming-style home screen, with add-on sources, live channel lists and a TV mode for your remote.",
    "categories": [
     "Video",
@@ -620,9 +620,9 @@
     "network",
     "gpu"
    ],
-   "size": 213864,
-   "sha256": "92b3ebcffc096e1ad2393e368b3c84d26434a43a871524eeb3a76b75f2163bcc",
-   "file": "packages/com.rpk.flix-1.0.2.rpk",
+   "size": 216368,
+   "sha256": "797252825be37e79b631e44cb99de0042fcc1a081b6df5d8e65c45bc179da5b5",
+   "file": "packages/com.rpk.flix-1.0.3.rpk",
    "developer": "RPK",
    "icon": "icons/com.rpk.flix-4a9595fbd73f.png",
    "iconSha256": "4a9595fbd73f3f28ee57a3f53ceb0d3f72d8c9711827f8b278845fa8b04c2650",
@@ -1327,8 +1327,8 @@
   {
    "id": "com.rpk.webx",
    "name": "WebX",
-   "version": "1.3.0",
-   "description": "Make your own web site without coding. Say what you want in plain words; an AI builds it while you watch, and one button asks it to fix what is not working. No AI yet? WebX gets one for you, free to start.",
+   "version": "1.4.0",
+   "description": "Make your own web site without coding. Say what you want and an AI builds it while you watch, or start with a finished example. Click anything to change it, add your pictures, go back to any earlier version, and put your site online with one button. No AI yet? WebX gets one for you, free to start.",
    "categories": [
     "Development",
     "Utility"
@@ -1341,9 +1341,9 @@
     "fs.home",
     "fs.write:/media"
    ],
-   "size": 176290,
-   "sha256": "a9a9d8705e12cefcc09dc4ae7c33c86067f9e2d430e79525b88683e0b224ea90",
-   "file": "packages/com.rpk.webx-1.3.0.rpk",
+   "size": 312538,
+   "sha256": "422de4b210db5fa3f0be426be165899663c5f6e019bf985fb905967bde13add0",
+   "file": "packages/com.rpk.webx-1.4.0.rpk",
    "developer": "RPK",
    "kind": "web+backend",
    "icon": "icons/com.rpk.webx-2e7bd7aeee67.png",
@@ -1358,32 +1358,32 @@
    },
    "screenshots": [
     {
-     "file": "screens/com.rpk.webx-s01-554eca638b3f.png",
-     "sha256": "554eca638b3ff651eb989b4f4622fe2063f4a0fcdd9b110dea09043364a0fd79",
+     "file": "screens/com.rpk.webx-s01-f50e64d78724.png",
+     "sha256": "f50e64d787243cfc02250ba57046bb1a5c2af8316dfe625505dc6cd1bfb4d3e3",
      "width": 1280,
      "height": 800
     },
     {
-     "file": "screens/com.rpk.webx-s02-d33fcf55a5fb.png",
-     "sha256": "d33fcf55a5fb19a3fbebe0a79f1b01f70ba3f7920cec237084895b382a65044c",
+     "file": "screens/com.rpk.webx-s02-689481f50628.png",
+     "sha256": "689481f5062851518e31da72c621810100af785ba67113e9ffa60146528a459f",
      "width": 1280,
      "height": 800
     },
     {
-     "file": "screens/com.rpk.webx-s03-10b648c873d2.png",
-     "sha256": "10b648c873d2fb73892ab0f079ec747b29bb50f3ec6735d216d032a57ba3654c",
+     "file": "screens/com.rpk.webx-s03-e9b33c1d5c42.png",
+     "sha256": "e9b33c1d5c42bd09f223df3592834c62430110a2bdd2b4877889304cb22c4962",
      "width": 1280,
      "height": 800
     },
     {
-     "file": "screens/com.rpk.webx-s04-ea03ea4f3950.png",
-     "sha256": "ea03ea4f3950727f896735588ddf942e160955652cf0a5118cf9d24715760345",
+     "file": "screens/com.rpk.webx-s04-893bdcdded17.png",
+     "sha256": "893bdcdded17fff7f6a882e709d75cde52a0c49ca6215a5d7e9f7b10ef655c92",
      "width": 1280,
      "height": 800
     },
     {
-     "file": "screens/com.rpk.webx-s05-801d49257be9.png",
-     "sha256": "801d49257be93e968ec3a1b61309e1cf83e820807e63ea27a23ab00aa9c499fd",
+     "file": "screens/com.rpk.webx-s05-e63723ea057f.png",
+     "sha256": "e63723ea057f7f1d14338b60c64c5c1095e0739b285443ed9da7899f291f1f2b",
      "width": 1280,
      "height": 800
     }
