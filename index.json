@@ -1,7 +1,7 @@
 {
  "name": "Mega Store",
  "format": 2,
- "generated": 1797193384,
+ "generated": 1797232768,
  "apps": [
   {
    "id": "auto-scroll@rpk",
@@ -607,7 +607,7 @@
   {
    "id": "com.rpk.flix",
    "name": "Flix",
-   "version": "1.0.6",
+   "version": "1.0.7",
    "description": "Your videos on a streaming-style home screen, with a Store for add-on sources, live channel lists and a TV mode for your remote.",
    "categories": [
     "Video",
@@ -620,9 +620,9 @@
     "network",
     "gpu"
    ],
-   "size": 224147,
-   "sha256": "c545c66d39b7200c376f57abe396d37dc6c31366916e38fb099d803d2af72459",
-   "file": "packages/com.rpk.flix-1.0.6.rpk",
+   "size": 225070,
+   "sha256": "accb74cc1d756ca1c3b7ce03ae9078103ff8671bb4187bb9c94f1995259d166c",
+   "file": "packages/com.rpk.flix-1.0.7.rpk",
    "developer": "RPK",
    "icon": "icons/com.rpk.flix-4a9595fbd73f.png",
    "iconSha256": "4a9595fbd73f3f28ee57a3f53ceb0d3f72d8c9711827f8b278845fa8b04c2650",
@@ -655,7 +655,7 @@
     }
    ],
    "added": "2026-12-12",
-   "updated": "2026-12-13"
+   "updated": "2026-12-14"
   },
   {
    "id": "com.rpk.gridburst",
@@ -1180,8 +1180,8 @@
   {
    "id": "com.rpk.tsuzuki",
    "name": "Tsuzuki",
-   "version": "1.2.1",
-   "description": "Anime streaming app: browse and search the catalog, see what airs when, pick a show and play its episodes in the built-in player from the video links and files you add. Remembers what you watched. Catalog data from AniList.",
+   "version": "1.4.4",
+   "description": "Anime streaming app: browse and search the catalog, see what airs when, pick a show and play its episodes automatically from video feeds you add (HLS, MP4, WebM, MKV). Remembers what you watched. Catalog data from AniList.",
    "categories": [
     "Video",
     "AudioVideo",
@@ -1189,16 +1189,16 @@
    ],
    "permissions": [
     "storage",
-    "network",
     "files",
-    "gpu"
+    "gpu",
+    "net.client"
    ],
-   "size": 177104,
-   "sha256": "b06b682679a122629d418d3566f2aa60a8700a99772a68bcd378001c273aeb7c",
-   "file": "packages/com.rpk.tsuzuki-1.2.1.rpk",
+   "size": 207560,
+   "sha256": "f49b4ba2cfd4d8657683e0cbee680203efd6565712d2e3229235ea41618b5e7d",
+   "file": "packages/com.rpk.tsuzuki-1.4.4.rpk",
    "developer": "RPK",
-   "icon": "icons/com.rpk.tsuzuki-336c5f708c7f.png",
-   "iconSha256": "336c5f708c7fd7d6682b5ae748c98d7c1e563458d8331b78cc8a678383b81611",
+   "icon": "icons/com.rpk.tsuzuki-2ddaee575c3e.png",
+   "iconSha256": "2ddaee575c3ed705ebe3f94113582143c5ccb5ada054de19aa27647d653efd6d",
    "banner": {
     "colors": [
      "#e85d9a",
@@ -1228,7 +1228,7 @@
     }
    ],
    "added": "2026-12-06",
-   "updated": "2026-12-06"
+   "updated": "2026-12-14"
   },
   {
    "id": "com.rpk.tunetube",
