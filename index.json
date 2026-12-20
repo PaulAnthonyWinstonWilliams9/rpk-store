@@ -1,7 +1,7 @@
 {
  "name": "Mega Store",
  "format": 2,
- "generated": 1797232768,
+ "generated": 1797732296,
  "apps": [
   {
    "id": "auto-scroll@rpk",
@@ -701,6 +701,57 @@
    "updated": "2026-12-06"
   },
   {
+   "id": "com.rpk.infinitynote",
+   "name": "Infinity Note",
+   "version": "1.0.1",
+   "description": "Notebooks with sections and pages on an endless canvas: type anywhere, draw, add pictures, tables, to-dos and tags, and search everything.",
+   "categories": [
+    "Office",
+    "Utility"
+   ],
+   "permissions": [
+    "storage",
+    "files",
+    "network"
+   ],
+   "size": 65329,
+   "sha256": "460c09636ddd7b498304724dfb742a22eb17d1aa627d6c985fb97231cbfc8f82",
+   "file": "packages/com.rpk.infinitynote-1.0.1.rpk",
+   "developer": "RPK",
+   "icon": "icons/com.rpk.infinitynote-2f2599505472.png",
+   "iconSha256": "2f2599505472229190ee05624590bf8a394d884621176b5e5480668a7c3a883b",
+   "banner": {
+    "colors": [
+     "#25c2b4",
+     "#1690b8",
+     "#3a5bd6"
+    ],
+    "angle": 135
+   },
+   "screenshots": [
+    {
+     "file": "screens/com.rpk.infinitynote-s01-7bd3f43ad779.png",
+     "sha256": "7bd3f43ad779ea5a4ed0d3fddc67e2bf46f78a66c2db2523fab55d0806bd80da",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/com.rpk.infinitynote-s02-7ba82d4e6785.png",
+     "sha256": "7ba82d4e6785c53d61412a6c6dd03c9bd228b20fc9da45d9cb2d95dc990ee5ce",
+     "width": 1280,
+     "height": 800
+    },
+    {
+     "file": "screens/com.rpk.infinitynote-s03-6c419b524713.png",
+     "sha256": "6c419b524713c8253fb50043d72c9b20221b1ff5b4ff3b8c252514d23f637bd6",
+     "width": 1280,
+     "height": 800
+    }
+   ],
+   "added": "2026-12-19",
+   "updated": "2026-12-19"
+  },
+  {
    "id": "com.rpk.kizuna",
    "name": "Kizuna Plaza",
    "version": "1.0.2",
@@ -1197,6 +1248,7 @@
    "sha256": "f49b4ba2cfd4d8657683e0cbee680203efd6565712d2e3229235ea41618b5e7d",
    "file": "packages/com.rpk.tsuzuki-1.4.4.rpk",
    "developer": "RPK",
+   "kind": "web+backend",
    "icon": "icons/com.rpk.tsuzuki-2ddaee575c3e.png",
    "iconSha256": "2ddaee575c3ed705ebe3f94113582143c5ccb5ada054de19aa27647d653efd6d",
    "banner": {
